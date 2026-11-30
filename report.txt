@@ -1,6 +1,6 @@
 [미국 주식 시황 리포트 - 안정형]
-생성 시각: 2026-11-29 17:08 (KST)
-Run: 347 (id=46241175208)
+생성 시각: 2026-11-30 18:15 (KST)
+Run: 348 (id=46388786298)
 검색: 최근 48시간 / 최종 선택: 최근 12시간
 필터 시간 기준: 종료된 라이브는 actualEndTime, 그 외는 publishedAt
 진행중 라이브는 제외
@@ -8,64 +8,60 @@ Run: 347 (id=46241175208)
 ■ 채널별 결과
 - Bloomberg
   상태: NO_TRANSCRIPT
-  제목: Rwanda Plans Motorsport Academy, Bets on F1 for Jobs
-  URL: https://www.youtube.com/watch?v=tmDCbBugrKQ
-  publishedAt: 2026-11-29T05:03:45Z
+  제목: Eisenkot, Netanyahu Halt Israel Unity Government Talks
+  URL: https://www.youtube.com/watch?v=LbX-fbALydQ
+  publishedAt: 2026-11-30T09:03:51Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
-   - tmDCbBugrKQ | ongoing=False | publishedAt=2026-11-29T05:03:45Z | actualEndTime=None | effective=2026-11-29 05:03:45+00:00 | Rwanda Plans Motorsport Academy, Bets on F1 for Jobs
-   - bM0Gt1AmMbw | ongoing=False | publishedAt=2026-11-29T05:02:15Z | actualEndTime=None | effective=2026-11-29 05:02:15+00:00 | Ex-F1 Champ Scheckter Says It's ‘Madness’ South Africa Lost 
-   - msxUMR7sEQ8 | ongoing=False | publishedAt=2026-11-29T05:00:07Z | actualEndTime=None | effective=2026-11-29 05:00:07+00:00 | Hong Kong Is Selling The City It Used To Be
-   - dZKohph6YYs | ongoing=False | publishedAt=2026-11-28T16:15:28Z | actualEndTime=None | effective=2026-11-28 16:15:28+00:00 | Busiest Weekend For Holiday Shopping
-   - aI5vrh0M2ws | ongoing=False | publishedAt=2026-11-28T14:06:26Z | actualEndTime=None | effective=2026-11-28 14:06:26+00:00 | Travel Demand Holds Despite Higher Prices
-   - 3htnjaptiEk | ongoing=False | publishedAt=2026-11-28T13:04:14Z | actualEndTime=None | effective=2026-11-28 13:04:14+00:00 | Higher Prices Test Holiday Shoppers
-   - ELyfKlUNWKQ | ongoing=False | publishedAt=2026-11-28T12:52:58Z | actualEndTime=None | effective=2026-11-28 12:52:58+00:00 | Walmart Leans on Value and AI for Holidays
-   - TEF-Wf4uHNI | ongoing=False | publishedAt=2026-11-28T09:15:32Z | actualEndTime=None | effective=2026-11-28 09:15:32+00:00 | On Books: What food writing can teach us all
-   - jlIv9pbPy6A | ongoing=False | publishedAt=2026-11-28T06:30:04Z | actualEndTime=None | effective=2026-11-28 06:30:04+00:00 | UK Set To Record Lowest Net Migration Since 1997
-   - TF0g18Y5O1U | ongoing=False | publishedAt=2026-11-28T05:05:07Z | actualEndTime=None | effective=2026-11-28 05:05:07+00:00 | Rwanda to Host F1’s Return to Africa, Will It Pay Off?
+   - LbX-fbALydQ | ongoing=False | publishedAt=2026-11-30T09:03:51Z | actualEndTime=None | effective=2026-11-30 09:03:51+00:00 | Eisenkot, Netanyahu Halt Israel Unity Government Talks
+   - aiwC64SvOHQ | ongoing=False | publishedAt=2026-11-30T07:59:48Z | actualEndTime=None | effective=2026-11-30 07:59:48+00:00 | Modi Moves to Expand Parliament, Splitting Opposition Ranks
+   - j8RmhhzC3pE | ongoing=False | publishedAt=2026-11-30T07:48:05Z | actualEndTime=None | effective=2026-11-30 07:48:05+00:00 | Spanish Election: Sánchez Defeated By Conservatives & Far-Ri
+   - p11K4tKMZOg | ongoing=False | publishedAt=2026-11-30T07:23:46Z | actualEndTime=None | effective=2026-11-30 07:23:46+00:00 | Spain's Conservatives Declare Election Victory
+   - vsbX4w-bHic | ongoing=False | publishedAt=2026-11-30T07:22:01Z | actualEndTime=None | effective=2026-11-30 07:22:01+00:00 | Israel Unity Government Talks Break Down
+   - tS6KTapCvHw | ongoing=False | publishedAt=2026-11-30T06:55:27Z | actualEndTime=None | effective=2026-11-30 06:55:27+00:00 | Asia's AI Stocks Rally in Unison as Tech Trade Roars Back
+   - 5jaNwngDzh0 | ongoing=False | publishedAt=2026-11-30T06:51:17Z | actualEndTime=None | effective=2026-11-30 06:51:17+00:00 | Dangote Refinery Raises $2.04 Billion in Africa’s Biggest IP
+   - sYlY1EUCOXI | ongoing=False | publishedAt=2026-11-30T06:36:49Z | actualEndTime=None | effective=2026-11-30 06:36:49+00:00 | China Stocks Rally Fizzles Out After Beijing's Support Pledg
+   - kJg4SmVpMKo | ongoing=False | publishedAt=2026-11-30T05:21:59Z | actualEndTime=None | effective=2026-11-30 05:21:59+00:00 | Global Stocks Build on Best Week Since 2023
+   - obthbGUqQDA | ongoing=False | publishedAt=2026-11-30T02:25:43Z | actualEndTime=None | effective=2026-11-30 02:25:43+00:00 | RBI’s Rate Decision Key Test for Indian Stock Market and Rup
 
 - Meet Kevin
-  상태: NO_VIDEO
-  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
+  상태: NO_TRANSCRIPT
+  제목: The Bank Failure was MUCH WORSE than Thought.
+  URL: https://www.youtube.com/watch?v=1T4x5ytMJvE
+  publishedAt: 2026-11-30T05:56:05Z
+  비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
-   - suA21sZrItg | ongoing=False | publishedAt=2026-11-28T06:12:45Z | actualEndTime=None | effective=2026-11-28 06:12:45+00:00 | Major Bank *JUST* Collapsed
-   - wxqPFt-NQFo | ongoing=False | publishedAt=2026-11-28T03:47:41Z | actualEndTime=None | effective=2026-11-28 03:47:41+00:00 | Elon's Right about Jensen
-   - AXzPn8X7nh0 | ongoing=False | publishedAt=2026-11-28T02:56:25Z | actualEndTime=None | effective=2026-11-28 02:56:25+00:00 | Elon Musk NEW Speech JUST left them SPEECHLESS
-   - 06d3GP4-Ttk | ongoing=False | publishedAt=2026-11-28T01:59:56Z | actualEndTime=None | effective=2026-11-28 01:59:56+00:00 | AI is coming for your job. Do THIS to prepare.
-   - AXiZXG365tI | ongoing=False | publishedAt=2026-11-28T01:06:42Z | actualEndTime=None | effective=2026-11-28 01:06:42+00:00 | The 1962 Crash is Happening AGAIN.
-   - DO-eWNkpcHs | ongoing=False | publishedAt=2026-11-27T21:03:47Z | actualEndTime=None | effective=2026-11-27 21:03:47+00:00 | Survive the Jobpocalypse: Step by Step.
-   - OnJcMK-oXJ8 | ongoing=False | publishedAt=2026-11-27T20:49:08Z | actualEndTime=None | effective=2026-11-27 20:49:08+00:00 | Why we JUST Hit Bottom.
-   - Ufx_lTaCwLA | ongoing=False | publishedAt=2026-11-27T18:38:03Z | actualEndTime=None | effective=2026-11-27 18:38:03+00:00 | WARNING: The Next 10 Days.
-   - yQZeTqUGleI | ongoing=False | publishedAt=2026-11-27T18:22:53Z | actualEndTime=2026-11-27T18:19:13Z | effective=2026-11-27 18:19:13+00:00 | it's starting
-   - wa6K77ohfIc | ongoing=False | publishedAt=2026-11-27T16:45:54Z | actualEndTime=2026-11-27T16:39:35Z | effective=2026-11-27 16:39:35+00:00 | OMG what's HAPPENING? buyin' the dip
+   - 1T4x5ytMJvE | ongoing=False | publishedAt=2026-11-30T05:56:05Z | actualEndTime=None | effective=2026-11-30 05:56:05+00:00 | The Bank Failure was MUCH WORSE than Thought.
+   - nrCgxDSiNLc | ongoing=False | publishedAt=2026-11-29T22:28:03Z | actualEndTime=None | effective=2026-11-29 22:28:03+00:00 | Friday's Major Bank Failure was WORSE than Thought.
 
 - 오선의 미국 증시
   상태: NO_VIDEO
-  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
-  후보(최신 10개) 디버그:
-   - lUH9btrER-g | ongoing=False | publishedAt=2026-11-27T21:00:04Z | actualEndTime=None | effective=2026-11-27 21:00:04+00:00 | 【미국 증시 오늘의 요약】 AI 매도세 최악은 지났나? 저가 매수에 나스닥 100 2.6% 급등!   -  
-   - 7hPBzUBTmZE | ongoing=False | publishedAt=2026-11-27T19:27:44Z | actualEndTime=2026-11-27T19:15:09Z | effective=2026-11-27 19:15:09+00:00 | [26년 11월 27일 금]  추수감사절 연휴 랠리 ｜ 글로벌 위험자산 선호 심리 회복 ｜ 트럼프 “젠슨 황
+  비고: 최근 48시간 검색 결과 없음
 
 - 설명왕 테이버
   상태: NO_TRANSCRIPT
-  제목: 내년에 몰빵할 삼각편대: QQQ·앤트로픽·TSMC #shorts
-  URL: https://www.youtube.com/watch?v=UR9-jnBXyR4
-  publishedAt: 2026-11-29T03:00:27Z
+  제목: 돌아갈 수 없는 몸 #shorts
+  URL: https://www.youtube.com/watch?v=_4TJbKrdsI0
+  publishedAt: 2026-11-30T02:00:19Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
+   - _4TJbKrdsI0 | ongoing=False | publishedAt=2026-11-30T02:00:19Z | actualEndTime=None | effective=2026-11-30 02:00:19+00:00 | 돌아갈 수 없는 몸 #shorts
+   - kaBBtz8BOKI | ongoing=False | publishedAt=2026-11-30T02:00:11Z | actualEndTime=None | effective=2026-11-30 02:00:11+00:00 | 오라클·코어위브, 원룸왕 될까? #shorts
+   - tH1xbjygXGI | ongoing=False | publishedAt=2026-11-30T00:37:11Z | actualEndTime=2026-11-30T00:34:45Z | effective=2026-11-30 00:34:45+00:00 | [미국마감&아침시황] 젠슨황 + 실적 + 돈풀기 = 바닥인걸까?ㅣ#261130
    - UR9-jnBXyR4 | ongoing=False | publishedAt=2026-11-29T03:00:27Z | actualEndTime=None | effective=2026-11-29 03:00:27+00:00 | 내년에 몰빵할 삼각편대: QQQ·앤트로픽·TSMC #shorts
-   - FEOhplHvqVg | ongoing=False | publishedAt=2026-11-28T06:00:24Z | actualEndTime=None | effective=2026-11-28 06:00:24+00:00 | 중국퇴출 → GPU 임대료하락..?ㅣ오라클, 코어위브, 네비우스... 괜찮을까?
 
 - 내일은 투자왕 - 김단테
-  상태: NO_VIDEO
-  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
+  상태: NO_TRANSCRIPT
+  제목: 코스피 상승 3가지 이유 #코스피 #앤트로픽 #하이닉스
+  URL: https://www.youtube.com/watch?v=cNtW_avuE0o
+  publishedAt: 2026-11-30T04:40:25Z
+  비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
-   - QQixhCWJ0oE | ongoing=False | publishedAt=2026-11-28T09:12:23Z | actualEndTime=None | effective=2026-11-28 09:12:23+00:00 | AI 천재투자자 레오폴드 "메모리 슈퍼사이클 안끝났다!" (Situational Awareness 3분기 투
-   - NEz--_o9HWs | ongoing=False | publishedAt=2026-11-27T18:24:53Z | actualEndTime=None | effective=2026-11-27 18:24:53+00:00 | 트렌드포스 "메모리 슈퍼사이클 끝"
+   - cNtW_avuE0o | ongoing=False | publishedAt=2026-11-30T04:40:25Z | actualEndTime=None | effective=2026-11-30 04:40:25+00:00 | 코스피 상승 3가지 이유 #코스피 #앤트로픽 #하이닉스
+   - 7xUgw2KDggA | ongoing=False | publishedAt=2026-11-29T18:50:21Z | actualEndTime=None | effective=2026-11-29 18:50:21+00:00 | 내년 앤트로픽 매출 9배 늘어나는 진짜 이유 (Situational Awareness 투자자 서한 집중 분석
 
 - 소수몽키
   상태: NO_VIDEO
   비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
    - j8EaDcK7Hc4 | ongoing=False | publishedAt=2026-11-28T09:41:53Z | actualEndTime=None | effective=2026-11-28 09:41:53+00:00 | 다음 상승장은 이 주식들이 이끈다? 돈 버는 AI 주식들 한 번에 투자하는 법
-   - 8WXUg04sqKg | ongoing=False | publishedAt=2026-11-27T10:06:52Z | actualEndTime=None | effective=2026-11-27 10:06:52+00:00 | 미국주식 적립식 투자 이걸로 고민 끝? 미국 주요 지수 한번에 투자하는 법
