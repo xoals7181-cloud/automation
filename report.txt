@@ -1,6 +1,6 @@
 [미국 주식 시황 리포트 - 안정형]
-생성 시각: 2026-11-30 18:15 (KST)
-Run: 348 (id=46388786298)
+생성 시각: 2026-12-02 01:50 (KST)
+Run: 349 (id=46696081244)
 검색: 최근 48시간 / 최종 선택: 최근 12시간
 필터 시간 기준: 종료된 라이브는 actualEndTime, 그 외는 publishedAt
 진행중 라이브는 제외
@@ -8,60 +8,73 @@ Run: 348 (id=46388786298)
 ■ 채널별 결과
 - Bloomberg
   상태: NO_TRANSCRIPT
-  제목: Eisenkot, Netanyahu Halt Israel Unity Government Talks
-  URL: https://www.youtube.com/watch?v=LbX-fbALydQ
-  publishedAt: 2026-11-30T09:03:51Z
+  제목: Huang Says He Gave No Sensitive Info to Alleged Chinese Spy
+  URL: https://www.youtube.com/watch?v=b4J7EQaaHsw
+  publishedAt: 2026-12-01T16:44:33Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
-   - LbX-fbALydQ | ongoing=False | publishedAt=2026-11-30T09:03:51Z | actualEndTime=None | effective=2026-11-30 09:03:51+00:00 | Eisenkot, Netanyahu Halt Israel Unity Government Talks
-   - aiwC64SvOHQ | ongoing=False | publishedAt=2026-11-30T07:59:48Z | actualEndTime=None | effective=2026-11-30 07:59:48+00:00 | Modi Moves to Expand Parliament, Splitting Opposition Ranks
-   - j8RmhhzC3pE | ongoing=False | publishedAt=2026-11-30T07:48:05Z | actualEndTime=None | effective=2026-11-30 07:48:05+00:00 | Spanish Election: Sánchez Defeated By Conservatives & Far-Ri
-   - p11K4tKMZOg | ongoing=False | publishedAt=2026-11-30T07:23:46Z | actualEndTime=None | effective=2026-11-30 07:23:46+00:00 | Spain's Conservatives Declare Election Victory
-   - vsbX4w-bHic | ongoing=False | publishedAt=2026-11-30T07:22:01Z | actualEndTime=None | effective=2026-11-30 07:22:01+00:00 | Israel Unity Government Talks Break Down
-   - tS6KTapCvHw | ongoing=False | publishedAt=2026-11-30T06:55:27Z | actualEndTime=None | effective=2026-11-30 06:55:27+00:00 | Asia's AI Stocks Rally in Unison as Tech Trade Roars Back
-   - 5jaNwngDzh0 | ongoing=False | publishedAt=2026-11-30T06:51:17Z | actualEndTime=None | effective=2026-11-30 06:51:17+00:00 | Dangote Refinery Raises $2.04 Billion in Africa’s Biggest IP
-   - sYlY1EUCOXI | ongoing=False | publishedAt=2026-11-30T06:36:49Z | actualEndTime=None | effective=2026-11-30 06:36:49+00:00 | China Stocks Rally Fizzles Out After Beijing's Support Pledg
-   - kJg4SmVpMKo | ongoing=False | publishedAt=2026-11-30T05:21:59Z | actualEndTime=None | effective=2026-11-30 05:21:59+00:00 | Global Stocks Build on Best Week Since 2023
-   - obthbGUqQDA | ongoing=False | publishedAt=2026-11-30T02:25:43Z | actualEndTime=None | effective=2026-11-30 02:25:43+00:00 | RBI’s Rate Decision Key Test for Indian Stock Market and Rup
+   - b4J7EQaaHsw | ongoing=False | publishedAt=2026-12-01T16:44:33Z | actualEndTime=None | effective=2026-12-01 16:44:33+00:00 | Huang Says He Gave No Sensitive Info to Alleged Chinese Spy
+   - ZcA08Ho1q3Q | ongoing=False | publishedAt=2026-12-01T16:42:13Z | actualEndTime=None | effective=2026-12-01 16:42:13+00:00 | New York's Schumer Elected Next Senate Majority Leader
+   - jnvhjuyLWIY | ongoing=False | publishedAt=2026-12-01T16:36:01Z | actualEndTime=None | effective=2026-12-01 16:36:01+00:00 | Nvidia's Huang Tells Lawmakers He Didn't Share Sensitive Dat
+   - FuEqF44PzQw | ongoing=False | publishedAt=2026-12-01T16:22:18Z | actualEndTime=None | effective=2026-12-01 16:22:18+00:00 | Nvidia’s Jensen Huang Arrives on Capitol Hill for Full Day o
+   - q_va6e5_uCc | ongoing=False | publishedAt=2026-12-01T16:12:49Z | actualEndTime=None | effective=2026-12-01 16:12:49+00:00 | Jensen Huang Arrives for Closed House Hearing
+   - Knvinxy66E0 | ongoing=False | publishedAt=2026-12-01T16:13:04Z | actualEndTime=None | effective=2026-12-01 16:13:04+00:00 | Dangote Makes Historywith Africa’s BiggestDebut After Record
+   - hOeFtZGjCko | ongoing=False | publishedAt=2026-12-01T16:02:53Z | actualEndTime=None | effective=2026-12-01 16:02:53+00:00 | Nvidia’s Huang Tells Lawmakers He Did Not Share Sensitive In
+   - s4SDsIpgAQM | ongoing=False | publishedAt=2026-12-01T15:53:50Z | actualEndTime=None | effective=2026-12-01 15:53:50+00:00 | Bloomberg Surveillance 12/1/2026
+   - QGD1SOo9elo | ongoing=False | publishedAt=2026-12-01T13:33:20Z | actualEndTime=None | effective=2026-12-01 13:33:20+00:00 | Facebook Co-Founder Says ‘Not an Option’ to Skip AI Regulati
+   - _TcwB5XKYFU | ongoing=False | publishedAt=2026-12-01T12:55:28Z | actualEndTime=None | effective=2026-12-01 12:55:28+00:00 | Stocks Rise on Trump Nvidia Stake Report; Huang Heads to Cap
 
 - Meet Kevin
   상태: NO_TRANSCRIPT
-  제목: The Bank Failure was MUCH WORSE than Thought.
-  URL: https://www.youtube.com/watch?v=1T4x5ytMJvE
-  publishedAt: 2026-11-30T05:56:05Z
+  제목: The First Domino *JUST* Fell.
+  URL: https://www.youtube.com/watch?v=UCoZt1sCgjA
+  publishedAt: 2026-12-01T13:42:36Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
+   - UCoZt1sCgjA | ongoing=False | publishedAt=2026-12-01T13:42:36Z | actualEndTime=None | effective=2026-12-01 13:42:36+00:00 | The First Domino *JUST* Fell.
+   - uBLuzZuVj_A | ongoing=False | publishedAt=2026-11-30T22:00:02Z | actualEndTime=None | effective=2026-11-30 22:00:02+00:00 | Buy or Sell the Bounce?
+   - IlTHGU-zoj8 | ongoing=False | publishedAt=2026-11-30T17:19:07Z | actualEndTime=None | effective=2026-11-30 17:19:07+00:00 | SELL STOCKS NOW or buy
+   - afc4zrgEee4 | ongoing=False | publishedAt=2026-11-30T16:03:36Z | actualEndTime=2026-11-30T15:59:44Z | effective=2026-11-30 15:59:44+00:00 | We're Back.
    - 1T4x5ytMJvE | ongoing=False | publishedAt=2026-11-30T05:56:05Z | actualEndTime=None | effective=2026-11-30 05:56:05+00:00 | The Bank Failure was MUCH WORSE than Thought.
    - nrCgxDSiNLc | ongoing=False | publishedAt=2026-11-29T22:28:03Z | actualEndTime=None | effective=2026-11-29 22:28:03+00:00 | Friday's Major Bank Failure was WORSE than Thought.
 
 - 오선의 미국 증시
   상태: NO_VIDEO
-  비고: 최근 48시간 검색 결과 없음
+  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
+  후보(최신 10개) 디버그:
+   - dbJsfdarw8I | ongoing=True | publishedAt=2026-12-01T12:19:30Z | actualEndTime=None | effective=2026-12-01 12:19:30+00:00 | [생방송]  젠슨 황 CEO, 미 의회 출석｜ 트럼프, '엔비디아 지분 인수 고려 중' ｜기업 내부자, 매수
+   - 3vx4X5qzLx4 | ongoing=False | publishedAt=2026-11-30T22:43:05Z | actualEndTime=None | effective=2026-11-30 22:43:05+00:00 | 【미국 증시 오늘의 요약】 구글 7%·앤트로픽 16% 급등! 최악의 11월 끝낸 미 증시, 연말 반등 시동 
+   - NbrnyKxyQRs | ongoing=False | publishedAt=2026-11-30T22:28:45Z | actualEndTime=2026-11-30T22:07:59Z | effective=2026-11-30 22:07:59+00:00 | [26년 11월 30일 월]  AI 관련주 반등 지속  ｜ 블랙프라이데이, 온라인 소비 사상 최고치 ｜월말,
 
 - 설명왕 테이버
   상태: NO_TRANSCRIPT
-  제목: 돌아갈 수 없는 몸 #shorts
-  URL: https://www.youtube.com/watch?v=_4TJbKrdsI0
-  publishedAt: 2026-11-30T02:00:19Z
+  제목: [미국주식 LIVE] 럼프형은 무엇을 보고받고 엔비디아 지분투자를 말하는 걸까?ㅣ#261201
+  URL: https://www.youtube.com/watch?v=2Gvw6FKmbuw
+  publishedAt: 2026-12-01T15:58:32Z
+  actualEndTime: 2026-12-01T15:51:14Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
+   - 2Gvw6FKmbuw | ongoing=False | publishedAt=2026-12-01T15:58:32Z | actualEndTime=2026-12-01T15:51:14Z | effective=2026-12-01 15:51:14+00:00 | [미국주식 LIVE] 럼프형은 무엇을 보고받고 엔비디아 지분투자를 말하는 걸까?ㅣ#261201
+   - qBQKKeH1bbo | ongoing=False | publishedAt=2026-12-01T07:00:02Z | actualEndTime=None | effective=2026-12-01 07:00:02+00:00 | 내 평단이 아니라 이평선에서 빠진다 #shorts
+   - TntydlP62A8 | ongoing=False | publishedAt=2026-12-01T03:00:20Z | actualEndTime=None | effective=2026-12-01 03:00:20+00:00 | 비트코인 2028년까지 하락한다...??
+   - AG30N1i6zJQ | ongoing=False | publishedAt=2026-12-01T00:12:26Z | actualEndTime=2026-12-01T00:09:53Z | effective=2026-12-01 00:09:53+00:00 | [미국마감&아침시황] 반등 이야기가 살살 나오네요ㅣ좋은차트 vs 나쁜차트, 구분해봅시다요ㅣ#261201
    - _4TJbKrdsI0 | ongoing=False | publishedAt=2026-11-30T02:00:19Z | actualEndTime=None | effective=2026-11-30 02:00:19+00:00 | 돌아갈 수 없는 몸 #shorts
    - kaBBtz8BOKI | ongoing=False | publishedAt=2026-11-30T02:00:11Z | actualEndTime=None | effective=2026-11-30 02:00:11+00:00 | 오라클·코어위브, 원룸왕 될까? #shorts
    - tH1xbjygXGI | ongoing=False | publishedAt=2026-11-30T00:37:11Z | actualEndTime=2026-11-30T00:34:45Z | effective=2026-11-30 00:34:45+00:00 | [미국마감&아침시황] 젠슨황 + 실적 + 돈풀기 = 바닥인걸까?ㅣ#261130
-   - UR9-jnBXyR4 | ongoing=False | publishedAt=2026-11-29T03:00:27Z | actualEndTime=None | effective=2026-11-29 03:00:27+00:00 | 내년에 몰빵할 삼각편대: QQQ·앤트로픽·TSMC #shorts
 
 - 내일은 투자왕 - 김단테
-  상태: NO_TRANSCRIPT
-  제목: 코스피 상승 3가지 이유 #코스피 #앤트로픽 #하이닉스
-  URL: https://www.youtube.com/watch?v=cNtW_avuE0o
-  publishedAt: 2026-11-30T04:40:25Z
-  비고: 자막 없음/비활성화(Transcript 불가)
+  상태: NO_VIDEO
+  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
    - cNtW_avuE0o | ongoing=False | publishedAt=2026-11-30T04:40:25Z | actualEndTime=None | effective=2026-11-30 04:40:25+00:00 | 코스피 상승 3가지 이유 #코스피 #앤트로픽 #하이닉스
    - 7xUgw2KDggA | ongoing=False | publishedAt=2026-11-29T18:50:21Z | actualEndTime=None | effective=2026-11-29 18:50:21+00:00 | 내년 앤트로픽 매출 9배 늘어나는 진짜 이유 (Situational Awareness 투자자 서한 집중 분석
 
 - 소수몽키
-  상태: NO_VIDEO
-  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
+  상태: NO_TRANSCRIPT
+  제목: AI발 사이버 팬데믹 임박? 월가 천재 레오폴드의 섬뜩한 경고, 현실될까
+  URL: https://www.youtube.com/watch?v=QA44lGfgc1s
+  publishedAt: 2026-12-01T11:58:18Z
+  비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
-   - j8EaDcK7Hc4 | ongoing=False | publishedAt=2026-11-28T09:41:53Z | actualEndTime=None | effective=2026-11-28 09:41:53+00:00 | 다음 상승장은 이 주식들이 이끈다? 돈 버는 AI 주식들 한 번에 투자하는 법
+   - QA44lGfgc1s | ongoing=False | publishedAt=2026-12-01T11:58:18Z | actualEndTime=None | effective=2026-12-01 11:58:18+00:00 | AI발 사이버 팬데믹 임박? 월가 천재 레오폴드의 섬뜩한 경고, 현실될까
+   - 9L_pZIdg0B0 | ongoing=False | publishedAt=2026-11-30T12:00:29Z | actualEndTime=None | effective=2026-11-30 12:00:29+00:00 | 최종 공포 테스트에 팔 사람은 다 팔았다? 조용한 산타랠리 시작될까
