@@ -1,6 +1,6 @@
 [미국 주식 시황 리포트 - 안정형]
-생성 시각: 2026-12-03 07:14 (KST)
-Run: 350 (id=46982837248)
+생성 시각: 2026-12-04 10:36 (KST)
+Run: 351 (id=47244837741)
 검색: 최근 48시간 / 최종 선택: 최근 12시간
 필터 시간 기준: 종료된 라이브는 actualEndTime, 그 외는 publishedAt
 진행중 라이브는 제외
@@ -8,67 +8,68 @@ Run: 350 (id=46982837248)
 ■ 채널별 결과
 - Bloomberg
   상태: NO_TRANSCRIPT
-  제목: Huang Says Chips Diverted to China
-  URL: https://www.youtube.com/watch?v=ENvbDPZ7NKU
-  publishedAt: 2026-12-02T21:58:31Z
+  제목: Senators Discuss Jensen Huang's Testimony
+  URL: https://www.youtube.com/watch?v=pVQr-rKil-A
+  publishedAt: 2026-12-03T23:54:11Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
-   - ENvbDPZ7NKU | ongoing=False | publishedAt=2026-12-02T21:58:31Z | actualEndTime=None | effective=2026-12-02 21:58:31+00:00 | Huang Says Chips Diverted to China
-   - 7d5FizgzWgM | ongoing=False | publishedAt=2026-12-02T21:48:00Z | actualEndTime=None | effective=2026-12-02 21:48:00+00:00 | Oaktree's Howard Marks Remembers Warren Buffett
-   - 1lMOWOXiuUE | ongoing=False | publishedAt=2026-12-02T21:27:35Z | actualEndTime=None | effective=2026-12-02 21:27:35+00:00 | Salesforce Slides 13% on Weak Revenue Outlook as AI Disrupti
-   - TeFDfz-3peA | ongoing=False | publishedAt=2026-12-02T20:27:44Z | actualEndTime=None | effective=2026-12-02 20:27:44+00:00 | It Takes A Globe To Do An IPO: Grippi
-   - 776bDoeqnio | ongoing=False | publishedAt=2026-12-02T20:00:37Z | actualEndTime=None | effective=2026-12-02 20:00:37+00:00 | Is There Another Warren Buffett-Like Investor Out There?
-   - X0JXAgitETc | ongoing=False | publishedAt=2026-12-02T19:54:18Z | actualEndTime=None | effective=2026-12-02 19:54:18+00:00 | Nvidia Is Still a Market Risk, Academy's Tchir Says
-   - SAbbnDprQXc | ongoing=False | publishedAt=2026-12-02T19:55:25Z | actualEndTime=None | effective=2026-12-02 19:55:25+00:00 | Nvidia's Huang Says AI Chips Were Diverted to China
-   - mmsM3fHHzgM | ongoing=False | publishedAt=2026-12-02T19:54:38Z | actualEndTime=None | effective=2026-12-02 19:54:38+00:00 | Rep. Hill Wants to Know How Advanced Nvidia AI Chips Got to 
-   - kXxuUJ7e2vg | ongoing=False | publishedAt=2026-12-02T19:53:31Z | actualEndTime=None | effective=2026-12-02 19:53:31+00:00 | Warren Buffett Chose To Live in Omaha. Did That Matter?
-   - rcS_t8rWO2k | ongoing=False | publishedAt=2026-12-02T19:51:16Z | actualEndTime=None | effective=2026-12-02 19:51:16+00:00 | Investor Concern Over Tapering of AI Trade
+   - pVQr-rKil-A | ongoing=False | publishedAt=2026-12-03T23:54:11Z | actualEndTime=None | effective=2026-12-03 23:54:11+00:00 | Senators Discuss Jensen Huang's Testimony
+   - 70katlaYL5g | ongoing=False | publishedAt=2026-12-03T23:29:38Z | actualEndTime=None | effective=2026-12-03 23:29:38+00:00 | Senator Warner Calls Huang 'Careless,' Says Lutnick Made US 
+   - LV6Lmjv1HzI | ongoing=False | publishedAt=2026-12-03T22:53:23Z | actualEndTime=None | effective=2026-12-03 22:53:23+00:00 | Nvidia’s Jensen Huang Faces Congress as Chip Stocks Rally
+   - VwPEX1eta9Q | ongoing=False | publishedAt=2026-12-03T22:47:56Z | actualEndTime=None | effective=2026-12-03 22:47:56+00:00 | Sen. Warren Says Huang Lacks Credibility After Bruising Test
+   - sUhV7baDR9c | ongoing=False | publishedAt=2026-12-03T21:24:14Z | actualEndTime=None | effective=2026-12-03 21:24:14+00:00 | Nvidia Faces Bipartisan Scrutiny Over China Chip Exports as 
+   - BzhabmPhWZs | ongoing=False | publishedAt=2026-12-03T21:10:50Z | actualEndTime=None | effective=2026-12-03 21:10:50+00:00 | Quantum Concerns Rattle Crypto, Prompt Call to Overhaul Encr
+   - 645OrEd5MSQ | ongoing=False | publishedAt=2026-12-03T20:58:45Z | actualEndTime=None | effective=2026-12-03 20:58:45+00:00 | USTR Greer on Export Controls, Tariffs, G20 Meetings
+   - 9sNWVqvp3-Q | ongoing=False | publishedAt=2026-12-03T20:56:36Z | actualEndTime=None | effective=2026-12-03 20:56:36+00:00 | AI Fears Prompt Joint Call to Overhaul Encryption
+   - l7HqHGgDkG8 | ongoing=False | publishedAt=2026-12-03T20:47:02Z | actualEndTime=None | effective=2026-12-03 20:47:02+00:00 | Senator Warren Accuses Huang of Lying, Says She Has More Que
+   - CT_yIWkqSIo | ongoing=False | publishedAt=2026-12-03T20:31:56Z | actualEndTime=None | effective=2026-12-03 20:31:56+00:00 | Nvidia's Jensen Huang Faces Bipartisan Furor During Senate H
 
 - Meet Kevin
   상태: NO_TRANSCRIPT
-  제목: Jensen Screwed Us.
-  URL: https://www.youtube.com/watch?v=RofloZ7-vqM
-  publishedAt: 2026-12-02T17:55:37Z
+  제목: I'm SHOCKED by the Jensen Congressional Hearing.
+  URL: https://www.youtube.com/watch?v=KTWsGgTx93c
+  publishedAt: 2026-12-03T22:36:30Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
+   - KTWsGgTx93c | ongoing=False | publishedAt=2026-12-03T22:36:30Z | actualEndTime=None | effective=2026-12-03 22:36:30+00:00 | I'm SHOCKED by the Jensen Congressional Hearing.
+   - EEy0N9HwZgo | ongoing=False | publishedAt=2026-12-03T18:44:23Z | actualEndTime=2026-12-03T18:36:51Z | effective=2026-12-03 18:36:51+00:00 | Jensen Testifies.
+   - EkH78V3b4tU | ongoing=False | publishedAt=2026-12-03T18:39:34Z | actualEndTime=None | effective=2026-12-03 18:39:34+00:00 | NSA *JUST* Warned: Banks & Crypto are Screwed [Cryptography 
+   - wIs1nAc9zks | ongoing=False | publishedAt=2026-12-03T05:46:08Z | actualEndTime=None | effective=2026-12-03 05:46:08+00:00 | Did we get screwed by Jensen? $NVDA
    - RofloZ7-vqM | ongoing=False | publishedAt=2026-12-02T17:55:37Z | actualEndTime=None | effective=2026-12-02 17:55:37+00:00 | Jensen Screwed Us.
    - wLjIgUSuHrI | ongoing=False | publishedAt=2026-12-02T16:30:31Z | actualEndTime=2026-12-02T16:27:05Z | effective=2026-12-02 16:27:05+00:00 | The Stock Market & Jensen.
-   - BWfcEVgggfc | ongoing=False | publishedAt=2026-12-01T21:28:54Z | actualEndTime=2026-12-01T21:26:08Z | effective=2026-12-01 21:26:08+00:00 | Santa Green & Marvell Earnings
-   - UCoZt1sCgjA | ongoing=False | publishedAt=2026-12-01T13:42:36Z | actualEndTime=None | effective=2026-12-01 13:42:36+00:00 | The First Domino *JUST* Fell.
 
 - 오선의 미국 증시
-  상태: NO_VIDEO
-  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
+  상태: NO_TRANSCRIPT
+  제목: 【미국 증시 오늘의 요약】 젠슨 황 상원 청문회 통과 속 반도체 강세! 암호화 공포에 코인 급락·보안주 급등   -  2026/12/03
+  URL: https://www.youtube.com/watch?v=fZh4LkpCCck
+  publishedAt: 2026-12-03T22:55:38Z
+  비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
-   - YmbokAjWpLw | ongoing=True | publishedAt=2026-12-02T12:22:53Z | actualEndTime=None | effective=2026-12-02 12:22:53+00:00 | [생방송]  '가치투자의 전설' 워런 버핏 별세｜ UBS, 테크&AI 컨퍼런스 ｜엔비디아 법무총괄 청문회 (
-   - d-u8K5tHv6M | ongoing=False | publishedAt=2026-12-01T23:11:07Z | actualEndTime=None | effective=2026-12-01 23:11:07+00:00 | 【미국 증시 오늘의 요약】 청문회 등판한 젠슨 황과 미 정부 지분 인수설…되살아난 AI 투심에 미 증시 3일
-   - dbJsfdarw8I | ongoing=False | publishedAt=2026-12-01T22:55:29Z | actualEndTime=2026-12-01T22:35:38Z | effective=2026-12-01 22:35:38+00:00 | [26년 12월 01일 화]  젠슨 황 CEO, 미 의회 출석｜ 트럼프, '엔비디아 지분 인수 고려 중' ｜
-   - 3vx4X5qzLx4 | ongoing=False | publishedAt=2026-11-30T22:43:05Z | actualEndTime=None | effective=2026-11-30 22:43:05+00:00 | 【미국 증시 오늘의 요약】 구글 7%·앤트로픽 16% 급등! 최악의 11월 끝낸 미 증시, 연말 반등 시동 
-   - NbrnyKxyQRs | ongoing=False | publishedAt=2026-11-30T22:28:45Z | actualEndTime=2026-11-30T22:07:59Z | effective=2026-11-30 22:07:59+00:00 | [26년 11월 30일 월]  AI 관련주 반등 지속  ｜ 블랙프라이데이, 온라인 소비 사상 최고치 ｜월말,
+   - fZh4LkpCCck | ongoing=False | publishedAt=2026-12-03T22:55:38Z | actualEndTime=None | effective=2026-12-03 22:55:38+00:00 | 【미국 증시 오늘의 요약】 젠슨 황 상원 청문회 통과 속 반도체 강세! 암호화 공포에 코인 급락·보안주 급등
+   - Jdw0wFjEHiI | ongoing=False | publishedAt=2026-12-03T22:29:44Z | actualEndTime=2026-12-03T22:07:39Z | effective=2026-12-03 22:07:39+00:00 | [26년 12월 03일 목]  엔비디아 CEO, 상원 공개 청문회 ｜ AI발 보안 위협 우려에 암호화폐 급락
+   - FhYOoFXcWiM | ongoing=False | publishedAt=2026-12-02T23:00:35Z | actualEndTime=None | effective=2026-12-02 23:00:35+00:00 | 【미국 증시 오늘의 요약】 젠슨 황 청문회 여파에 AI주 제동, 다우는 7연승   -  2026/12/02
+   - YmbokAjWpLw | ongoing=False | publishedAt=2026-12-02T22:45:47Z | actualEndTime=2026-12-02T22:28:36Z | effective=2026-12-02 22:28:36+00:00 | [26년 12월 02일 화]  '가치투자의 전설' 워런 버핏 별세｜ UBS, 테크&AI 컨퍼런스 ｜엔비디아 
 
 - 설명왕 테이버
   상태: NO_TRANSCRIPT
-  제목: [미국주식 LIVE] 더 갑니꽈? 못갑니꽈??ㅣ#261202
-  URL: https://www.youtube.com/watch?v=17Bt5BdMjL4
-  publishedAt: 2026-12-02T15:36:02Z
-  actualEndTime: 2026-12-02T15:29:30Z
+  제목: [미국마감&아침시황] 해킹공포, AI 수요에는 긍정적...??ㅣ젠슨황: 사랑은 아니었다ㅣ#261204
+  URL: https://www.youtube.com/watch?v=ZnHqsLw2oOY
+  publishedAt: 2026-12-04T00:16:09Z
+  actualEndTime: 2026-12-04T00:12:54Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
-   - 17Bt5BdMjL4 | ongoing=False | publishedAt=2026-12-02T15:36:02Z | actualEndTime=2026-12-02T15:29:30Z | effective=2026-12-02 15:29:30+00:00 | [미국주식 LIVE] 더 갑니꽈? 못갑니꽈??ㅣ#261202
-   - xMYeZZUZhE8 | ongoing=False | publishedAt=2026-12-02T00:11:16Z | actualEndTime=2026-12-02T00:08:35Z | effective=2026-12-02 00:08:35+00:00 | [미국마감&아침시황] 젠슨황: 나는 억울하다!!!ㅣ지금 대장은 앤트로픽($ANT)!ㅣ마이클버리의 신규 공매도
-   - 2Gvw6FKmbuw | ongoing=False | publishedAt=2026-12-01T15:58:32Z | actualEndTime=2026-12-01T15:51:14Z | effective=2026-12-01 15:51:14+00:00 | [미국주식 LIVE] 럼프형은 무엇을 보고받고 엔비디아 지분투자를 말하는 걸까?ㅣ#261201
-   - qBQKKeH1bbo | ongoing=False | publishedAt=2026-12-01T07:00:02Z | actualEndTime=None | effective=2026-12-01 07:00:02+00:00 | 내 평단이 아니라 이평선에서 빠진다 #shorts
-   - TntydlP62A8 | ongoing=False | publishedAt=2026-12-01T03:00:20Z | actualEndTime=None | effective=2026-12-01 03:00:20+00:00 | 비트코인 2028년까지 하락한다...??
-   - AG30N1i6zJQ | ongoing=False | publishedAt=2026-12-01T00:12:26Z | actualEndTime=2026-12-01T00:09:53Z | effective=2026-12-01 00:09:53+00:00 | [미국마감&아침시황] 반등 이야기가 살살 나오네요ㅣ좋은차트 vs 나쁜차트, 구분해봅시다요ㅣ#261201
+   - ZnHqsLw2oOY | ongoing=False | publishedAt=2026-12-04T00:16:09Z | actualEndTime=2026-12-04T00:12:54Z | effective=2026-12-04 00:12:54+00:00 | [미국마감&아침시황] 해킹공포, AI 수요에는 긍정적...??ㅣ젠슨황: 사랑은 아니었다ㅣ#261204
+   - 1bFD0D29eHY | ongoing=False | publishedAt=2026-12-03T04:17:58Z | actualEndTime=None | effective=2026-12-03 04:17:58+00:00 | 내가 산 주식이 틀렸다면? 반대로 투자하는 이유
+   - 4Rt4qVLu67M | ongoing=False | publishedAt=2026-12-03T00:19:11Z | actualEndTime=2026-12-03T00:16:10Z | effective=2026-12-03 00:16:10+00:00 | [미국마감&아침시황] GTC에 등장한 젠슨황ㅣ데드켓 바운스, 이제는 차익실현...?ㅣ#261203
 
 - 내일은 투자왕 - 김단테
   상태: NO_VIDEO
   비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
+   - 8HwIkVX5Li8 | ongoing=False | publishedAt=2026-12-03T11:35:54Z | actualEndTime=None | effective=2026-12-03 11:35:54+00:00 | 인터넷 보안 붕괴? 비트코인 폭락?
+   - 3y92X55ZhjU | ongoing=False | publishedAt=2026-12-03T05:55:21Z | actualEndTime=None | effective=2026-12-03 05:55:21+00:00 | 미국 의회가 도와주는 코스피? #코스피 #전력기기 #하이닉스
    - A11pWNMcgeE | ongoing=False | publishedAt=2026-12-02T08:35:47Z | actualEndTime=None | effective=2026-12-02 08:35:47+00:00 | 한 시대가 끝났습니다.
 
 - 소수몽키
   상태: NO_VIDEO
-  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
-  후보(최신 10개) 디버그:
-   - QA44lGfgc1s | ongoing=False | publishedAt=2026-12-01T11:58:18Z | actualEndTime=None | effective=2026-12-01 11:58:18+00:00 | AI발 사이버 팬데믹 임박? 월가 천재 레오폴드의 섬뜩한 경고, 현실될까
+  비고: 최근 48시간 검색 결과 없음
