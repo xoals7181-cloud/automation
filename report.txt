@@ -1,6 +1,6 @@
 [미국 주식 시황 리포트 - 안정형]
-생성 시각: 2026-12-06 17:23 (KST)
-Run: 353 (id=47627616715)
+생성 시각: 2026-12-07 18:14 (KST)
+Run: 354 (id=47787885793)
 검색: 최근 48시간 / 최종 선택: 최근 12시간
 필터 시간 기준: 종료된 라이브는 actualEndTime, 그 외는 publishedAt
 진행중 라이브는 제외
@@ -8,55 +8,47 @@ Run: 353 (id=47627616715)
 ■ 채널별 결과
 - Bloomberg
   상태: NO_TRANSCRIPT
-  제목: Big Take: How All-Night US Stock Trading Will Change Global Markets
-  URL: https://www.youtube.com/watch?v=jEUmU4UVgLc
-  publishedAt: 2026-12-06T08:00:23Z
+  제목: Eisenkot Says He Has Coalition to Oust Netanyahu as Houthi Drone Hits Riyadh
+  URL: https://www.youtube.com/watch?v=w20BPiIPkH4
+  publishedAt: 2026-12-07T08:52:05Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
-   - jEUmU4UVgLc | ongoing=False | publishedAt=2026-12-06T08:00:23Z | actualEndTime=None | effective=2026-12-06 08:00:23+00:00 | Big Take: How All-Night US Stock Trading Will Change Global 
-   - ooXubZWKivI | ongoing=False | publishedAt=2026-12-05T19:00:03Z | actualEndTime=None | effective=2026-12-05 19:00:03+00:00 | How El Niño Is Hurting India’s Farmers
-   - OzTtLkAU7xc | ongoing=False | publishedAt=2026-12-05T17:26:34Z | actualEndTime=None | effective=2026-12-05 17:26:34+00:00 | What Huang Said Behind Closed Doors, Live at Reagan National
-   - DYWijEBrIWs | ongoing=False | publishedAt=2026-12-05T16:28:47Z | actualEndTime=None | effective=2026-12-05 16:28:47+00:00 | Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers
-   - U0382rTXsIE | ongoing=False | publishedAt=2026-12-05T16:25:32Z | actualEndTime=None | effective=2026-12-05 16:25:32+00:00 | By The Way: Headlines You May Have Missed
-   - oCwmgSw3F5Y | ongoing=False | publishedAt=2026-12-05T15:53:47Z | actualEndTime=None | effective=2026-12-05 15:53:47+00:00 | Supreme Court Weighs Gun Bans and Deportation Rules
-   - X6vwVvXT59I | ongoing=False | publishedAt=2026-12-05T15:48:46Z | actualEndTime=None | effective=2026-12-05 15:48:46+00:00 | eBay Bets on Gen Z and the Resale Market
-   - tk-fDVnKuEY | ongoing=False | publishedAt=2026-12-05T15:09:05Z | actualEndTime=None | effective=2026-12-05 15:09:05+00:00 | Former Ambassadors Weigh Trump’s Global Strategy
-   - pvEMkhEQAEo | ongoing=False | publishedAt=2026-12-05T15:00:08Z | actualEndTime=None | effective=2026-12-05 15:00:08+00:00 | How a $1 Trillion Fund Thinks About Investing for Generation
-   - SykF_h1dnDI | ongoing=False | publishedAt=2026-12-05T14:42:41Z | actualEndTime=None | effective=2026-12-05 14:42:41+00:00 | Americans Are Stacking Buy Now, Pay Later Loans
+   - w20BPiIPkH4 | ongoing=False | publishedAt=2026-12-07T08:52:05Z | actualEndTime=None | effective=2026-12-07 08:52:05+00:00 | Eisenkot Says He Has Coalition to Oust Netanyahu as Houthi D
+   - Ay4a2OniM7U | ongoing=False | publishedAt=2026-12-07T08:17:49Z | actualEndTime=None | effective=2026-12-07 08:17:49+00:00 | Tech Turmoil to Roll Into This Week: Market Analysis
+   - NezoD_6TiQo | ongoing=False | publishedAt=2026-12-07T08:14:47Z | actualEndTime=None | effective=2026-12-07 08:14:47+00:00 | Wall Street Goes 23/5 and Asian Retail Already Finds Its Fav
+   - AF3YJHiWmpM | ongoing=False | publishedAt=2026-12-07T08:09:22Z | actualEndTime=None | effective=2026-12-07 08:09:22+00:00 | AI Trade Under Scrutiny as 23/5 US Trading Kicks Off
+   - M48ZbX0G70o | ongoing=False | publishedAt=2026-12-07T07:39:46Z | actualEndTime=None | effective=2026-12-07 07:39:46+00:00 | Wall Street’s 23-Hour Trading Day Begins, Tech Stocks Domina
+   - VuiE4PlJsoY | ongoing=False | publishedAt=2026-12-07T06:18:34Z | actualEndTime=None | effective=2026-12-07 06:18:34+00:00 | Wall Street's 23-Hour Trading Day Gets Underway in Asia
+   - EjgaIZCdoT8 | ongoing=False | publishedAt=2026-12-07T06:02:35Z | actualEndTime=None | effective=2026-12-07 06:02:35+00:00 | Jensen Huang to Face More Questions as Nvidia Scandal Deepen
+   - T8Mv8_1hzdo | ongoing=False | publishedAt=2026-12-07T05:15:50Z | actualEndTime=None | effective=2026-12-07 05:15:50+00:00 | Wall Street Starts 23-hour Trading, 5 Days a Week
+   - XFjLJFrmqEs | ongoing=False | publishedAt=2026-12-07T02:55:26Z | actualEndTime=None | effective=2026-12-07 02:55:26+00:00 | India's Stock Market Bulls Retain Upper Hand After Rate Hike
+   - khQMGNArGMs | ongoing=False | publishedAt=2026-12-06T16:46:07Z | actualEndTime=None | effective=2026-12-06 16:46:07+00:00 | Bracing for Round-the-Clock Trading, CIA Director on Nvidia 
 
 - Meet Kevin
   상태: NO_VIDEO
   비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
    - Y3pwPODWXYc | ongoing=False | publishedAt=2026-12-05T14:15:32Z | actualEndTime=None | effective=2026-12-05 14:15:32+00:00 | Are they Right about Jensen? Faaaa
-   - 4u0YiJ3ures | ongoing=False | publishedAt=2026-12-05T07:25:01Z | actualEndTime=None | effective=2026-12-05 07:25:01+00:00 | The liquidation in crypto $BTC
-   - Zzcr9IICcc0 | ongoing=False | publishedAt=2026-12-04T22:18:24Z | actualEndTime=None | effective=2026-12-04 22:18:24+00:00 | Firing the CEO of Nvidia Again | 10Q Scandal
-   - orstkXlS7dg | ongoing=False | publishedAt=2026-12-04T21:09:32Z | actualEndTime=2026-12-04T21:06:07Z | effective=2026-12-04 21:06:07+00:00 | wtf is happening
-   - C5YY9jr2gv0 | ongoing=False | publishedAt=2026-12-04T14:02:06Z | actualEndTime=None | effective=2026-12-04 14:02:06+00:00 | The Economy JUST Sh*t its Pants.
 
 - 오선의 미국 증시
   상태: NO_VIDEO
-  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
-  후보(최신 10개) 디버그:
-   - VrbB7xYGSvg | ongoing=False | publishedAt=2026-12-04T23:35:22Z | actualEndTime=None | effective=2026-12-04 23:35:22+00:00 | 【미국 증시 오늘의 요약】엔비디아 7.8% 급락에 분기보고서(10-Q) 연기까지…  -  2026/12/04
-   - UMZBoky-ztw | ongoing=False | publishedAt=2026-12-04T23:15:10Z | actualEndTime=2026-12-04T22:51:20Z | effective=2026-12-04 22:51:20+00:00 | [26년 12월 04일 금]  오픈AI 매출 목표 미달 보도에 AI 관련주 급락 ｜ 비농업 취업자수, 실업률
+  비고: 최근 48시간 검색 결과 없음
 
 - 설명왕 테이버
-  상태: NO_VIDEO
-  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
+  상태: NO_TRANSCRIPT
+  제목: [미국마감&아침시황] 내 꿈은 돈복사 였는데...ㅣ#261207
+  URL: https://www.youtube.com/watch?v=DzsebBw_qmQ
+  publishedAt: 2026-12-07T00:27:36Z
+  actualEndTime: 2026-12-07T00:24:14Z
+  비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
-   - 4vRCN8V3sTQ | ongoing=False | publishedAt=2026-12-04T16:38:38Z | actualEndTime=2026-12-04T16:30:45Z | effective=2026-12-04 16:30:45+00:00 | [미국주식LIVE] 빡치네요... 고용보고서 같이 봅시다ㅣ#261204
-   - ZflrrUz0y7g | ongoing=False | publishedAt=2026-12-04T09:00:34Z | actualEndTime=None | effective=2026-12-04 09:00:34+00:00 | AI 빚 1400조, 터지면 크게 터진다 #shorts
+   - DzsebBw_qmQ | ongoing=False | publishedAt=2026-12-07T00:27:36Z | actualEndTime=2026-12-07T00:24:14Z | effective=2026-12-07 00:24:14+00:00 | [미국마감&아침시황] 내 꿈은 돈복사 였는데...ㅣ#261207
+   - qskNYZ2RCFg | ongoing=False | publishedAt=2026-12-06T09:00:32Z | actualEndTime=None | effective=2026-12-06 09:00:32+00:00 | [돌아온 주간테이버] 젠슨황(엔비디아) 청문회 넘겼더니 OpenAI 매출부진 + 해킹에 떡락한 코인까지...
 
 - 내일은 투자왕 - 김단테
   상태: NO_VIDEO
-  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
-  후보(최신 10개) 디버그:
-   - Q1ho87CcwVk | ongoing=False | publishedAt=2026-12-05T05:22:46Z | actualEndTime=None | effective=2026-12-05 05:22:46+00:00 | 존재를 위협받는 비트코인. 역대급 폭락!
-   - kJDeVJR4YQM | ongoing=False | publishedAt=2026-12-04T19:59:16Z | actualEndTime=None | effective=2026-12-04 19:59:16+00:00 | 나스닥 하락....오픈AI 매출 부진보다 더 큰 문제??
+  비고: 최근 48시간 검색 결과 없음
 
 - 소수몽키
   상태: NO_VIDEO
-  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
-  후보(최신 10개) 디버그:
-   - QT9ED8rawtQ | ongoing=False | publishedAt=2026-12-04T08:31:50Z | actualEndTime=None | effective=2026-12-04 08:31:50+00:00 | 급등 급락 증시 고변동에도 걱정 없다? 고배당 반도체 투자법
+  비고: 최근 48시간 검색 결과 없음
