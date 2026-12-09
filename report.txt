@@ -1,6 +1,6 @@
 [미국 주식 시황 리포트 - 안정형]
-생성 시각: 2026-12-08 20:29 (KST)
-Run: 355 (id=48050234233)
+생성 시각: 2026-12-09 21:10 (KST)
+Run: 356 (id=48298801496)
 검색: 최근 48시간 / 최종 선택: 최근 12시간
 필터 시간 기준: 종료된 라이브는 actualEndTime, 그 외는 publishedAt
 진행중 라이브는 제외
@@ -8,43 +8,55 @@ Run: 355 (id=48050234233)
 ■ 채널별 결과
 - Bloomberg
   상태: NO_TRANSCRIPT
-  제목: Bonds Offer Alternative to Stocks Swings: Market Analysis
-  URL: https://www.youtube.com/watch?v=DDOvwk4a7Ag
-  publishedAt: 2026-12-08T08:49:00Z
+  제목: Nvidia Scrutiny Hits AI Trade, Bloomberg's Women, Money & Power Begins
+  URL: https://www.youtube.com/watch?v=8WHVxURtf0U
+  publishedAt: 2026-12-09T11:40:29Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
-   - DDOvwk4a7Ag | ongoing=False | publishedAt=2026-12-08T08:49:00Z | actualEndTime=None | effective=2026-12-08 08:49:00+00:00 | Bonds Offer Alternative to Stocks Swings: Market Analysis
-   - C3hM_Xe3Ba8 | ongoing=False | publishedAt=2026-12-08T08:04:41Z | actualEndTime=None | effective=2026-12-08 08:04:41+00:00 | RBA Hits Pause, But Inflation Battle Is Far From Over
-   - bLh6vwckEq8 | ongoing=False | publishedAt=2026-12-08T07:54:04Z | actualEndTime=None | effective=2026-12-08 07:54:04+00:00 | Can Crypto Survive the AI and Quantum Computing Threat?
-   - rgR8t6FKjEo | ongoing=False | publishedAt=2026-12-08T07:50:01Z | actualEndTime=None | effective=2026-12-08 07:50:01+00:00 | Three Tankers Hit Near Fujairah as Attacks Threaten Gulf Oil
-   - MiqxUNbRGBw | ongoing=False | publishedAt=2026-12-08T07:47:32Z | actualEndTime=None | effective=2026-12-08 07:47:32+00:00 | AI Trade Steadies After Nvidia Turmoil
-   - wbTKq0K2Rc4 | ongoing=False | publishedAt=2026-12-08T05:52:07Z | actualEndTime=None | effective=2026-12-08 05:52:07+00:00 | Nvidia Lawyer's Testimony Raises More Questions
-   - gtcMscf5OWs | ongoing=False | publishedAt=2026-12-08T05:22:39Z | actualEndTime=None | effective=2026-12-08 05:22:39+00:00 | China Tech Stocks Extend Gains After Beijing Support Pledge
-   - Q2iNCZ4LuXY | ongoing=False | publishedAt=2026-12-08T05:16:00Z | actualEndTime=None | effective=2026-12-08 05:16:00+00:00 | Australia's Economy Weakens as RBA Battles Inflation
-   - absdc8hR5WE | ongoing=False | publishedAt=2026-12-08T05:00:29Z | actualEndTime=None | effective=2026-12-08 05:00:29+00:00 | AI Posts Are All Over LinkedIn Despite Slop Crackdown
-   - wHIFjOPV1mQ | ongoing=False | publishedAt=2026-12-08T00:03:56Z | actualEndTime=None | effective=2026-12-08 00:03:56+00:00 | Sen. Scott on Possible Govt. Shutdown, Nvidia's CEO
+   - 8WHVxURtf0U | ongoing=False | publishedAt=2026-12-09T11:40:29Z | actualEndTime=None | effective=2026-12-09 11:40:29+00:00 | Nvidia Scrutiny Hits AI Trade, Bloomberg's Women, Money & Po
+   - aqEJIjLw_cc | ongoing=False | publishedAt=2026-12-09T08:15:15Z | actualEndTime=None | effective=2026-12-09 08:15:15+00:00 | Nvidia Fears Overshadow the FOMC: Market Analysis
+   - m2lUa4oKp7g | ongoing=False | publishedAt=2026-12-09T08:06:36Z | actualEndTime=None | effective=2026-12-09 08:06:36+00:00 | US Accuses Chinese Executive in Nvidia Chip Smuggling Case
+   - ZmWmQHYer3Q | ongoing=False | publishedAt=2026-12-09T07:50:24Z | actualEndTime=None | effective=2026-12-09 07:50:24+00:00 | Houthi Strike Hits Kingdom Tower in Riyadh, Eisenkot Faces K
+   - CKosAMPc700 | ongoing=False | publishedAt=2026-12-09T06:47:40Z | actualEndTime=None | effective=2026-12-09 06:47:40+00:00 | AI Fears Hammer Tech Stocks, Threaten Bitcoin's Future, Powe
+   - tXdhZWugD6M | ongoing=False | publishedAt=2026-12-09T06:45:39Z | actualEndTime=None | effective=2026-12-09 06:45:39+00:00 | Asian Stocks Fall Ahead of Nvidia Filing, Fed Decision
+   - wnkdEtb0vto | ongoing=False | publishedAt=2026-12-09T06:33:15Z | actualEndTime=None | effective=2026-12-09 06:33:15+00:00 | Federal Reserve Seen Hiking Rates
+   - rQgJH_Ystm0 | ongoing=False | publishedAt=2026-12-09T05:21:27Z | actualEndTime=None | effective=2026-12-09 05:21:27+00:00 | US Accuses Chinese Exec of Smuggling Nvidia Chips
+   - yhYtXX0uMzc | ongoing=False | publishedAt=2026-12-09T00:26:25Z | actualEndTime=None | effective=2026-12-09 00:26:25+00:00 | Chinese CEO diverted AI chips on Megaspeed's behalf, US says
+   - sok0arkTPNo | ongoing=False | publishedAt=2026-12-09T00:05:09Z | actualEndTime=None | effective=2026-12-09 00:05:09+00:00 | Congress Running Out of Time To Avert Shutdown
 
 - Meet Kevin
-  상태: NO_VIDEO
-  비고: 최근 48시간 검색 결과 없음
+  상태: NO_TRANSCRIPT
+  제목: The Nvidia Indictments
+  URL: https://www.youtube.com/watch?v=UgG99sIEV6k
+  publishedAt: 2026-12-09T03:30:30Z
+  비고: 자막 없음/비활성화(Transcript 불가)
+  후보(최신 10개) 디버그:
+   - UgG99sIEV6k | ongoing=False | publishedAt=2026-12-09T03:30:30Z | actualEndTime=None | effective=2026-12-09 03:30:30+00:00 | The Nvidia Indictments
+   - OonYW--7ddA | ongoing=False | publishedAt=2026-12-08T22:39:41Z | actualEndTime=None | effective=2026-12-08 22:39:41+00:00 | Ah F**K.... Elon......
+   - UX6YN8XmRHw | ongoing=False | publishedAt=2026-12-08T17:55:19Z | actualEndTime=None | effective=2026-12-08 17:55:19+00:00 | Jensen *Indictment* | The Nvidia Situation is WORSENING
+   - gU_BWBtrafw | ongoing=False | publishedAt=2026-12-08T17:13:37Z | actualEndTime=2026-12-08T17:06:31Z | effective=2026-12-08 17:06:31+00:00 | BACK FROM VACATION: GREEN BABY
 
 - 오선의 미국 증시
   상태: NO_VIDEO
   비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
+   - QUmDOpFjW5g | ongoing=True | publishedAt=2026-12-09T11:57:49Z | actualEndTime=None | effective=2026-12-09 11:57:49+00:00 | [생방송]  기준금리 결정, FOMC 기자회견｜ 엔비디아, 분기보고서 제출 마감일 ｜실적발표: 브로드컴, 어
+   - RJg4U-MbwBM | ongoing=False | publishedAt=2026-12-08T23:02:10Z | actualEndTime=None | effective=2026-12-08 23:02:10+00:00 | 【미국 증시 오늘의 요약】 FOMC 금리 결정 앞두고 숨 고른 미 증시…반도체 주춤·소프트웨어 강세  -  
+   - 6RmM6uy-9VM | ongoing=False | publishedAt=2026-12-08T22:40:03Z | actualEndTime=2026-12-08T22:22:03Z | effective=2026-12-08 22:22:03+00:00 | [26년 12월 08일 화]  엔비디아 법무책임자, 청문회 증언 공개｜ 뉴욕시, 고소득층 대상 증세 추진 ｜
    - -8eiQuy0t_c | ongoing=False | publishedAt=2026-12-07T23:03:23Z | actualEndTime=None | effective=2026-12-07 23:03:23+00:00 | 【미국 증시 오늘의 요약】 엔비디아 혼란·테슬라 합병 무산에 기술주 급락…시선은 12월 FOMC로  -  2
    - Ajhva8O2qG0 | ongoing=False | publishedAt=2026-12-07T22:36:55Z | actualEndTime=2026-12-07T22:22:53Z | effective=2026-12-07 22:22:53+00:00 | [26년 12월 07일 월]  테슬라, 스페이스X와의 합병 논의 종료 ｜엔비디아, 분기보고서 제출 연기 ｜미
 
 - 설명왕 테이버
   상태: NO_TRANSCRIPT
-  제목: [미국마감&아침시황] 미국 주요 부처 연속 해킹, LG에너지솔루션 공장 STOP...ㅣ보안이 문제면 AI를 더 써야 하는거 아닌가요?ㅣ#261208
-  URL: https://www.youtube.com/watch?v=91AUtUBmLOM
-  publishedAt: 2026-12-08T00:26:00Z
-  actualEndTime: 2026-12-08T00:22:09Z
+  제목: [미국마감&아침시황] 엔비디아 꾹꾹 눌러담는 중...ㅣFOMC 호재 시그널 나왔다!?ㅣ#261209
+  URL: https://www.youtube.com/watch?v=OOnlQXftNXE
+  publishedAt: 2026-12-09T00:16:58Z
+  actualEndTime: 2026-12-09T00:14:14Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
+   - OOnlQXftNXE | ongoing=False | publishedAt=2026-12-09T00:16:58Z | actualEndTime=2026-12-09T00:14:14Z | effective=2026-12-09 00:14:14+00:00 | [미국마감&아침시황] 엔비디아 꾹꾹 눌러담는 중...ㅣFOMC 호재 시그널 나왔다!?ㅣ#261209
+   - dw57CyPwhKQ | ongoing=False | publishedAt=2026-12-08T16:12:13Z | actualEndTime=2026-12-08T16:05:56Z | effective=2026-12-08 16:05:56+00:00 | [미국주식 LIVE] 연준이 매파인건 이미 알고 있는 사실이고!! 이제는 좀 올라가즈앙!!!ㅣ#261208
    - 91AUtUBmLOM | ongoing=False | publishedAt=2026-12-08T00:26:00Z | actualEndTime=2026-12-08T00:22:09Z | effective=2026-12-08 00:22:09+00:00 | [미국마감&아침시황] 미국 주요 부처 연속 해킹, LG에너지솔루션 공장 STOP...ㅣ보안이 문제면 AI를 
-   - DzsebBw_qmQ | ongoing=False | publishedAt=2026-12-07T00:27:36Z | actualEndTime=2026-12-07T00:24:14Z | effective=2026-12-07 00:24:14+00:00 | [미국마감&아침시황] 내 꿈은 돈복사 였는데...ㅣ#261207
 
 - 내일은 투자왕 - 김단테
   상태: NO_VIDEO
@@ -56,4 +68,4 @@ Run: 355 (id=48050234233)
   상태: NO_VIDEO
   비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
-   - DiU9UPPbcgE | ongoing=False | publishedAt=2026-12-07T10:55:08Z | actualEndTime=None | effective=2026-12-07 10:55:08+00:00 | AI 때문에 기존 보안 다 무용지물? AI발 보안 대교체 사이클의 수혜주들
+   - P_W08C0kiOc | ongoing=False | publishedAt=2026-12-08T11:31:12Z | actualEndTime=None | effective=2026-12-08 11:31:12+00:00 | 빌게이츠가 쇼크 시점까지 찍었다? 섬뜩한 경고의 숨은 수혜주들
