@@ -1,6 +1,6 @@
 [미국 주식 시황 리포트 - 안정형]
-생성 시각: 2026-12-09 21:10 (KST)
-Run: 356 (id=48298801496)
+생성 시각: 2026-12-10 23:56 (KST)
+Run: 357 (id=48573904792)
 검색: 최근 48시간 / 최종 선택: 최근 12시간
 필터 시간 기준: 종료된 라이브는 actualEndTime, 그 외는 publishedAt
 진행중 라이브는 제외
@@ -8,29 +8,32 @@ Run: 356 (id=48298801496)
 ■ 채널별 결과
 - Bloomberg
   상태: NO_TRANSCRIPT
-  제목: Nvidia Scrutiny Hits AI Trade, Bloomberg's Women, Money & Power Begins
-  URL: https://www.youtube.com/watch?v=8WHVxURtf0U
-  publishedAt: 2026-12-09T11:40:29Z
+  제목: China Vows Retaliation Over Potential US Chip, AI Curbs
+  URL: https://www.youtube.com/watch?v=Ano1X4QtHIM
+  publishedAt: 2026-12-10T14:52:39Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
-   - 8WHVxURtf0U | ongoing=False | publishedAt=2026-12-09T11:40:29Z | actualEndTime=None | effective=2026-12-09 11:40:29+00:00 | Nvidia Scrutiny Hits AI Trade, Bloomberg's Women, Money & Po
-   - aqEJIjLw_cc | ongoing=False | publishedAt=2026-12-09T08:15:15Z | actualEndTime=None | effective=2026-12-09 08:15:15+00:00 | Nvidia Fears Overshadow the FOMC: Market Analysis
-   - m2lUa4oKp7g | ongoing=False | publishedAt=2026-12-09T08:06:36Z | actualEndTime=None | effective=2026-12-09 08:06:36+00:00 | US Accuses Chinese Executive in Nvidia Chip Smuggling Case
-   - ZmWmQHYer3Q | ongoing=False | publishedAt=2026-12-09T07:50:24Z | actualEndTime=None | effective=2026-12-09 07:50:24+00:00 | Houthi Strike Hits Kingdom Tower in Riyadh, Eisenkot Faces K
-   - CKosAMPc700 | ongoing=False | publishedAt=2026-12-09T06:47:40Z | actualEndTime=None | effective=2026-12-09 06:47:40+00:00 | AI Fears Hammer Tech Stocks, Threaten Bitcoin's Future, Powe
-   - tXdhZWugD6M | ongoing=False | publishedAt=2026-12-09T06:45:39Z | actualEndTime=None | effective=2026-12-09 06:45:39+00:00 | Asian Stocks Fall Ahead of Nvidia Filing, Fed Decision
-   - wnkdEtb0vto | ongoing=False | publishedAt=2026-12-09T06:33:15Z | actualEndTime=None | effective=2026-12-09 06:33:15+00:00 | Federal Reserve Seen Hiking Rates
-   - rQgJH_Ystm0 | ongoing=False | publishedAt=2026-12-09T05:21:27Z | actualEndTime=None | effective=2026-12-09 05:21:27+00:00 | US Accuses Chinese Exec of Smuggling Nvidia Chips
-   - yhYtXX0uMzc | ongoing=False | publishedAt=2026-12-09T00:26:25Z | actualEndTime=None | effective=2026-12-09 00:26:25+00:00 | Chinese CEO diverted AI chips on Megaspeed's behalf, US says
-   - sok0arkTPNo | ongoing=False | publishedAt=2026-12-09T00:05:09Z | actualEndTime=None | effective=2026-12-09 00:05:09+00:00 | Congress Running Out of Time To Avert Shutdown
+   - Ano1X4QtHIM | ongoing=False | publishedAt=2026-12-10T14:52:39Z | actualEndTime=None | effective=2026-12-10 14:52:39+00:00 | China Vows Retaliation Over Potential US Chip, AI Curbs
+   - Aoy76ytccqA | ongoing=False | publishedAt=2026-12-10T14:42:53Z | actualEndTime=None | effective=2026-12-10 14:42:53+00:00 | BlackRock’s Rieder on Fed Rate Hike, Inflation, AI Capex
+   - Aeu_MCKHsg0 | ongoing=False | publishedAt=2026-12-10T14:38:55Z | actualEndTime=None | effective=2026-12-10 14:38:55+00:00 | Fed Should Not Raise Rates Twice Next Year, JPM's Kelly Says
+   - 2GwvSKBg0QI | ongoing=False | publishedAt=2026-12-10T14:27:14Z | actualEndTime=None | effective=2026-12-10 14:27:14+00:00 | Pimco's Wilding Relieved CPI Didn't Surprise to Upside
+   - pUpgN0SnpC0 | ongoing=False | publishedAt=2026-12-10T14:18:18Z | actualEndTime=None | effective=2026-12-10 14:18:18+00:00 | US Consumer Prices Fall 0.1% in November on Lower Gas Prices
+   - t6MdarPx5EM | ongoing=False | publishedAt=2026-12-10T13:28:06Z | actualEndTime=None | effective=2026-12-10 13:28:06+00:00 | Trump Accuses Fed of Trying to Kill US Economy
+   - lEakkfefeEg | ongoing=False | publishedAt=2026-12-10T12:59:26Z | actualEndTime=None | effective=2026-12-10 12:59:26+00:00 | Stocks Fall as NScale Pauses Anthropic Data Center; Fed Put 
+   - zAJsJJF461Y | ongoing=False | publishedAt=2026-12-10T12:08:55Z | actualEndTime=None | effective=2026-12-10 12:08:55+00:00 | Nvidia Warns of ‘Material’ Fines, Nscale Highlights AI Fundi
+   - DLCSICW_2uM | ongoing=False | publishedAt=2026-12-10T09:33:04Z | actualEndTime=None | effective=2026-12-10 09:33:04+00:00 | Warsh Calms Markets After Hawkish Dots: Markets Analysis
+   - SX2eOffj2mg | ongoing=False | publishedAt=2026-12-10T08:29:38Z | actualEndTime=None | effective=2026-12-10 08:29:38+00:00 | Eisenkot Faces Knesset Confidence Vote Thursday in Bid to Re
 
 - Meet Kevin
-  상태: NO_TRANSCRIPT
-  제목: The Nvidia Indictments
-  URL: https://www.youtube.com/watch?v=UgG99sIEV6k
-  publishedAt: 2026-12-09T03:30:30Z
-  비고: 자막 없음/비활성화(Transcript 불가)
+  상태: NO_VIDEO
+  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
+   - V_JGGLLJllc | ongoing=True | publishedAt=2026-12-10T13:53:08Z | actualEndTime=None | effective=2026-12-10 13:53:08+00:00 | well then...
+   - -6l9j7431kM | ongoing=False | publishedAt=2026-12-10T01:43:59Z | actualEndTime=None | effective=2026-12-10 01:43:59+00:00 | HOLY SH*T NVIDIA'S SCANDAL FILING IS OUT
+   - 8dM7PMkYHnc | ongoing=False | publishedAt=2026-12-09T21:32:42Z | actualEndTime=None | effective=2026-12-09 21:32:42+00:00 | The Fed *JUST* F**Ked Christmas!
+   - wBegdodZOZw | ongoing=False | publishedAt=2026-12-09T20:36:42Z | actualEndTime=2026-12-09T20:31:33Z | effective=2026-12-09 20:31:33+00:00 | The FOMC *Live* Rate Hike | Warsh Rug Pull
+   - FejhvoqHO3s | ongoing=False | publishedAt=2026-12-09T16:18:42Z | actualEndTime=None | effective=2026-12-09 16:18:42+00:00 | Watch BEFORE the Fed.
+   - oQbYRBdcMes | ongoing=False | publishedAt=2026-12-09T16:05:19Z | actualEndTime=2026-12-09T16:01:38Z | effective=2026-12-09 16:01:38+00:00 | the stock market has people's panties all twisted up
    - UgG99sIEV6k | ongoing=False | publishedAt=2026-12-09T03:30:30Z | actualEndTime=None | effective=2026-12-09 03:30:30+00:00 | The Nvidia Indictments
    - OonYW--7ddA | ongoing=False | publishedAt=2026-12-08T22:39:41Z | actualEndTime=None | effective=2026-12-08 22:39:41+00:00 | Ah F**K.... Elon......
    - UX6YN8XmRHw | ongoing=False | publishedAt=2026-12-08T17:55:19Z | actualEndTime=None | effective=2026-12-08 17:55:19+00:00 | Jensen *Indictment* | The Nvidia Situation is WORSENING
@@ -40,32 +43,32 @@ Run: 356 (id=48298801496)
   상태: NO_VIDEO
   비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
-   - QUmDOpFjW5g | ongoing=True | publishedAt=2026-12-09T11:57:49Z | actualEndTime=None | effective=2026-12-09 11:57:49+00:00 | [생방송]  기준금리 결정, FOMC 기자회견｜ 엔비디아, 분기보고서 제출 마감일 ｜실적발표: 브로드컴, 어
+   - v4ECl_IQESE | ongoing=True | publishedAt=2026-12-10T11:58:23Z | actualEndTime=None | effective=2026-12-10 11:58:23+00:00 | [생방송]  소비자물가지수(CPI), 30년물 국채 경매｜ 젠슨 황 CEO, 비공개 청문회 ｜엔스케일, 자금
+   - gzJplXJirmA | ongoing=False | publishedAt=2026-12-09T23:37:24Z | actualEndTime=None | effective=2026-12-09 23:37:24+00:00 | 【미국 증시 오늘의 요약】 연준 금리 인상에도 반도체주 강세! 마이크론 급등·브로드컴 호실적·엔비디아 10-
+   - QUmDOpFjW5g | ongoing=False | publishedAt=2026-12-09T23:27:47Z | actualEndTime=2026-12-09T23:07:08Z | effective=2026-12-09 23:07:08+00:00 | [26년 12월 09일 수]  기준금리 결정, FOMC 기자회견｜ 엔비디아, 분기보고서 제출 마감일 ｜실적발
    - RJg4U-MbwBM | ongoing=False | publishedAt=2026-12-08T23:02:10Z | actualEndTime=None | effective=2026-12-08 23:02:10+00:00 | 【미국 증시 오늘의 요약】 FOMC 금리 결정 앞두고 숨 고른 미 증시…반도체 주춤·소프트웨어 강세  -  
    - 6RmM6uy-9VM | ongoing=False | publishedAt=2026-12-08T22:40:03Z | actualEndTime=2026-12-08T22:22:03Z | effective=2026-12-08 22:22:03+00:00 | [26년 12월 08일 화]  엔비디아 법무책임자, 청문회 증언 공개｜ 뉴욕시, 고소득층 대상 증세 추진 ｜
-   - -8eiQuy0t_c | ongoing=False | publishedAt=2026-12-07T23:03:23Z | actualEndTime=None | effective=2026-12-07 23:03:23+00:00 | 【미국 증시 오늘의 요약】 엔비디아 혼란·테슬라 합병 무산에 기술주 급락…시선은 12월 FOMC로  -  2
-   - Ajhva8O2qG0 | ongoing=False | publishedAt=2026-12-07T22:36:55Z | actualEndTime=2026-12-07T22:22:53Z | effective=2026-12-07 22:22:53+00:00 | [26년 12월 07일 월]  테슬라, 스페이스X와의 합병 논의 종료 ｜엔비디아, 분기보고서 제출 연기 ｜미
 
 - 설명왕 테이버
   상태: NO_TRANSCRIPT
-  제목: [미국마감&아침시황] 엔비디아 꾹꾹 눌러담는 중...ㅣFOMC 호재 시그널 나왔다!?ㅣ#261209
-  URL: https://www.youtube.com/watch?v=OOnlQXftNXE
-  publishedAt: 2026-12-09T00:16:58Z
-  actualEndTime: 2026-12-09T00:14:14Z
+  제목: 코스닥 수급, 미국 주식이 죽였습니다
+  URL: https://www.youtube.com/watch?v=d_Iol-JOEHM
+  publishedAt: 2026-12-10T09:08:21Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
+   - FchG8wYEpqo | ongoing=True | publishedAt=2026-12-10T13:02:14Z | actualEndTime=None | effective=2026-12-10 13:02:14+00:00 | [미국주식 LIVE] 대장주는 브로드컴(AVGO), 앤트로픽(ANT), 구글(GOOG)!!ㅣ#261210
+   - d_Iol-JOEHM | ongoing=False | publishedAt=2026-12-10T09:08:21Z | actualEndTime=None | effective=2026-12-10 09:08:21+00:00 | 코스닥 수급, 미국 주식이 죽였습니다
+   - B7vT0Ot3n68 | ongoing=False | publishedAt=2026-12-10T00:12:42Z | actualEndTime=2026-12-10T00:09:11Z | effective=2026-12-10 00:09:11+00:00 | [미국마감&아침시황] FOMC, 결국은 '데이타 디펜던트'ㅣ엔비디아, 분기보고서 RISK만 52,000글자 
+   - a5YyWfKcAGg | ongoing=False | publishedAt=2026-12-09T15:28:34Z | actualEndTime=2026-12-09T15:20:48Z | effective=2026-12-09 15:20:48+00:00 | [미국주식 LIVE] 오늘이 바닥이냐?ㅣ#261209
    - OOnlQXftNXE | ongoing=False | publishedAt=2026-12-09T00:16:58Z | actualEndTime=2026-12-09T00:14:14Z | effective=2026-12-09 00:14:14+00:00 | [미국마감&아침시황] 엔비디아 꾹꾹 눌러담는 중...ㅣFOMC 호재 시그널 나왔다!?ㅣ#261209
    - dw57CyPwhKQ | ongoing=False | publishedAt=2026-12-08T16:12:13Z | actualEndTime=2026-12-08T16:05:56Z | effective=2026-12-08 16:05:56+00:00 | [미국주식 LIVE] 연준이 매파인건 이미 알고 있는 사실이고!! 이제는 좀 올라가즈앙!!!ㅣ#261208
-   - 91AUtUBmLOM | ongoing=False | publishedAt=2026-12-08T00:26:00Z | actualEndTime=2026-12-08T00:22:09Z | effective=2026-12-08 00:22:09+00:00 | [미국마감&아침시황] 미국 주요 부처 연속 해킹, LG에너지솔루션 공장 STOP...ㅣ보안이 문제면 AI를 
 
 - 내일은 투자왕 - 김단테
   상태: NO_VIDEO
   비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
-   - jHPBjQDakZA | ongoing=False | publishedAt=2026-12-07T19:03:49Z | actualEndTime=None | effective=2026-12-07 19:03:49+00:00 | GPU가 남아돈다? 중국정부 도왔다? 절제절명에 빠진 젠슨황과 엔비디아
+   - hor31r4QTkw | ongoing=False | publishedAt=2026-12-09T17:20:01Z | actualEndTime=None | effective=2026-12-09 17:20:01+00:00 | 비트코인 반등의 진짜 이유
 
 - 소수몽키
   상태: NO_VIDEO
-  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
-  후보(최신 10개) 디버그:
-   - P_W08C0kiOc | ongoing=False | publishedAt=2026-12-08T11:31:12Z | actualEndTime=None | effective=2026-12-08 11:31:12+00:00 | 빌게이츠가 쇼크 시점까지 찍었다? 섬뜩한 경고의 숨은 수혜주들
+  비고: 최근 48시간 검색 결과 없음
