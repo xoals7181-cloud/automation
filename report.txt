@@ -1,6 +1,6 @@
 [미국 주식 시황 리포트 - 안정형]
-생성 시각: 2026-12-12 00:57 (KST)
-Run: 358 (id=48819358274)
+생성 시각: 2026-12-13 00:12 (KST)
+Run: 359 (id=48989970548)
 검색: 최근 48시간 / 최종 선택: 최근 12시간
 필터 시간 기준: 종료된 라이브는 actualEndTime, 그 외는 publishedAt
 진행중 라이브는 제외
@@ -8,66 +8,58 @@ Run: 358 (id=48819358274)
 ■ 채널별 결과
 - Bloomberg
   상태: NO_TRANSCRIPT
-  제목: Huang’s Apology Fails to Sway Lawmakers
-  URL: https://www.youtube.com/watch?v=gr4tYjRQtE4
-  publishedAt: 2026-12-11T15:27:41Z
+  제목: Steven Rattner on the Reality Facing the New Democratic Congress
+  URL: https://www.youtube.com/watch?v=Vo7dxdYa0FY
+  publishedAt: 2026-12-12T15:00:26Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
-   - gr4tYjRQtE4 | ongoing=False | publishedAt=2026-12-11T15:27:41Z | actualEndTime=None | effective=2026-12-11 15:27:41+00:00 | Huang’s Apology Fails to Sway Lawmakers
-   - 3v8Oh4n34iw | ongoing=False | publishedAt=2026-12-11T15:27:09Z | actualEndTime=None | effective=2026-12-11 15:27:09+00:00 | China Warns of Possible Retaliation After Nvidia Curbs
-   - kbqf8b0ZajU | ongoing=False | publishedAt=2026-12-11T15:26:40Z | actualEndTime=None | effective=2026-12-11 15:26:40+00:00 | Companies to Deploy AI at Scale in 2027: Randstad CEO
-   - m9b466OGYrE | ongoing=False | publishedAt=2026-12-11T15:25:58Z | actualEndTime=None | effective=2026-12-11 15:25:58+00:00 | Nvidia Shares Close to Wiping Bounce From Huang’s Return
-   - KzI7VDjtiX0 | ongoing=False | publishedAt=2026-12-11T15:26:12Z | actualEndTime=None | effective=2026-12-11 15:26:12+00:00 | Brent Crude Falls Below $85 for First Time Since August
-   - 7nP_lbS3UTU | ongoing=False | publishedAt=2026-12-11T15:17:17Z | actualEndTime=None | effective=2026-12-11 15:17:17+00:00 | US Government Could Start Shutting Down at Midnight
-   - C2xuw3huhJU | ongoing=False | publishedAt=2026-12-11T15:00:45Z | actualEndTime=None | effective=2026-12-11 15:00:45+00:00 | Goldman May Hire Fewer Junior Bankers Due to AI
-   - hIbxVA3m8vk | ongoing=False | publishedAt=2026-12-11T14:50:20Z | actualEndTime=None | effective=2026-12-11 14:50:20+00:00 | Huang Departs Capitol Hill After House Panel Interview
-   - TPA-6HW1nUQ | ongoing=False | publishedAt=2026-12-11T14:49:49Z | actualEndTime=None | effective=2026-12-11 14:49:49+00:00 | Jensen Huang Apology Faces Bipartisan Backlash From Lawmaker
-   - uwi_wq1Polg | ongoing=False | publishedAt=2026-12-11T12:35:55Z | actualEndTime=None | effective=2026-12-11 12:35:55+00:00 | Stocks Ease From Global Selloff, Oil Drops on Growth Concern
+   - Vo7dxdYa0FY | ongoing=False | publishedAt=2026-12-12T15:00:26Z | actualEndTime=None | effective=2026-12-12 15:00:26+00:00 | Steven Rattner on the Reality Facing the New Democratic Cong
+   - zO2P7GtD-uM | ongoing=False | publishedAt=2026-12-12T14:46:47Z | actualEndTime=None | effective=2026-12-12 14:46:47+00:00 | AI Boom Spurs ‘Revenge of the Physical World’
+   - tIjDlXX5bM4 | ongoing=False | publishedAt=2026-12-12T14:33:09Z | actualEndTime=None | effective=2026-12-12 14:33:09+00:00 | Netflix’s Greek Hit Highlights Global Streaming Appeal
+   - D6d_33YkJmQ | ongoing=False | publishedAt=2026-12-12T14:27:43Z | actualEndTime=None | effective=2026-12-12 14:27:43+00:00 | Nasdaq CEO Pushes for Global Effort to Fight Fraud
+   - UXcz5cG6U_4 | ongoing=False | publishedAt=2026-12-12T14:05:53Z | actualEndTime=None | effective=2026-12-12 14:05:53+00:00 | Congress Faces Year-End Fight Over Defense and Nvidia
+   - 3J2qpoFQkYg | ongoing=False | publishedAt=2026-12-12T13:35:13Z | actualEndTime=None | effective=2026-12-12 13:35:13+00:00 | By The Way: Headlines You May Have Missed
+   - eg0vpkqG8g0 | ongoing=False | publishedAt=2026-12-12T13:29:32Z | actualEndTime=None | effective=2026-12-12 13:29:32+00:00 | The Companies Poised to Stand Out in 2027
+   - ZK3p7MZ6A6o | ongoing=False | publishedAt=2026-12-12T13:00:28Z | actualEndTime=None | effective=2026-12-12 13:00:28+00:00 | Why America's Biggest Law Firms Keep Collapsing
+   - nzHhfnsgSQQ | ongoing=False | publishedAt=2026-12-12T12:56:09Z | actualEndTime=None | effective=2026-12-12 12:56:09+00:00 | Nvidia’s Business Model Faces Major Overhaul
+   - 9Pmt-SFka5M | ongoing=False | publishedAt=2026-12-12T11:00:37Z | actualEndTime=None | effective=2026-12-12 11:00:37+00:00 | Harry Potter and the Mostly Unstoppable Money Machine
 
 - Meet Kevin
   상태: NO_VIDEO
   비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
-   - jh7NmSAP4s0 | ongoing=True | publishedAt=2026-12-11T13:52:30Z | actualEndTime=None | effective=2026-12-11 13:52:30+00:00 | Stock Market: The Last Catalyst
+   - W7kGc3RzpDM | ongoing=False | publishedAt=2026-12-11T18:53:24Z | actualEndTime=None | effective=2026-12-11 18:53:24+00:00 | liquidated.
+   - jh7NmSAP4s0 | ongoing=False | publishedAt=2026-12-11T16:27:28Z | actualEndTime=2026-12-11T16:22:59Z | effective=2026-12-11 16:22:59+00:00 | Stock Market: The Last Catalyst
    - noNZfB0tr8o | ongoing=False | publishedAt=2026-12-11T03:25:06Z | actualEndTime=None | effective=2026-12-11 03:25:06+00:00 | The AI Bubble Pop
    - DLXD36Rx5tw | ongoing=False | publishedAt=2026-12-11T00:25:30Z | actualEndTime=None | effective=2026-12-11 00:25:30+00:00 | The UNTHINKABLE is About to Happen to Stocks (Emergency Upda
    - 5hGmTgGonhE | ongoing=False | publishedAt=2026-12-10T22:18:56Z | actualEndTime=2026-12-10T22:13:32Z | effective=2026-12-10 22:13:32+00:00 | The Stock Market Crash Resumes.
    - V_JGGLLJllc | ongoing=False | publishedAt=2026-12-10T15:40:53Z | actualEndTime=2026-12-10T15:38:25Z | effective=2026-12-10 15:38:25+00:00 | well then...
-   - -6l9j7431kM | ongoing=False | publishedAt=2026-12-10T01:43:59Z | actualEndTime=None | effective=2026-12-10 01:43:59+00:00 | HOLY SH*T NVIDIA'S SCANDAL FILING IS OUT
-   - 8dM7PMkYHnc | ongoing=False | publishedAt=2026-12-09T21:32:42Z | actualEndTime=None | effective=2026-12-09 21:32:42+00:00 | The Fed *JUST* F**Ked Christmas!
-   - wBegdodZOZw | ongoing=False | publishedAt=2026-12-09T20:36:42Z | actualEndTime=2026-12-09T20:31:33Z | effective=2026-12-09 20:31:33+00:00 | The FOMC *Live* Rate Hike | Warsh Rug Pull
-   - FejhvoqHO3s | ongoing=False | publishedAt=2026-12-09T16:18:42Z | actualEndTime=None | effective=2026-12-09 16:18:42+00:00 | Watch BEFORE the Fed.
-   - oQbYRBdcMes | ongoing=False | publishedAt=2026-12-09T16:05:19Z | actualEndTime=2026-12-09T16:01:38Z | effective=2026-12-09 16:01:38+00:00 | the stock market has people's panties all twisted up
 
 - 오선의 미국 증시
   상태: NO_VIDEO
   비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
-   - qllnNpoH2mc | ongoing=True | publishedAt=2026-12-11T11:59:40Z | actualEndTime=None | effective=2026-12-11 11:59:40+00:00 | [생방송]  유가, 이스라엘 정권 교체에 급락 ｜ 연준 연설: 굴스비, 바킨, 월러, 쿡 ｜ 텍사스, AI 
+   - IeUnJgShE9E | ongoing=False | publishedAt=2026-12-11T23:55:32Z | actualEndTime=None | effective=2026-12-11 23:55:32+00:00 | 【미국 증시 오늘의 요약】 유가 급락에 살아난 나스닥! 하지만 연준은 여전히 매파적   -  2026/12/
+   - qllnNpoH2mc | ongoing=False | publishedAt=2026-12-11T22:36:21Z | actualEndTime=2026-12-11T22:19:01Z | effective=2026-12-11 22:19:01+00:00 | [26년 12월 11일 금]  유가, 이스라엘 정권 교체에 급락 ｜ 연준 연설: 굴스비, 바킨, 월러, 쿡 
    - c3xApHfXQlA | ongoing=False | publishedAt=2026-12-10T23:03:12Z | actualEndTime=None | effective=2026-12-10 23:03:12+00:00 | 【미국 증시 오늘의 요약】 AI 자금난에 추가 금리 인상까지…나스닥 3.2% 급락   -  2026/12/1
    - v4ECl_IQESE | ongoing=False | publishedAt=2026-12-10T22:39:28Z | actualEndTime=2026-12-10T22:22:31Z | effective=2026-12-10 22:22:31+00:00 | [26년 12월 10일 목]   소비자물가지수(CPI)｜ 젠슨 황 CEO, 비공개 청문회 ｜엔스케일, 자금난
-   - gzJplXJirmA | ongoing=False | publishedAt=2026-12-09T23:37:24Z | actualEndTime=None | effective=2026-12-09 23:37:24+00:00 | 【미국 증시 오늘의 요약】 연준 금리 인상에도 반도체주 강세! 마이크론 급등·브로드컴 호실적·엔비디아 10-
-   - QUmDOpFjW5g | ongoing=False | publishedAt=2026-12-09T23:27:47Z | actualEndTime=2026-12-09T23:07:08Z | effective=2026-12-09 23:07:08+00:00 | [26년 12월 09일 수]  기준금리 결정, FOMC 기자회견｜ 엔비디아, 분기보고서 제출 마감일 ｜실적발
 
 - 설명왕 테이버
-  상태: NO_TRANSCRIPT
-  제목: [미국주식LIVE] 않이... 엔비디아 200주선은 에바참치 아니냐고ㅣ#261211
-  URL: https://www.youtube.com/watch?v=VXWivqrYwNI
-  publishedAt: 2026-12-11T15:57:03Z
-  actualEndTime: 2026-12-11T15:50:04Z
-  비고: 자막 없음/비활성화(Transcript 불가)
+  상태: NO_VIDEO
+  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
    - VXWivqrYwNI | ongoing=False | publishedAt=2026-12-11T15:57:03Z | actualEndTime=2026-12-11T15:50:04Z | effective=2026-12-11 15:50:04+00:00 | [미국주식LIVE] 않이... 엔비디아 200주선은 에바참치 아니냐고ㅣ#261211
    - xuL6ocdbuBg | ongoing=False | publishedAt=2026-12-11T00:34:49Z | actualEndTime=2026-12-11T00:31:50Z | effective=2026-12-11 00:31:50+00:00 | [미국마감&아침시황] 난리도 이런 난리가 없습니다...ㅣ엔스케일, FOMC, 물가지표(CPI) 하나씩 뜯어봅
    - FchG8wYEpqo | ongoing=False | publishedAt=2026-12-10T15:50:20Z | actualEndTime=2026-12-10T15:43:42Z | effective=2026-12-10 15:43:42+00:00 | [미국주식 LIVE] 대장주는 브로드컴(AVGO), 앤트로픽(ANT), 구글(GOOG)!!ㅣ#261210
-   - d_Iol-JOEHM | ongoing=False | publishedAt=2026-12-10T09:08:21Z | actualEndTime=None | effective=2026-12-10 09:08:21+00:00 | 코스닥 수급, 미국 주식이 죽였습니다
-   - B7vT0Ot3n68 | ongoing=False | publishedAt=2026-12-10T00:12:42Z | actualEndTime=2026-12-10T00:09:11Z | effective=2026-12-10 00:09:11+00:00 | [미국마감&아침시황] FOMC, 결국은 '데이타 디펜던트'ㅣ엔비디아, 분기보고서 RISK만 52,000글자 
 
 - 내일은 투자왕 - 김단테
-  상태: NO_VIDEO
-  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
+  상태: NO_TRANSCRIPT
+  제목: OpenAI의 역대급 위기
+  URL: https://www.youtube.com/watch?v=HiAmrG6nek0
+  publishedAt: 2026-12-12T08:18:02Z
+  비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
-   - hor31r4QTkw | ongoing=False | publishedAt=2026-12-09T17:20:01Z | actualEndTime=None | effective=2026-12-09 17:20:01+00:00 | 비트코인 반등의 진짜 이유
+   - HiAmrG6nek0 | ongoing=False | publishedAt=2026-12-12T08:18:02Z | actualEndTime=None | effective=2026-12-12 08:18:02+00:00 | OpenAI의 역대급 위기
 
 - 소수몽키
   상태: NO_VIDEO
