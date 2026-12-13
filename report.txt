@@ -1,6 +1,6 @@
 [미국 주식 시황 리포트 - 안정형]
-생성 시각: 2026-12-13 00:12 (KST)
-Run: 359 (id=48989970548)
+생성 시각: 2026-12-13 22:59 (KST)
+Run: 360 (id=49118560671)
 검색: 최근 48시간 / 최종 선택: 최근 12시간
 필터 시간 기준: 종료된 라이브는 actualEndTime, 그 외는 publishedAt
 진행중 라이브는 제외
@@ -8,32 +8,29 @@ Run: 359 (id=48989970548)
 ■ 채널별 결과
 - Bloomberg
   상태: NO_TRANSCRIPT
-  제목: Steven Rattner on the Reality Facing the New Democratic Congress
-  URL: https://www.youtube.com/watch?v=Vo7dxdYa0FY
-  publishedAt: 2026-12-12T15:00:26Z
+  제목: US Chamber’s Bradley Pushes Back on Vance’s Remarks
+  URL: https://www.youtube.com/watch?v=C4ROKh091Do
+  publishedAt: 2026-12-13T13:47:49Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
-   - Vo7dxdYa0FY | ongoing=False | publishedAt=2026-12-12T15:00:26Z | actualEndTime=None | effective=2026-12-12 15:00:26+00:00 | Steven Rattner on the Reality Facing the New Democratic Cong
-   - zO2P7GtD-uM | ongoing=False | publishedAt=2026-12-12T14:46:47Z | actualEndTime=None | effective=2026-12-12 14:46:47+00:00 | AI Boom Spurs ‘Revenge of the Physical World’
-   - tIjDlXX5bM4 | ongoing=False | publishedAt=2026-12-12T14:33:09Z | actualEndTime=None | effective=2026-12-12 14:33:09+00:00 | Netflix’s Greek Hit Highlights Global Streaming Appeal
-   - D6d_33YkJmQ | ongoing=False | publishedAt=2026-12-12T14:27:43Z | actualEndTime=None | effective=2026-12-12 14:27:43+00:00 | Nasdaq CEO Pushes for Global Effort to Fight Fraud
-   - UXcz5cG6U_4 | ongoing=False | publishedAt=2026-12-12T14:05:53Z | actualEndTime=None | effective=2026-12-12 14:05:53+00:00 | Congress Faces Year-End Fight Over Defense and Nvidia
-   - 3J2qpoFQkYg | ongoing=False | publishedAt=2026-12-12T13:35:13Z | actualEndTime=None | effective=2026-12-12 13:35:13+00:00 | By The Way: Headlines You May Have Missed
-   - eg0vpkqG8g0 | ongoing=False | publishedAt=2026-12-12T13:29:32Z | actualEndTime=None | effective=2026-12-12 13:29:32+00:00 | The Companies Poised to Stand Out in 2027
-   - ZK3p7MZ6A6o | ongoing=False | publishedAt=2026-12-12T13:00:28Z | actualEndTime=None | effective=2026-12-12 13:00:28+00:00 | Why America's Biggest Law Firms Keep Collapsing
-   - nzHhfnsgSQQ | ongoing=False | publishedAt=2026-12-12T12:56:09Z | actualEndTime=None | effective=2026-12-12 12:56:09+00:00 | Nvidia’s Business Model Faces Major Overhaul
-   - 9Pmt-SFka5M | ongoing=False | publishedAt=2026-12-12T11:00:37Z | actualEndTime=None | effective=2026-12-12 11:00:37+00:00 | Harry Potter and the Mostly Unstoppable Money Machine
+   - C4ROKh091Do | ongoing=False | publishedAt=2026-12-13T13:47:49Z | actualEndTime=None | effective=2026-12-13 13:47:49+00:00 | US Chamber’s Bradley Pushes Back on Vance’s Remarks
+   - RGo84o2wBEw | ongoing=False | publishedAt=2026-12-13T13:32:55Z | actualEndTime=None | effective=2026-12-13 13:32:55+00:00 | Israel’s New Government Faces Netanyahu Protests
+   - gvW5ooiBrZU | ongoing=False | publishedAt=2026-12-13T13:25:37Z | actualEndTime=None | effective=2026-12-13 13:25:37+00:00 | Mastercard’s Meyer Sees Global Growth Accelerating in 2027
+   - _6Uajf7TuI8 | ongoing=False | publishedAt=2026-12-13T13:21:12Z | actualEndTime=None | effective=2026-12-13 13:21:12+00:00 | San Francisco Rents Surge 22% Amid AI Boom
+   - YasqTFnk1fg | ongoing=False | publishedAt=2026-12-13T13:04:50Z | actualEndTime=None | effective=2026-12-13 13:04:50+00:00 | G20 Summit Faces Low Expectations for Progress
+   - aEprY7b9dZk | ongoing=False | publishedAt=2026-12-13T13:00:14Z | actualEndTime=None | effective=2026-12-13 13:00:14+00:00 | Why American Beef Prices Keep Going Up
+   - gvKws24bQtw | ongoing=True | publishedAt=2026-12-13T11:59:24Z | actualEndTime=None | effective=2026-12-13 11:59:24+00:00 | G20 Summit Begins in Miami; Netanyahu Vows to Fight On |  Bl
+   - kZuYeAxr6Z4 | ongoing=False | publishedAt=2026-12-12T16:45:52Z | actualEndTime=None | effective=2026-12-12 16:45:52+00:00 | G-20 Summit in Miami, Govt shutdown averted, Lutnick to Test
+   - vVxo_8GrOk0 | ongoing=False | publishedAt=2026-12-12T15:49:36Z | actualEndTime=None | effective=2026-12-12 15:49:36+00:00 | Anduril CEO Says US Must Scale Up Weapons Production
+   - OZ_PYD1V6Nw | ongoing=False | publishedAt=2026-12-12T15:41:47Z | actualEndTime=None | effective=2026-12-12 15:41:47+00:00 | Rubio and Vance Navigate Political Paths Beyond Trump
 
 - Meet Kevin
   상태: NO_VIDEO
   비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
+   - _kehORy5wEU | ongoing=False | publishedAt=2026-12-12T17:19:02Z | actualEndTime=None | effective=2026-12-12 17:19:02+00:00 | OpenAI is Collapsing.
    - W7kGc3RzpDM | ongoing=False | publishedAt=2026-12-11T18:53:24Z | actualEndTime=None | effective=2026-12-11 18:53:24+00:00 | liquidated.
    - jh7NmSAP4s0 | ongoing=False | publishedAt=2026-12-11T16:27:28Z | actualEndTime=2026-12-11T16:22:59Z | effective=2026-12-11 16:22:59+00:00 | Stock Market: The Last Catalyst
-   - noNZfB0tr8o | ongoing=False | publishedAt=2026-12-11T03:25:06Z | actualEndTime=None | effective=2026-12-11 03:25:06+00:00 | The AI Bubble Pop
-   - DLXD36Rx5tw | ongoing=False | publishedAt=2026-12-11T00:25:30Z | actualEndTime=None | effective=2026-12-11 00:25:30+00:00 | The UNTHINKABLE is About to Happen to Stocks (Emergency Upda
-   - 5hGmTgGonhE | ongoing=False | publishedAt=2026-12-10T22:18:56Z | actualEndTime=2026-12-10T22:13:32Z | effective=2026-12-10 22:13:32+00:00 | The Stock Market Crash Resumes.
-   - V_JGGLLJllc | ongoing=False | publishedAt=2026-12-10T15:40:53Z | actualEndTime=2026-12-10T15:38:25Z | effective=2026-12-10 15:38:25+00:00 | well then...
 
 - 오선의 미국 증시
   상태: NO_VIDEO
@@ -41,24 +38,22 @@ Run: 359 (id=48989970548)
   후보(최신 10개) 디버그:
    - IeUnJgShE9E | ongoing=False | publishedAt=2026-12-11T23:55:32Z | actualEndTime=None | effective=2026-12-11 23:55:32+00:00 | 【미국 증시 오늘의 요약】 유가 급락에 살아난 나스닥! 하지만 연준은 여전히 매파적   -  2026/12/
    - qllnNpoH2mc | ongoing=False | publishedAt=2026-12-11T22:36:21Z | actualEndTime=2026-12-11T22:19:01Z | effective=2026-12-11 22:19:01+00:00 | [26년 12월 11일 금]  유가, 이스라엘 정권 교체에 급락 ｜ 연준 연설: 굴스비, 바킨, 월러, 쿡 
-   - c3xApHfXQlA | ongoing=False | publishedAt=2026-12-10T23:03:12Z | actualEndTime=None | effective=2026-12-10 23:03:12+00:00 | 【미국 증시 오늘의 요약】 AI 자금난에 추가 금리 인상까지…나스닥 3.2% 급락   -  2026/12/1
-   - v4ECl_IQESE | ongoing=False | publishedAt=2026-12-10T22:39:28Z | actualEndTime=2026-12-10T22:22:31Z | effective=2026-12-10 22:22:31+00:00 | [26년 12월 10일 목]   소비자물가지수(CPI)｜ 젠슨 황 CEO, 비공개 청문회 ｜엔스케일, 자금난
 
 - 설명왕 테이버
+  상태: NO_TRANSCRIPT
+  제목: [주간 테이버] 엔비디아 10주 연속 하락, 반등 실패한 미국증시, 오라클·마이크론이 살릴까?
+  URL: https://www.youtube.com/watch?v=3Mdvn7Sp3eU
+  publishedAt: 2026-12-13T06:05:13Z
+  비고: 자막 없음/비활성화(Transcript 불가)
+  후보(최신 10개) 디버그:
+   - 3Mdvn7Sp3eU | ongoing=False | publishedAt=2026-12-13T06:05:13Z | actualEndTime=None | effective=2026-12-13 06:05:13+00:00 | [주간 테이버] 엔비디아 10주 연속 하락, 반등 실패한 미국증시, 오라클·마이크론이 살릴까?
+   - VXWivqrYwNI | ongoing=False | publishedAt=2026-12-11T15:57:03Z | actualEndTime=2026-12-11T15:50:04Z | effective=2026-12-11 15:50:04+00:00 | [미국주식LIVE] 않이... 엔비디아 200주선은 에바참치 아니냐고ㅣ#261211
+
+- 내일은 투자왕 - 김단테
   상태: NO_VIDEO
   비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
-   - VXWivqrYwNI | ongoing=False | publishedAt=2026-12-11T15:57:03Z | actualEndTime=2026-12-11T15:50:04Z | effective=2026-12-11 15:50:04+00:00 | [미국주식LIVE] 않이... 엔비디아 200주선은 에바참치 아니냐고ㅣ#261211
-   - xuL6ocdbuBg | ongoing=False | publishedAt=2026-12-11T00:34:49Z | actualEndTime=2026-12-11T00:31:50Z | effective=2026-12-11 00:31:50+00:00 | [미국마감&아침시황] 난리도 이런 난리가 없습니다...ㅣ엔스케일, FOMC, 물가지표(CPI) 하나씩 뜯어봅
-   - FchG8wYEpqo | ongoing=False | publishedAt=2026-12-10T15:50:20Z | actualEndTime=2026-12-10T15:43:42Z | effective=2026-12-10 15:43:42+00:00 | [미국주식 LIVE] 대장주는 브로드컴(AVGO), 앤트로픽(ANT), 구글(GOOG)!!ㅣ#261210
-
-- 내일은 투자왕 - 김단테
-  상태: NO_TRANSCRIPT
-  제목: OpenAI의 역대급 위기
-  URL: https://www.youtube.com/watch?v=HiAmrG6nek0
-  publishedAt: 2026-12-12T08:18:02Z
-  비고: 자막 없음/비활성화(Transcript 불가)
-  후보(최신 10개) 디버그:
+   - _YaMGXBa8HQ | ongoing=False | publishedAt=2026-12-12T16:10:24Z | actualEndTime=None | effective=2026-12-12 16:10:24+00:00 | GPT 6.3 의 목표는 숏폼드라마, 유튜버, TV, 넷플릭스 ㄷㄷㄷ
    - HiAmrG6nek0 | ongoing=False | publishedAt=2026-12-12T08:18:02Z | actualEndTime=None | effective=2026-12-12 08:18:02+00:00 | OpenAI의 역대급 위기
 
 - 소수몽키
