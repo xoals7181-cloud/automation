@@ -1,6 +1,6 @@
 [미국 주식 시황 리포트 - 안정형]
-생성 시각: 2026-12-16 20:58 (KST)
-Run: 363 (id=49791252610)
+생성 시각: 2026-12-17 15:46 (KST)
+Run: 364 (id=49994804201)
 검색: 최근 48시간 / 최종 선택: 최근 12시간
 필터 시간 기준: 종료된 라이브는 actualEndTime, 그 외는 publishedAt
 진행중 라이브는 제외
@@ -8,21 +8,21 @@ Run: 363 (id=49791252610)
 ■ 채널별 결과
 - Bloomberg
   상태: NO_TRANSCRIPT
-  제목: Fresh Jensen Huang Revelations Deepen Nvidia Scrutiny As Stock Plunges 50% from High
-  URL: https://www.youtube.com/watch?v=WSqp-j4LH_I
-  publishedAt: 2026-12-16T11:43:32Z
+  제목: How An Energy Squeeze Led The US To Overhaul Building
+  URL: https://www.youtube.com/watch?v=z_yMzljeyQg
+  publishedAt: 2026-12-17T06:30:18Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
-   - WSqp-j4LH_I | ongoing=False | publishedAt=2026-12-16T11:43:32Z | actualEndTime=None | effective=2026-12-16 11:43:32+00:00 | Fresh Jensen Huang Revelations Deepen Nvidia Scrutiny As Sto
-   - ZQjTADp_0L0 | ongoing=False | publishedAt=2026-12-16T11:29:36Z | actualEndTime=None | effective=2026-12-16 11:29:36+00:00 | Nvidia Plunges 50% From High, China Says Trump Vowed to ‘Coo
-   - UipjBURdiAY | ongoing=False | publishedAt=2026-12-16T10:45:30Z | actualEndTime=None | effective=2026-12-16 10:45:30+00:00 | Will Former FTC Chair Lina Khan Run for President? #politics
-   - 4ZFTg4YjMis | ongoing=False | publishedAt=2026-12-16T09:00:26Z | actualEndTime=None | effective=2026-12-16 09:00:26+00:00 | Nigeria Is World’s Deadliest Country After Ukraine, Report F
-   - 22-avf0s_UU | ongoing=False | publishedAt=2026-12-16T08:51:19Z | actualEndTime=None | effective=2026-12-16 08:51:19+00:00 | Nvidia Loses Half Its Value From Peak as Huang Scrutiny Deep
-   - 2PDGBP2-iqo | ongoing=False | publishedAt=2026-12-16T08:26:31Z | actualEndTime=None | effective=2026-12-16 08:26:31+00:00 | Strong Stocks Rebound Is No Green Light: Market Analysis
-   - _bULQmP_WX4 | ongoing=False | publishedAt=2026-12-16T07:51:07Z | actualEndTime=None | effective=2026-12-16 07:51:07+00:00 | Nvidia Shares Plunge 50% From High Over Jensen Huang Scandal
-   - N2BpRuwbwbg | ongoing=False | publishedAt=2026-12-16T07:45:25Z | actualEndTime=None | effective=2026-12-16 07:45:25+00:00 | Demand Rises For Assets Not Vulnerable To Cyber Attacks
-   - L2ni6UEz1-Q | ongoing=False | publishedAt=2026-12-16T07:22:13Z | actualEndTime=None | effective=2026-12-16 07:22:13+00:00 | Trump-Xi Talks Yield Little Progress on Trade & AI
-   - QZMFN2odJ_U | ongoing=False | publishedAt=2026-12-16T06:39:38Z | actualEndTime=None | effective=2026-12-16 06:39:38+00:00 | Putin Vows to Capture All of Ukraine’s Donbas by June
+   - z_yMzljeyQg | ongoing=False | publishedAt=2026-12-17T06:30:18Z | actualEndTime=None | effective=2026-12-17 06:30:18+00:00 | How An Energy Squeeze Led The US To Overhaul Building
+   - 93oz8OcaPDk | ongoing=False | publishedAt=2026-12-17T06:26:46Z | actualEndTime=None | effective=2026-12-17 06:26:46+00:00 | Anthropic Seeks $17B Financing Deal for Nvidia Chips
+   - KOBKInwgriw | ongoing=False | publishedAt=2026-12-17T06:03:30Z | actualEndTime=None | effective=2026-12-17 06:03:30+00:00 | Lutnick Strikes Combative Tone Ahead of Chips Hearing
+   - Lgo-6rLB8xI | ongoing=False | publishedAt=2026-12-17T06:00:28Z | actualEndTime=None | effective=2026-12-17 06:00:28+00:00 | Trump Hails 'Trump Route' as Canada, Mexico Pivot Away
+   - W7ewP2Sg0gY | ongoing=False | publishedAt=2026-12-17T05:00:10Z | actualEndTime=None | effective=2026-12-17 05:00:10+00:00 | Trump’s Trade Truce With India Brings Relief, But New Doubts
+   - G06WdwEQRpo | ongoing=False | publishedAt=2026-12-17T00:12:29Z | actualEndTime=None | effective=2026-12-17 00:12:29+00:00 | Congress Faces Defense Spending & FISA Bill Deadlines
+   - 8GnwS65S5f4 | ongoing=False | publishedAt=2026-12-16T23:54:37Z | actualEndTime=None | effective=2026-12-16 23:54:37+00:00 | Sen. Welch Says Lutnick Should Lose His Job
+   - E1OEi-RhooI | ongoing=False | publishedAt=2026-12-16T23:52:09Z | actualEndTime=None | effective=2026-12-16 23:52:09+00:00 | Riggleman Says Accountability May Extend Beyond Lutnick
+   - IjIgmAbAdvg | ongoing=False | publishedAt=2026-12-16T23:08:52Z | actualEndTime=None | effective=2026-12-16 23:08:52+00:00 | Chip Stocks Lead Market Rebound as Investors Rotate Back Int
+   - iE56ToVOlj4 | ongoing=False | publishedAt=2026-12-16T23:03:19Z | actualEndTime=None | effective=2026-12-16 23:03:19+00:00 | Trump Unveils Trade, Defense Deals at G20 Summit in Florida
 
 - Meet Kevin
   상태: NO_VIDEO
@@ -31,45 +31,43 @@ Run: 363 (id=49791252610)
    - 2tRjQD1WKLI | ongoing=False | publishedAt=2026-12-15T19:11:26Z | actualEndTime=None | effective=2026-12-15 19:11:26+00:00 | going to zero...
    - atln6cb8CDM | ongoing=False | publishedAt=2026-12-15T16:50:45Z | actualEndTime=None | effective=2026-12-15 16:50:45+00:00 | The UNTHINKABLE is About to Happen to Housing.
    - zNHFkkK6s1w | ongoing=False | publishedAt=2026-12-15T16:42:33Z | actualEndTime=2026-12-15T16:38:43Z | effective=2026-12-15 16:38:43+00:00 | Stock Market: Anthropic Lockups & Oracle's Bottom
-   - jXmH4PNBKms | ongoing=False | publishedAt=2026-12-14T19:06:26Z | actualEndTime=None | effective=2026-12-14 19:06:26+00:00 | The Debt Collapse is Coming Due | Stocks are NOT Prepared.
-   - WQy6xkwdmb0 | ongoing=False | publishedAt=2026-12-14T16:49:46Z | actualEndTime=2026-12-14T16:45:00Z | effective=2026-12-14 16:45:00+00:00 | Stock Market: A LUTNICK'in week.
 
 - 오선의 미국 증시
-  상태: NO_VIDEO
-  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
+  상태: NO_TRANSCRIPT
+  제목: 【미국 증시 오늘의 요약】 드디어 반등한 미국 증시…이번엔 다를까?   -  2026/12/16
+  URL: https://www.youtube.com/watch?v=eSBa7CLx9Z4
+  publishedAt: 2026-12-16T22:55:16Z
+  비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
+   - eSBa7CLx9Z4 | ongoing=False | publishedAt=2026-12-16T22:55:16Z | actualEndTime=None | effective=2026-12-16 22:55:16+00:00 | 【미국 증시 오늘의 요약】 드디어 반등한 미국 증시…이번엔 다를까?   -  2026/12/16
+   - Wazb-Zy67-Y | ongoing=False | publishedAt=2026-12-16T22:33:13Z | actualEndTime=2026-12-16T22:16:32Z | effective=2026-12-16 22:16:32+00:00 | [26년 12월 16일 수]   중국, "미·중 반도체 분야 협력 약속" ｜ 소매판매, 제조업·서비스업 PM
    - atlWZJD0IHM | ongoing=False | publishedAt=2026-12-15T23:07:11Z | actualEndTime=None | effective=2026-12-15 23:07:11+00:00 | 【미국 증시 오늘의 요약】 - 패닉은 아닌데…미국 증시에서 매수세가 사라졌다   -  2026/12/15
    - THE8Axa7bHw | ongoing=False | publishedAt=2026-12-15T22:46:53Z | actualEndTime=2026-12-15T22:30:46Z | effective=2026-12-15 22:30:46+00:00 | [26년 12월 15일 화]  PPI·G20 정상회의 ｜ 엔비디아, 아마존 AI 칩 대금 최대 1년 유예 ｜
-   - MixYoV5GHSk | ongoing=False | publishedAt=2026-12-14T23:29:31Z | actualEndTime=None | effective=2026-12-14 23:29:31+00:00 | 【미국 증시 오늘의 요약】 흔들리는 연말 증시.. 산타 랠리는 올 수 있을까?   -  2026/12/14
-   - k5fIJd-9zMk | ongoing=False | publishedAt=2026-12-14T23:07:14Z | actualEndTime=2026-12-14T22:52:46Z | effective=2026-12-14 22:52:46+00:00 | [26년 12월 14일 월]  G20 정상회의 개최 ｜ 오라클 - 실적발표 (어닝콜) ｜ 트럼프, '인도와 
 
 - 설명왕 테이버
   상태: NO_TRANSCRIPT
-  제목: [미국마감&아침시황] 와....... 어디까지 내려가는 거에여?ㅣ#261216
-  URL: https://www.youtube.com/watch?v=pb0ilfAgvME
-  publishedAt: 2026-12-16T00:13:35Z
-  actualEndTime: 2026-12-16T00:11:18Z
+  제목: [미국마감&아침시황] 트럼프 풋? 버리 콜? 레고 효과? 어쨌든 레츠고!!ㅣ애플, 드디어 항복한 메모리 구매계약ㅣ#261217
+  URL: https://www.youtube.com/watch?v=xEUOBbof5LI
+  publishedAt: 2026-12-17T00:10:51Z
+  actualEndTime: 2026-12-17T00:08:07Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
+   - xEUOBbof5LI | ongoing=False | publishedAt=2026-12-17T00:10:51Z | actualEndTime=2026-12-17T00:08:07Z | effective=2026-12-17 00:08:07+00:00 | [미국마감&아침시황] 트럼프 풋? 버리 콜? 레고 효과? 어쨌든 레츠고!!ㅣ애플, 드디어 항복한 메모리 구매
+   - hzECZZCiS6k | ongoing=False | publishedAt=2026-12-16T16:19:58Z | actualEndTime=2026-12-16T16:13:22Z | effective=2026-12-16 16:13:22+00:00 | [미국주식 LIVE] 반등 기원 1일차, 레고는 아직 많다구!!ㅣ#261216
    - pb0ilfAgvME | ongoing=False | publishedAt=2026-12-16T00:13:35Z | actualEndTime=2026-12-16T00:11:18Z | effective=2026-12-16 00:11:18+00:00 | [미국마감&아침시황] 와....... 어디까지 내려가는 거에여?ㅣ#261216
    - QgJwdgO237s | ongoing=False | publishedAt=2026-12-15T16:27:40Z | actualEndTime=2026-12-15T16:22:08Z | effective=2026-12-15 16:22:08+00:00 | 술 한잔 하고 왔읍니다ㅣ#261215
    - YQWDuoE3z5s | ongoing=False | publishedAt=2026-12-15T09:00:07Z | actualEndTime=None | effective=2026-12-15 09:00:07+00:00 | 2027년 미국 증시가 맞닥뜨릴 진짜 문제
-   - jPwFrV7lvsk | ongoing=False | publishedAt=2026-12-15T00:10:25Z | actualEndTime=2026-12-15T00:08:01Z | effective=2026-12-15 00:08:01+00:00 | [미국마감&아침시황] 엔비디아 지옥가는 중...ㅣ마소/메타 서비스 에러 발생(반도체 부족...!!!)ㅣ오라클
-   - t8E3K7asbg8 | ongoing=False | publishedAt=2026-12-14T15:42:18Z | actualEndTime=2026-12-14T15:35:48Z | effective=2026-12-14 15:35:48+00:00 | [미국주식 LIVE] ANT도 이제 슬슬...? 다음 주도주를 찾아봅시다ㅣ#261214
 
 - 내일은 투자왕 - 김단테
-  상태: NO_TRANSCRIPT
-  제목: 코스피 대반전의 이유 #코스피 #트럼프 #젠슨황
-  URL: https://www.youtube.com/watch?v=INUEN09wiik
-  publishedAt: 2026-12-16T07:35:09Z
-  비고: 자막 없음/비활성화(Transcript 불가)
+  상태: NO_VIDEO
+  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
+   - x8W1R60Wl7Q | ongoing=False | publishedAt=2026-12-16T18:31:53Z | actualEndTime=None | effective=2026-12-16 18:31:53+00:00 | 역대급 위기의 엔비디아를 마이클 버리가 샀다??? #마이클버리 #엔비디아 #젠슨황
    - INUEN09wiik | ongoing=False | publishedAt=2026-12-16T07:35:09Z | actualEndTime=None | effective=2026-12-16 07:35:09+00:00 | 코스피 대반전의 이유 #코스피 #트럼프 #젠슨황
-   - cWP3XpJ8Sag | ongoing=False | publishedAt=2026-12-15T03:20:41Z | actualEndTime=None | effective=2026-12-15 03:20:41+00:00 | 오라클이 문제인 이유 #코스피 #하이닉스 #오라클
 
 - 소수몽키
   상태: NO_VIDEO
   비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
+   - UeNAZmuubQ8 | ongoing=False | publishedAt=2026-12-16T12:46:03Z | actualEndTime=None | effective=2026-12-16 12:46:03+00:00 | '올해의 인물'로 선정되면 조심할 신호? 타임지의 저주 이번엔 깨질까
    - qrFvVRiT7BY | ongoing=False | publishedAt=2026-12-15T11:53:17Z | actualEndTime=None | effective=2026-12-15 11:53:17+00:00 | 결국 무언가 부러져야 이번 하락장 끝난다? 연준의 실수 반복될까
-   - j20BI5jMd7I | ongoing=False | publishedAt=2026-12-14T13:18:33Z | actualEndTime=None | effective=2026-12-14 13:18:33+00:00 | 엔비디아 자금줄 뚝 끊긴다?  AI 약한고리 문제 결국 터질까
