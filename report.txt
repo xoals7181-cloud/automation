@@ -1,6 +1,6 @@
 [미국 주식 시황 리포트 - 안정형]
-생성 시각: 2026-12-18 15:02 (KST)
-Run: 365 (id=50236729386)
+생성 시각: 2026-12-19 14:50 (KST)
+Run: 366 (id=50450955645)
 검색: 최근 48시간 / 최종 선택: 최근 12시간
 필터 시간 기준: 종료된 라이브는 actualEndTime, 그 외는 publishedAt
 진행중 라이브는 제외
@@ -8,28 +8,25 @@ Run: 365 (id=50236729386)
 ■ 채널별 결과
 - Bloomberg
   상태: NO_TRANSCRIPT
-  제목: AI Optimism Fuels Tech Rally, Micron's 2Q Guidance Underwhelms
-  URL: https://www.youtube.com/watch?v=mfrCqLHmsQQ
-  publishedAt: 2026-12-18T05:15:55Z
+  제목: Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review
+  URL: https://www.youtube.com/watch?v=-QY4C1Zi0l4
+  publishedAt: 2026-12-19T00:04:59Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
-   - mfrCqLHmsQQ | ongoing=False | publishedAt=2026-12-18T05:15:55Z | actualEndTime=None | effective=2026-12-18 05:15:55+00:00 | AI Optimism Fuels Tech Rally, Micron's 2Q Guidance Underwhel
-   - SDpXnHc_0yo | ongoing=False | publishedAt=2026-12-18T05:00:39Z | actualEndTime=None | effective=2026-12-18 05:00:39+00:00 | Microsoft AI CEO warns of the importance of human control ov
-   - rLwatsQ14FQ | ongoing=False | publishedAt=2026-12-18T00:22:10Z | actualEndTime=None | effective=2026-12-18 00:22:10+00:00 | Sen. Gallego Calls Lutnick Testimony a ‘Cover-Up’
-   - D37Cx46oWgc | ongoing=False | publishedAt=2026-12-18T00:15:34Z | actualEndTime=None | effective=2026-12-18 00:15:34+00:00 | Lutnick, Senators Point Blame at Tense Hearing
-   - s8r71eBa_EM | ongoing=False | publishedAt=2026-12-18T00:11:12Z | actualEndTime=None | effective=2026-12-18 00:11:12+00:00 | Sen. Ricketts Seeks More Testimony on Megaspeed Timeline
-   - sOrXSQr0-Tk | ongoing=False | publishedAt=2026-12-18T00:07:09Z | actualEndTime=None | effective=2026-12-18 00:07:09+00:00 | Sen. Rounds Questions Lutnick’s Chip Control Timeline
-   - 0jqxrqmf2uw | ongoing=False | publishedAt=2026-12-17T22:57:01Z | actualEndTime=None | effective=2026-12-17 22:57:01+00:00 | Nvidia Soars After Lutnick Testimony, Congress Overrides Eps
-   - BtDw-ZMVcRs | ongoing=False | publishedAt=2026-12-17T22:51:58Z | actualEndTime=None | effective=2026-12-17 22:51:58+00:00 | AI Rally Accelerates as Chip Stocks Stage Historic Comeback
-   - KfrFJyqpGFo | ongoing=False | publishedAt=2026-12-17T22:11:13Z | actualEndTime=None | effective=2026-12-17 22:11:13+00:00 | New York or Nowhere CEO on Growth Strategy
-   - kxE1OcpTuqY | ongoing=False | publishedAt=2026-12-17T21:43:53Z | actualEndTime=None | effective=2026-12-17 21:43:53+00:00 | Micron Sales Forecast Underwhelms Investors
+   - -QY4C1Zi0l4 | ongoing=False | publishedAt=2026-12-19T00:04:59Z | actualEndTime=None | effective=2026-12-19 00:04:59+00:00 | Wall Street Week | Making Cities Investable, Milk Tea Goes G
+   - gUXvIsatEe0 | ongoing=False | publishedAt=2026-12-18T23:35:57Z | actualEndTime=None | effective=2026-12-18 23:35:57+00:00 | Senate Prepares to Work Through Weekend
+   - oh7q4rL2IlA | ongoing=False | publishedAt=2026-12-18T23:35:28Z | actualEndTime=None | effective=2026-12-18 23:35:28+00:00 | Affordability, AI and What’s Next for Sen. Jim Justice
+   - Dz24BXW62SE | ongoing=False | publishedAt=2026-12-18T23:31:46Z | actualEndTime=None | effective=2026-12-18 23:31:46+00:00 | Esper Says China Is Getting Access to Advanced US Chips
+   - VAWr_WDsgKw | ongoing=False | publishedAt=2026-12-18T23:29:49Z | actualEndTime=None | effective=2026-12-18 23:29:49+00:00 | Hill Says Nvidia Chip Investigation Is Not Over
+   - g1sGfyFmWuE | ongoing=False | publishedAt=2026-12-18T23:01:55Z | actualEndTime=None | effective=2026-12-18 23:01:55+00:00 | Wall Street Rally Broadens as Consumer & Energy Stocks Lead
+   - usOlngcqoqE | ongoing=False | publishedAt=2026-12-18T22:49:58Z | actualEndTime=None | effective=2026-12-18 22:49:58+00:00 | Gopuff CEO on Partnership With Influencer IShowSpeed
+   - tEvaD9mBDgM | ongoing=False | publishedAt=2026-12-18T22:39:45Z | actualEndTime=None | effective=2026-12-18 22:39:45+00:00 | JD Sports CEO on Shopping Trends, Retail Outlook
+   - FfsjCVPPrxc | ongoing=False | publishedAt=2026-12-18T22:35:39Z | actualEndTime=None | effective=2026-12-18 22:35:39+00:00 | Closing Out 2026, Riding Out Volatility, ‘Cash-Maxxing’
+   - FxZTRd9tFig | ongoing=False | publishedAt=2026-12-18T22:17:36Z | actualEndTime=None | effective=2026-12-18 22:17:36+00:00 | Magnolia Bakery's Recipe for Success
 
 - Meet Kevin
-  상태: NO_TRANSCRIPT
-  제목: Lutnick's Testimony = Stocks Cheap
-  URL: https://www.youtube.com/watch?v=bQFo7WI02jI
-  publishedAt: 2026-12-17T22:49:16Z
-  비고: 자막 없음/비활성화(Transcript 불가)
+  상태: NO_VIDEO
+  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
    - bQFo7WI02jI | ongoing=False | publishedAt=2026-12-17T22:49:16Z | actualEndTime=None | effective=2026-12-17 22:49:16+00:00 | Lutnick's Testimony = Stocks Cheap
    - OqxGWzwke4k | ongoing=False | publishedAt=2026-12-17T19:13:18Z | actualEndTime=None | effective=2026-12-17 19:13:18+00:00 | Lutnick SHOCKING Testimony JUST FLIPPED the Stock Market
@@ -37,38 +34,31 @@ Run: 365 (id=50236729386)
 
 - 오선의 미국 증시
   상태: NO_TRANSCRIPT
-  제목: 【미국 증시 오늘의 요약】 사상 최대 옵션 만기 앞두고 폭등한 미국 증시  -  2026/12/17
-  URL: https://www.youtube.com/watch?v=V8wwqSMnFe8
-  publishedAt: 2026-12-17T23:45:20Z
+  제목: 【미국 증시 오늘의 요약】 AI 우려 덜어낸 미 증시 사흘 연속 강세! 역대 최대 '세 마녀의 날'도 넘겼다  -  2026/12/18
+  URL: https://www.youtube.com/watch?v=-UkWVHwAfIU
+  publishedAt: 2026-12-18T23:18:00Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
+   - -UkWVHwAfIU | ongoing=False | publishedAt=2026-12-18T23:18:00Z | actualEndTime=None | effective=2026-12-18 23:18:00+00:00 | 【미국 증시 오늘의 요약】 AI 우려 덜어낸 미 증시 사흘 연속 강세! 역대 최대 '세 마녀의 날'도 넘겼다
+   - Xpm7R3a-xcs | ongoing=False | publishedAt=2026-12-18T22:21:25Z | actualEndTime=2026-12-18T22:07:09Z | effective=2026-12-18 22:07:09+00:00 | [26년 12월 18일 금]  사상 최대 '세 마녀의 날' 옵션 만기｜ 소비자심리지수, 기대인플레이션 ｜ 마
    - V8wwqSMnFe8 | ongoing=False | publishedAt=2026-12-17T23:45:20Z | actualEndTime=None | effective=2026-12-17 23:45:20+00:00 | 【미국 증시 오늘의 요약】 사상 최대 옵션 만기 앞두고 폭등한 미국 증시  -  2026/12/17
    - OMH-291L98o | ongoing=False | publishedAt=2026-12-17T23:20:27Z | actualEndTime=2026-12-17T23:04:21Z | effective=2026-12-17 23:04:21+00:00 | [26년 12월 17일 목]  실적: 마이크론·나이키｜ 미 상무장관, 상원 청문회 ｜ 앤트로픽, 엔비디아 칩
-   - eSBa7CLx9Z4 | ongoing=False | publishedAt=2026-12-16T22:55:16Z | actualEndTime=None | effective=2026-12-16 22:55:16+00:00 | 【미국 증시 오늘의 요약】 드디어 반등한 미국 증시…이번엔 다를까?   -  2026/12/16
-   - Wazb-Zy67-Y | ongoing=False | publishedAt=2026-12-16T22:33:13Z | actualEndTime=2026-12-16T22:16:32Z | effective=2026-12-16 22:16:32+00:00 | [26년 12월 16일 수]   중국, "미·중 반도체 분야 협력 약속" ｜ 소매판매, 제조업·서비스업 PM
 
 - 설명왕 테이버
-  상태: NO_TRANSCRIPT
-  제목: [미국마감&아침시황] 당당한 러트닉, 베센트&그리어 공개저격 ㅋㅋㅋㅣ마이크론, 실적발표 이후 떡락, 왜...??ㅣ주요 차트 분석해봅시다ㅣ#261218
-  URL: https://www.youtube.com/watch?v=AMWNpu95hZg
-  publishedAt: 2026-12-18T00:11:57Z
-  actualEndTime: 2026-12-18T00:02:38Z
-  비고: 자막 없음/비활성화(Transcript 불가)
+  상태: NO_VIDEO
+  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
+   - F3dhrKel5uc | ongoing=False | publishedAt=2026-12-18T15:36:01Z | actualEndTime=2026-12-18T15:29:21Z | effective=2026-12-18 15:29:21+00:00 | [미국주식 LIVE] 마이크론 제발....!!ㅣ레고가 먼저 끝날까? 반등이 먼저 올까?ㅣ#261218
    - AMWNpu95hZg | ongoing=False | publishedAt=2026-12-18T00:11:57Z | actualEndTime=2026-12-18T00:02:38Z | effective=2026-12-18 00:02:38+00:00 | [미국마감&아침시황] 당당한 러트닉, 베센트&그리어 공개저격 ㅋㅋㅋㅣ마이크론, 실적발표 이후 떡락, 왜...
    - BJjO_-Hz8Xo | ongoing=False | publishedAt=2026-12-17T15:47:07Z | actualEndTime=2026-12-17T15:40:18Z | effective=2026-12-17 15:40:18+00:00 | [미국주식 LIVE] 찐반이니???ㅣ#261217
-   - xEUOBbof5LI | ongoing=False | publishedAt=2026-12-17T00:10:51Z | actualEndTime=2026-12-17T00:08:07Z | effective=2026-12-17 00:08:07+00:00 | [미국마감&아침시황] 트럼프 풋? 버리 콜? 레고 효과? 어쨌든 레츠고!!ㅣ애플, 드디어 항복한 메모리 구매
 
 - 내일은 투자왕 - 김단테
   상태: NO_VIDEO
   비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
+   - FXXl3o1s_H0 | ongoing=False | publishedAt=2026-12-18T17:50:14Z | actualEndTime=None | effective=2026-12-18 17:50:14+00:00 | “감당이 안 된다” 앤트로픽 생물학팀에서 지금 벌어지는 일 #앤트로픽 #생물학 #나스닥
    - CahdDumv2qc | ongoing=False | publishedAt=2026-12-17T17:31:18Z | actualEndTime=None | effective=2026-12-17 17:31:18+00:00 | 나스닥 떡상의 5가지 이유 #나스닥 #젠슨황 #구글
-   - x8W1R60Wl7Q | ongoing=False | publishedAt=2026-12-16T18:31:53Z | actualEndTime=None | effective=2026-12-16 18:31:53+00:00 | 역대급 위기의 엔비디아를 마이클 버리가 샀다??? #마이클버리 #엔비디아 #젠슨황
-   - INUEN09wiik | ongoing=False | publishedAt=2026-12-16T07:35:09Z | actualEndTime=None | effective=2026-12-16 07:35:09+00:00 | 코스피 대반전의 이유 #코스피 #트럼프 #젠슨황
 
 - 소수몽키
   상태: NO_VIDEO
-  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
-  후보(최신 10개) 디버그:
-   - UeNAZmuubQ8 | ongoing=False | publishedAt=2026-12-16T12:46:03Z | actualEndTime=None | effective=2026-12-16 12:46:03+00:00 | '올해의 인물'로 선정되면 조심할 신호? 타임지의 저주 이번엔 깨질까
+  비고: 최근 48시간 검색 결과 없음
