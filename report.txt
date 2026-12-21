@@ -1,6 +1,6 @@
 [미국 주식 시황 리포트 - 안정형]
-생성 시각: 2026-12-20 14:47 (KST)
-Run: 367 (id=50587692998)
+생성 시각: 2026-12-21 15:39 (KST)
+Run: 368 (id=50744600320)
 검색: 최근 48시간 / 최종 선택: 최근 12시간
 필터 시간 기준: 종료된 라이브는 actualEndTime, 그 외는 publishedAt
 진행중 라이브는 제외
@@ -8,21 +8,21 @@ Run: 367 (id=50587692998)
 ■ 채널별 결과
 - Bloomberg
   상태: NO_TRANSCRIPT
-  제목: Gensler Rethinks Offices, Housing and Public Spaces
-  URL: https://www.youtube.com/watch?v=YzVIdZ_TSG4
-  publishedAt: 2026-12-19T18:31:42Z
+  제목: US Senate Passes AI Chip Controls Aimed at China
+  URL: https://www.youtube.com/watch?v=zYKXHUodv3I
+  publishedAt: 2026-12-21T06:31:59Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
-   - YzVIdZ_TSG4 | ongoing=False | publishedAt=2026-12-19T18:31:42Z | actualEndTime=None | effective=2026-12-19 18:31:42+00:00 | Gensler Rethinks Offices, Housing and Public Spaces
-   - Xv8VDAa7Zac | ongoing=False | publishedAt=2026-12-19T18:22:48Z | actualEndTime=None | effective=2026-12-19 18:22:48+00:00 | AI Investment Cycle Faces Financing and Returns Concerns
-   - CgitVWN4iqE | ongoing=False | publishedAt=2026-12-19T18:08:27Z | actualEndTime=None | effective=2026-12-19 18:08:27+00:00 | Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers
-   - __Lb4-29Wkw | ongoing=False | publishedAt=2026-12-19T17:41:27Z | actualEndTime=None | effective=2026-12-19 17:41:27+00:00 | Sofar Sounds Looks to Expand Global Concert Footprint
-   - ZmvslPHsiyE | ongoing=False | publishedAt=2026-12-19T17:19:39Z | actualEndTime=None | effective=2026-12-19 17:19:39+00:00 | US Chip Export Controls Face Mounting Scrutiny Amid Nvidia C
-   - mA0vjG_0EwA | ongoing=False | publishedAt=2026-12-19T17:16:01Z | actualEndTime=None | effective=2026-12-19 17:16:01+00:00 | Trump’s Asia Policy, Luigi Mangione Sentenced, ‘Dunes-Day’ A
-   - fS7DRwnj1ks | ongoing=False | publishedAt=2026-12-19T17:12:31Z | actualEndTime=None | effective=2026-12-19 17:12:31+00:00 | Esiri Brothers Bring Virginia Woolf to Nigeria
-   - vNNvtJU74Rg | ongoing=False | publishedAt=2026-12-19T15:00:15Z | actualEndTime=None | effective=2026-12-19 15:00:15+00:00 | Why Some American Cities Come Back and Others Don’t
-   - V53E6JyTWJs | ongoing=False | publishedAt=2026-12-19T14:43:46Z | actualEndTime=None | effective=2026-12-19 14:43:46+00:00 | By The Way: Headlines You May Have Missed
-   - gbDyZaoy5SY | ongoing=False | publishedAt=2026-12-19T14:17:41Z | actualEndTime=None | effective=2026-12-19 14:17:41+00:00 | ‘Avengers’ and ‘Dune’ Fuel Box Office Revival
+   - zYKXHUodv3I | ongoing=False | publishedAt=2026-12-21T06:31:59Z | actualEndTime=None | effective=2026-12-21 06:31:59+00:00 | US Senate Passes AI Chip Controls Aimed at China
+   - HHYvr_5pkbA | ongoing=False | publishedAt=2026-12-21T06:25:26Z | actualEndTime=None | effective=2026-12-21 06:25:26+00:00 | Israel Gives Hamas Three Months to Disarm or Face Action
+   - ryVATe2W36o | ongoing=False | publishedAt=2026-12-21T06:21:05Z | actualEndTime=None | effective=2026-12-21 06:21:05+00:00 | US Senate Passes Chip Curbs as Nvidia Fallout Widens
+   - pEPkcSWeDuY | ongoing=False | publishedAt=2026-12-21T02:50:01Z | actualEndTime=None | effective=2026-12-21 02:50:01+00:00 | Indian Pharma Stocks Outshine Market in 2026
+   - yHOvJPbnCis | ongoing=False | publishedAt=2026-12-20T17:09:01Z | actualEndTime=None | effective=2026-12-20 17:09:01+00:00 | GOP Unity Tested After Trump’s Epstein Veto
+   - 4aQkz_C2Xrc | ongoing=False | publishedAt=2026-12-20T17:04:01Z | actualEndTime=None | effective=2026-12-20 17:04:01+00:00 | Bookmarked: News Stories On Our Reading List
+   - FaUnR3r_WG8 | ongoing=False | publishedAt=2026-12-20T17:02:25Z | actualEndTime=None | effective=2026-12-20 17:02:25+00:00 | JD Vance Criticized for Midterm Losses, Market Looking Ahead
+   - wsJU_rx_mno | ongoing=False | publishedAt=2026-12-20T16:41:01Z | actualEndTime=None | effective=2026-12-20 16:41:01+00:00 | Lutnick ‘Needs to Go,’ Treasury Needs Better Leadership, say
+   - 39LCzNnrquw | ongoing=False | publishedAt=2026-12-20T16:32:28Z | actualEndTime=None | effective=2026-12-20 16:32:28+00:00 | Senate Passes Chip Security Act to Tighten AI Chip Export Co
+   - KcbmX31qCz4 | ongoing=False | publishedAt=2026-12-20T16:20:00Z | actualEndTime=None | effective=2026-12-20 16:20:00+00:00 | US Employers Scale Back Spousal Health Benefits
 
 - Meet Kevin
   상태: NO_VIDEO
@@ -30,22 +30,23 @@ Run: 367 (id=50587692998)
 
 - 오선의 미국 증시
   상태: NO_VIDEO
-  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
-  후보(최신 10개) 디버그:
-   - -UkWVHwAfIU | ongoing=False | publishedAt=2026-12-18T23:18:00Z | actualEndTime=None | effective=2026-12-18 23:18:00+00:00 | 【미국 증시 오늘의 요약】 AI 우려 덜어낸 미 증시 사흘 연속 강세! 역대 최대 '세 마녀의 날'도 넘겼다
-   - Xpm7R3a-xcs | ongoing=False | publishedAt=2026-12-18T22:21:25Z | actualEndTime=2026-12-18T22:07:09Z | effective=2026-12-18 22:07:09+00:00 | [26년 12월 18일 금]  사상 최대 '세 마녀의 날' 옵션 만기｜ 소비자심리지수, 기대인플레이션 ｜ 마
+  비고: 최근 48시간 검색 결과 없음
 
 - 설명왕 테이버
-  상태: NO_VIDEO
-  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
+  상태: NO_TRANSCRIPT
+  제목: [미국마감&아침시황] 이번주, 가볍지만 중요한 일주일ㅣ#261221
+  URL: https://www.youtube.com/watch?v=ep6XmScq0B4
+  publishedAt: 2026-12-21T00:13:47Z
+  actualEndTime: 2026-12-21T00:11:44Z
+  비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
-   - F3dhrKel5uc | ongoing=False | publishedAt=2026-12-18T15:36:01Z | actualEndTime=2026-12-18T15:29:21Z | effective=2026-12-18 15:29:21+00:00 | [미국주식 LIVE] 마이크론 제발....!!ㅣ레고가 먼저 끝날까? 반등이 먼저 올까?ㅣ#261218
+   - ep6XmScq0B4 | ongoing=False | publishedAt=2026-12-21T00:13:47Z | actualEndTime=2026-12-21T00:11:44Z | effective=2026-12-21 00:11:44+00:00 | [미국마감&아침시황] 이번주, 가볍지만 중요한 일주일ㅣ#261221
+   - afTvAnvse08 | ongoing=False | publishedAt=2026-12-20T10:30:11Z | actualEndTime=None | effective=2026-12-20 10:30:11+00:00 | [이번주 차트] 엔비디아 139달러, 깨지면 절반 손절하겠읍니다!!｜주간 테이버
+   - rPdZyK4Ancs | ongoing=False | publishedAt=2026-12-20T07:16:37Z | actualEndTime=None | effective=2026-12-20 07:16:37+00:00 | 나스닥 5.5% 반등, 바닥은 지났을까?｜주간 테이버 1편 / 반등했는데 불안하다, 남은 변수는 유가와 금리
 
 - 내일은 투자왕 - 김단테
   상태: NO_VIDEO
-  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
-  후보(최신 10개) 디버그:
-   - FXXl3o1s_H0 | ongoing=False | publishedAt=2026-12-18T17:50:14Z | actualEndTime=None | effective=2026-12-18 17:50:14+00:00 | “감당이 안 된다” 앤트로픽 생물학팀에서 지금 벌어지는 일 #앤트로픽 #생물학 #나스닥
+  비고: 최근 48시간 검색 결과 없음
 
 - 소수몽키
   상태: NO_VIDEO
