@@ -1,6 +1,6 @@
 [미국 주식 시황 리포트 - 안정형]
-생성 시각: 2026-12-21 15:39 (KST)
-Run: 368 (id=50744600320)
+생성 시각: 2026-12-22 16:11 (KST)
+Run: 369 (id=50997479051)
 검색: 최근 48시간 / 최종 선택: 최근 12시간
 필터 시간 기준: 종료된 라이브는 actualEndTime, 그 외는 publishedAt
 진행중 라이브는 제외
@@ -8,46 +8,59 @@ Run: 368 (id=50744600320)
 ■ 채널별 결과
 - Bloomberg
   상태: NO_TRANSCRIPT
-  제목: US Senate Passes AI Chip Controls Aimed at China
-  URL: https://www.youtube.com/watch?v=zYKXHUodv3I
-  publishedAt: 2026-12-21T06:31:59Z
+  제목: Israel's Eisenkot to Meet Trump at Mar-a-Lago: What to Expect
+  URL: https://www.youtube.com/watch?v=PpNrXCD1WiA
+  publishedAt: 2026-12-22T06:41:51Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
-   - zYKXHUodv3I | ongoing=False | publishedAt=2026-12-21T06:31:59Z | actualEndTime=None | effective=2026-12-21 06:31:59+00:00 | US Senate Passes AI Chip Controls Aimed at China
-   - HHYvr_5pkbA | ongoing=False | publishedAt=2026-12-21T06:25:26Z | actualEndTime=None | effective=2026-12-21 06:25:26+00:00 | Israel Gives Hamas Three Months to Disarm or Face Action
-   - ryVATe2W36o | ongoing=False | publishedAt=2026-12-21T06:21:05Z | actualEndTime=None | effective=2026-12-21 06:21:05+00:00 | US Senate Passes Chip Curbs as Nvidia Fallout Widens
-   - pEPkcSWeDuY | ongoing=False | publishedAt=2026-12-21T02:50:01Z | actualEndTime=None | effective=2026-12-21 02:50:01+00:00 | Indian Pharma Stocks Outshine Market in 2026
-   - yHOvJPbnCis | ongoing=False | publishedAt=2026-12-20T17:09:01Z | actualEndTime=None | effective=2026-12-20 17:09:01+00:00 | GOP Unity Tested After Trump’s Epstein Veto
-   - 4aQkz_C2Xrc | ongoing=False | publishedAt=2026-12-20T17:04:01Z | actualEndTime=None | effective=2026-12-20 17:04:01+00:00 | Bookmarked: News Stories On Our Reading List
-   - FaUnR3r_WG8 | ongoing=False | publishedAt=2026-12-20T17:02:25Z | actualEndTime=None | effective=2026-12-20 17:02:25+00:00 | JD Vance Criticized for Midterm Losses, Market Looking Ahead
-   - wsJU_rx_mno | ongoing=False | publishedAt=2026-12-20T16:41:01Z | actualEndTime=None | effective=2026-12-20 16:41:01+00:00 | Lutnick ‘Needs to Go,’ Treasury Needs Better Leadership, say
-   - 39LCzNnrquw | ongoing=False | publishedAt=2026-12-20T16:32:28Z | actualEndTime=None | effective=2026-12-20 16:32:28+00:00 | Senate Passes Chip Security Act to Tighten AI Chip Export Co
-   - KcbmX31qCz4 | ongoing=False | publishedAt=2026-12-20T16:20:00Z | actualEndTime=None | effective=2026-12-20 16:20:00+00:00 | US Employers Scale Back Spousal Health Benefits
+   - PpNrXCD1WiA | ongoing=False | publishedAt=2026-12-22T06:41:51Z | actualEndTime=None | effective=2026-12-22 06:41:51+00:00 | Israel's Eisenkot to Meet Trump at Mar-a-Lago: What to Expec
+   - yC-1PGj_FZQ | ongoing=False | publishedAt=2026-12-22T06:00:10Z | actualEndTime=None | effective=2026-12-22 06:00:10+00:00 | How Burnham Should Handle Donald Trump
+   - y30In341p88 | ongoing=False | publishedAt=2026-12-22T05:59:51Z | actualEndTime=None | effective=2026-12-22 05:59:51+00:00 | US Passes Sweeping Chip Curbs Aimed at China
+   - Bbed4MeNE90 | ongoing=False | publishedAt=2026-12-22T05:20:09Z | actualEndTime=None | effective=2026-12-22 05:20:09+00:00 | China's Human Patients Drive Global Drug Development
+   - aNzHy3h4OLw | ongoing=False | publishedAt=2026-12-22T05:18:05Z | actualEndTime=None | effective=2026-12-22 05:18:05+00:00 | US Chip Curb Bill Heads to Trump After House Passage
+   - NX8spi3MmeM | ongoing=False | publishedAt=2026-12-22T05:00:31Z | actualEndTime=None | effective=2026-12-22 05:00:31+00:00 | Royal Caribbean Looks To Conquer Land After Wins At Sea
+   - h1wh2cFwoFk | ongoing=False | publishedAt=2026-12-21T22:19:07Z | actualEndTime=None | effective=2026-12-21 22:19:07+00:00 | Congress Passes Bills to Curb China's Access to AI Chips
+   - sP-3hB_e_fA | ongoing=False | publishedAt=2026-12-21T22:12:23Z | actualEndTime=None | effective=2026-12-21 22:12:23+00:00 | Best of Bloomberg Women, Money & Power 2026
+   - 2ijgFRyghKs | ongoing=False | publishedAt=2026-12-21T21:45:08Z | actualEndTime=None | effective=2026-12-21 21:45:08+00:00 | First Half of SpaceX Double Catch Is Complete
+   - bx9IqZOOUH4 | ongoing=False | publishedAt=2026-12-21T20:53:24Z | actualEndTime=None | effective=2026-12-21 20:53:24+00:00 | AI Buildout Under Democratic Congress
 
 - Meet Kevin
   상태: NO_VIDEO
   비고: 최근 48시간 검색 결과 없음
 
 - 오선의 미국 증시
-  상태: NO_VIDEO
-  비고: 최근 48시간 검색 결과 없음
+  상태: NO_TRANSCRIPT
+  제목: 【미국 증시 오늘의 요약】 미 증시 나흘 연속 랠리로 12월 낙폭 만회… 금리 5% 돌파 속 산타 랠리 올까?  -  2026/12/21
+  URL: https://www.youtube.com/watch?v=Mvi0YsGYJ1E
+  publishedAt: 2026-12-21T23:00:24Z
+  비고: 자막 없음/비활성화(Transcript 불가)
+  후보(최신 10개) 디버그:
+   - Mvi0YsGYJ1E | ongoing=False | publishedAt=2026-12-21T23:00:24Z | actualEndTime=None | effective=2026-12-21 23:00:24+00:00 | 【미국 증시 오늘의 요약】 미 증시 나흘 연속 랠리로 12월 낙폭 만회… 금리 5% 돌파 속 산타 랠리 올까
+   - YQgmh03fCeE | ongoing=False | publishedAt=2026-12-21T22:46:36Z | actualEndTime=2026-12-21T22:23:43Z | effective=2026-12-21 22:23:43+00:00 | [26년 12월 21일 월]  미국, 대중 AI 반도체 수출 강화 법안 통과 ｜오픈AI, 실험용 AI 모델 
 
 - 설명왕 테이버
   상태: NO_TRANSCRIPT
-  제목: [미국마감&아침시황] 이번주, 가볍지만 중요한 일주일ㅣ#261221
-  URL: https://www.youtube.com/watch?v=ep6XmScq0B4
-  publishedAt: 2026-12-21T00:13:47Z
-  actualEndTime: 2026-12-21T00:11:44Z
+  제목: [미국마감&아침시황] 반등이라고 확신할 수 없는 수급...ㅣ앤트로픽이 하락해야 삼성전자가 오르는 이유ㅣ#261222
+  URL: https://www.youtube.com/watch?v=_5wVVjYNtKU
+  publishedAt: 2026-12-22T00:10:23Z
+  actualEndTime: 2026-12-22T00:06:33Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
+   - _5wVVjYNtKU | ongoing=False | publishedAt=2026-12-22T00:10:23Z | actualEndTime=2026-12-22T00:06:33Z | effective=2026-12-22 00:06:33+00:00 | [미국마감&아침시황] 반등이라고 확신할 수 없는 수급...ㅣ앤트로픽이 하락해야 삼성전자가 오르는 이유ㅣ#26
+   - 2ipBN_lzv_4 | ongoing=False | publishedAt=2026-12-21T15:57:01Z | actualEndTime=2026-12-21T15:50:12Z | effective=2026-12-21 15:50:12+00:00 | [미국주식 LIVE] 비어있는 수급, 레고로 채워봅니다ㅣ#261221
    - ep6XmScq0B4 | ongoing=False | publishedAt=2026-12-21T00:13:47Z | actualEndTime=2026-12-21T00:11:44Z | effective=2026-12-21 00:11:44+00:00 | [미국마감&아침시황] 이번주, 가볍지만 중요한 일주일ㅣ#261221
    - afTvAnvse08 | ongoing=False | publishedAt=2026-12-20T10:30:11Z | actualEndTime=None | effective=2026-12-20 10:30:11+00:00 | [이번주 차트] 엔비디아 139달러, 깨지면 절반 손절하겠읍니다!!｜주간 테이버
    - rPdZyK4Ancs | ongoing=False | publishedAt=2026-12-20T07:16:37Z | actualEndTime=None | effective=2026-12-20 07:16:37+00:00 | 나스닥 5.5% 반등, 바닥은 지났을까?｜주간 테이버 1편 / 반등했는데 불안하다, 남은 변수는 유가와 금리
 
 - 내일은 투자왕 - 김단테
   상태: NO_VIDEO
-  비고: 최근 48시간 검색 결과 없음
+  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
+  후보(최신 10개) 디버그:
+   - 3yGgf4cMaJM | ongoing=False | publishedAt=2026-12-21T17:27:56Z | actualEndTime=None | effective=2026-12-21 17:27:56+00:00 | 사이버 보안의 코로나 시작 #사이버보안 #사이버공격 #해킹
+   - yjpWHW4HVNg | ongoing=False | publishedAt=2026-12-21T08:39:33Z | actualEndTime=None | effective=2026-12-21 08:39:33+00:00 | 코스피 상승 3가지 이유 #코스피 #앤트로픽 #현대자동차
 
 - 소수몽키
   상태: NO_VIDEO
-  비고: 최근 48시간 검색 결과 없음
+  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
+  후보(최신 10개) 디버그:
+   - Fmzo43ttsqE | ongoing=False | publishedAt=2026-12-21T11:45:14Z | actualEndTime=None | effective=2026-12-21 11:45:14+00:00 | 증시 최대 비관론자조차 강세론 전환, 쏟아지는 역발상 신호들이 연말 랠리 만들까
