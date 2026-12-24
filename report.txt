@@ -1,6 +1,6 @@
 [미국 주식 시황 리포트 - 안정형]
-생성 시각: 2026-12-23 15:46 (KST)
-Run: 370 (id=51269017849)
+생성 시각: 2026-12-24 15:54 (KST)
+Run: 371 (id=51530834761)
 검색: 최근 48시간 / 최종 선택: 최근 12시간
 필터 시간 기준: 종료된 라이브는 actualEndTime, 그 외는 publishedAt
 진행중 라이브는 제외
@@ -8,53 +8,58 @@ Run: 370 (id=51269017849)
 ■ 채널별 결과
 - Bloomberg
   상태: NO_TRANSCRIPT
-  제목: Trump Meets Eisenkot, Says No Immediate Plan to Hit Iran
-  URL: https://www.youtube.com/watch?v=ftQ7azWs2ZQ
-  publishedAt: 2026-12-23T06:01:11Z
+  제목: British Tin Can Fights for Its Own Survival
+  URL: https://www.youtube.com/watch?v=crSbgU6CpA8
+  publishedAt: 2026-12-24T06:15:19Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
-   - ftQ7azWs2ZQ | ongoing=False | publishedAt=2026-12-23T06:01:11Z | actualEndTime=None | effective=2026-12-23 06:01:11+00:00 | Trump Meets Eisenkot, Says No Immediate Plan to Hit Iran
-   - 2Pdd7v7OlQk | ongoing=False | publishedAt=2026-12-23T05:00:38Z | actualEndTime=None | effective=2026-12-23 05:00:38+00:00 | New Yorkers Splurge Before The Plaza Hotel Closes For Renova
-   - dQORzOU4uaM | ongoing=False | publishedAt=2026-12-23T04:00:09Z | actualEndTime=None | effective=2026-12-23 04:00:09+00:00 | Trump Signals Skepticism With 10 Days to Sign or Veto US Chi
-   - 1IwBEsqagGg | ongoing=False | publishedAt=2026-12-22T22:00:31Z | actualEndTime=None | effective=2026-12-22 22:00:31+00:00 | The Hidden Trap Inside Britain’s Apartment Market
-   - sgveBL7KQfo | ongoing=False | publishedAt=2026-12-22T21:17:50Z | actualEndTime=None | effective=2026-12-22 21:17:50+00:00 | Nike May Cut Ties With NBA Star LeBron James
-   - FBYNVmCL0GI | ongoing=False | publishedAt=2026-12-22T21:08:27Z | actualEndTime=None | effective=2026-12-22 21:08:27+00:00 | US Chip Export Curbs Sour Market Mood
-   - 9MsKNntad7o | ongoing=False | publishedAt=2026-12-22T21:02:57Z | actualEndTime=None | effective=2026-12-22 21:02:57+00:00 | Trump, Eisenkot Set for Mar-a-Lago Talks Tonight
-   - nvNEu35I6DE | ongoing=False | publishedAt=2026-12-22T20:35:13Z | actualEndTime=None | effective=2026-12-22 20:35:13+00:00 | SpaceX Lands Starship, Completing First-Ever Double Catch
-   - rUB9uGSxBLI | ongoing=False | publishedAt=2026-12-22T20:26:13Z | actualEndTime=None | effective=2026-12-22 20:26:13+00:00 | “Connectivity Is Fundamental” to AI: Former Sen. Gardner
-   - KPfZdZ-4muE | ongoing=False | publishedAt=2026-12-22T20:19:04Z | actualEndTime=None | effective=2026-12-22 20:19:04+00:00 | SpaceX Recovers Entire Starship Rocket After Launch
+   - crSbgU6CpA8 | ongoing=False | publishedAt=2026-12-24T06:15:19Z | actualEndTime=None | effective=2026-12-24 06:15:19+00:00 | British Tin Can Fights for Its Own Survival
+   - tkszehoxCcY | ongoing=False | publishedAt=2026-12-24T06:10:15Z | actualEndTime=None | effective=2026-12-24 06:10:15+00:00 | US-China Trade Truce at Risk From New Tech Curbs
+   - BIWfIREkE60 | ongoing=False | publishedAt=2026-12-24T05:29:18Z | actualEndTime=None | effective=2026-12-24 05:29:18+00:00 | US Says China Trade Truce Extended for Six Months
+   - 8TtUDyT0zD0 | ongoing=False | publishedAt=2026-12-24T05:00:02Z | actualEndTime=None | effective=2026-12-24 05:00:02+00:00 | Tourists Chasing Santa and Northern Lights Push One City to 
+   - J9XlKO0kLDs | ongoing=False | publishedAt=2026-12-24T04:57:41Z | actualEndTime=None | effective=2026-12-24 04:57:41+00:00 | Hello Kitty Maker Bets Big on Movies and Games
+   - mrdiq4AyHCw | ongoing=False | publishedAt=2026-12-24T04:33:30Z | actualEndTime=None | effective=2026-12-24 04:33:30+00:00 | Can JSW Become India's Next Car Giant?
+   - oaPWjwnd2z8 | ongoing=False | publishedAt=2026-12-24T04:05:55Z | actualEndTime=None | effective=2026-12-24 04:05:55+00:00 | US-China Trade Truce, Tech Rally Lift Sentiment
+   - oiYw0q1N430 | ongoing=False | publishedAt=2026-12-23T23:00:33Z | actualEndTime=None | effective=2026-12-23 23:00:33+00:00 | OpenAI’s New Tool Is Futuristic But Impractical
+   - zm1AD3S-L4s | ongoing=False | publishedAt=2026-12-23T21:50:34Z | actualEndTime=None | effective=2026-12-23 21:50:34+00:00 | Why the US-China Trade Truce Was Extended by Six Months
+   - g12Km37mZN4 | ongoing=False | publishedAt=2026-12-23T21:19:21Z | actualEndTime=None | effective=2026-12-23 21:19:21+00:00 | Trump and Xi in 2026: Four Summits, Few Breakthroughs
 
 - Meet Kevin
   상태: NO_TRANSCRIPT
-  제목: Trump JUST f**k'd stocks
-  URL: https://www.youtube.com/watch?v=8AMAF-KrsBI
-  publishedAt: 2026-12-22T20:45:54Z
+  제목: Tom Lee JUST Rugged $118 MILLION
+  URL: https://www.youtube.com/watch?v=V8DDowv_UqI
+  publishedAt: 2026-12-24T00:57:03Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
+   - V8DDowv_UqI | ongoing=False | publishedAt=2026-12-24T00:57:03Z | actualEndTime=None | effective=2026-12-24 00:57:03+00:00 | Tom Lee JUST Rugged $118 MILLION
+   - V90J7wOXENo | ongoing=False | publishedAt=2026-12-23T21:58:15Z | actualEndTime=None | effective=2026-12-23 21:58:15+00:00 | TRUMP JUST DOUBLE TACO'd!!!
+   - nEtmJm-J9Lc | ongoing=False | publishedAt=2026-12-23T21:18:58Z | actualEndTime=2026-12-23T21:16:07Z | effective=2026-12-23 21:16:07+00:00 | SANTA CLAUSE IS COMING
+   - W_RZaMOYTxg | ongoing=False | publishedAt=2026-12-23T16:17:56Z | actualEndTime=None | effective=2026-12-23 16:17:56+00:00 | the bill sucks
    - 8AMAF-KrsBI | ongoing=False | publishedAt=2026-12-22T20:45:54Z | actualEndTime=None | effective=2026-12-22 20:45:54+00:00 | Trump JUST f**k'd stocks
 
 - 오선의 미국 증시
   상태: NO_TRANSCRIPT
-  제목: 【미국 증시 오늘의 요약】 트럼프는 “두고 보겠다”…반도체 수출 규제에 엔비디아 4.6% 급락  -  2026/12/22
-  URL: https://www.youtube.com/watch?v=kRXrVBUfZ_4
-  publishedAt: 2026-12-22T23:12:05Z
+  제목: 【미국 증시 오늘의 요약】 미·중 무역 휴전 6개월 연장! 엔비디아 4.4% 반등…산타 랠리 올까?  -  2026/12/23
+  URL: https://www.youtube.com/watch?v=pkS_BvoeW8Y
+  publishedAt: 2026-12-23T23:01:05Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
+   - pkS_BvoeW8Y | ongoing=False | publishedAt=2026-12-23T23:01:05Z | actualEndTime=None | effective=2026-12-23 23:01:05+00:00 | 【미국 증시 오늘의 요약】 미·중 무역 휴전 6개월 연장! 엔비디아 4.4% 반등…산타 랠리 올까?  -  
+   - cHTfqGom994 | ongoing=False | publishedAt=2026-12-23T22:34:57Z | actualEndTime=2026-12-23T22:18:00Z | effective=2026-12-23 22:18:00+00:00 | [26년 12월 23일 수]  트럼프, 'AI법안, 서명 여부 아직 결정하지 않았다' ｜PCE 상승률｜중국,
    - kRXrVBUfZ_4 | ongoing=False | publishedAt=2026-12-22T23:12:05Z | actualEndTime=None | effective=2026-12-22 23:12:05+00:00 | 【미국 증시 오늘의 요약】 트럼프는 “두고 보겠다”…반도체 수출 규제에 엔비디아 4.6% 급락  -  202
    - PY7LkQOZdAk | ongoing=False | publishedAt=2026-12-22T22:41:23Z | actualEndTime=2026-12-22T22:19:31Z | effective=2026-12-22 22:19:31+00:00 | [26년 12월 22일 화]  미 의회, 대중국 AI 반도체 수출 규제안 통과 ｜중국, 수출통제에 맞대응 예
-   - Mvi0YsGYJ1E | ongoing=False | publishedAt=2026-12-21T23:00:24Z | actualEndTime=None | effective=2026-12-21 23:00:24+00:00 | 【미국 증시 오늘의 요약】 미 증시 나흘 연속 랠리로 12월 낙폭 만회… 금리 5% 돌파 속 산타 랠리 올까
-   - YQgmh03fCeE | ongoing=False | publishedAt=2026-12-21T22:46:36Z | actualEndTime=2026-12-21T22:23:43Z | effective=2026-12-21 22:23:43+00:00 | [26년 12월 21일 월]  미국, 대중 AI 반도체 수출 강화 법안 통과 ｜오픈AI, 실험용 AI 모델 
 
 - 설명왕 테이버
   상태: NO_TRANSCRIPT
-  제목: [미국마감&아침시황] 지금 문제는 '호르무즈'와 '경기침체'ㅣAI/반도체 규제 실효성 없다...??ㅣ#261223
-  URL: https://www.youtube.com/watch?v=1CFRKsiZU6I
-  publishedAt: 2026-12-23T00:42:32Z
-  actualEndTime: 2026-12-23T00:39:50Z
+  제목: [미국마감&아침시황] SANTA is Comming!!ㅣ대중국 관세, 6개월 추가 유예 발표ㅣ마이클버리, 브로드컴 매수!!ㅣ#261224
+  URL: https://www.youtube.com/watch?v=PuFmjQMPPMk
+  publishedAt: 2026-12-24T00:05:45Z
+  actualEndTime: 2026-12-24T00:03:04Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
+   - PuFmjQMPPMk | ongoing=False | publishedAt=2026-12-24T00:05:45Z | actualEndTime=2026-12-24T00:03:04Z | effective=2026-12-24 00:03:04+00:00 | [미국마감&아침시황] SANTA is Comming!!ㅣ대중국 관세, 6개월 추가 유예 발표ㅣ마이클버리, 브
+   - 9Ya7cpBh1BE | ongoing=False | publishedAt=2026-12-23T16:40:08Z | actualEndTime=2026-12-23T16:32:01Z | effective=2026-12-23 16:32:01+00:00 | [미국주식 LIVE] 오늘 경제지표 우다다다!! 200일선 뚫으러 가즈아!!!ㅣ#261223
    - 1CFRKsiZU6I | ongoing=False | publishedAt=2026-12-23T00:42:32Z | actualEndTime=2026-12-23T00:39:50Z | effective=2026-12-23 00:39:50+00:00 | [미국마감&아침시황] 지금 문제는 '호르무즈'와 '경기침체'ㅣAI/반도체 규제 실효성 없다...??ㅣ#261
-   - _5wVVjYNtKU | ongoing=False | publishedAt=2026-12-22T00:10:23Z | actualEndTime=2026-12-22T00:06:33Z | effective=2026-12-22 00:06:33+00:00 | [미국마감&아침시황] 반등이라고 확신할 수 없는 수급...ㅣ앤트로픽이 하락해야 삼성전자가 오르는 이유ㅣ#26
 
 - 내일은 투자왕 - 김단테
   상태: NO_VIDEO
@@ -62,12 +67,9 @@ Run: 370 (id=51269017849)
   후보(최신 10개) 디버그:
    - 8_zQ5wL14o8 | ongoing=False | publishedAt=2026-12-22T18:21:45Z | actualEndTime=None | effective=2026-12-22 18:21:45+00:00 | 트럼프 손에 달린 나스닥 ㄷㄷㄷ #트럼프 #나스닥 #반도체
    - ZLVa4q1PEMg | ongoing=False | publishedAt=2026-12-22T09:22:46Z | actualEndTime=None | effective=2026-12-22 09:22:46+00:00 | AI 시대의 생존법 (성신여대 취업특강)
-   - 3yGgf4cMaJM | ongoing=False | publishedAt=2026-12-21T17:27:56Z | actualEndTime=None | effective=2026-12-21 17:27:56+00:00 | 사이버 보안의 코로나 시작 #사이버보안 #사이버공격 #해킹
-   - yjpWHW4HVNg | ongoing=False | publishedAt=2026-12-21T08:39:33Z | actualEndTime=None | effective=2026-12-21 08:39:33+00:00 | 코스피 상승 3가지 이유 #코스피 #앤트로픽 #현대자동차
 
 - 소수몽키
   상태: NO_VIDEO
   비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
    - xvRHYoNfc4M | ongoing=False | publishedAt=2026-12-22T11:46:16Z | actualEndTime=None | effective=2026-12-22 11:46:16+00:00 | AI 해킹 공포에 아날로그가 다시 뜬다? 망한 줄 알았던 주식의 부활일까
-   - Fmzo43ttsqE | ongoing=False | publishedAt=2026-12-21T11:45:14Z | actualEndTime=None | effective=2026-12-21 11:45:14+00:00 | 증시 최대 비관론자조차 강세론 전환, 쏟아지는 역발상 신호들이 연말 랠리 만들까
