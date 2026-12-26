@@ -1,6 +1,6 @@
 [미국 주식 시황 리포트 - 안정형]
-생성 시각: 2026-12-25 16:13 (KST)
-Run: 372 (id=51745543948)
+생성 시각: 2026-12-26 15:53 (KST)
+Run: 373 (id=51911808586)
 검색: 최근 48시간 / 최종 선택: 최근 12시간
 필터 시간 기준: 종료된 라이브는 actualEndTime, 그 외는 publishedAt
 진행중 라이브는 제외
@@ -8,11 +8,12 @@ Run: 372 (id=51745543948)
 ■ 채널별 결과
 - Bloomberg
   상태: NO_TRANSCRIPT
-  제목: Charley Ellis on the Power of Compounding
-  URL: https://www.youtube.com/watch?v=pA8HGkbuhcQ
-  publishedAt: 2026-12-25T07:00:29Z
+  제목: Power On: What to Expect from OpenAI’s Voice-Controlled System
+  URL: https://www.youtube.com/watch?v=2eCs-fs4nVE
+  publishedAt: 2026-12-26T05:00:14Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
+   - 2eCs-fs4nVE | ongoing=False | publishedAt=2026-12-26T05:00:14Z | actualEndTime=None | effective=2026-12-26 05:00:14+00:00 | Power On: What to Expect from OpenAI’s Voice-Controlled Syst
    - pA8HGkbuhcQ | ongoing=False | publishedAt=2026-12-25T07:00:29Z | actualEndTime=None | effective=2026-12-25 07:00:29+00:00 | Charley Ellis on the Power of Compounding
    - YInVOvcs6Sk | ongoing=False | publishedAt=2026-12-25T06:30:39Z | actualEndTime=None | effective=2026-12-25 06:30:39+00:00 | AI Is Supercharging Criminal Cyber Attacks
    - qhDEjm2mWAc | ongoing=False | publishedAt=2026-12-25T05:00:35Z | actualEndTime=None | effective=2026-12-25 05:00:35+00:00 | Power On: Will Apple Roll Out Agentic Siri AI in 2027?
@@ -22,40 +23,26 @@ Run: 372 (id=51745543948)
    - PGLJA186xEo | ongoing=False | publishedAt=2026-12-24T16:00:06Z | actualEndTime=None | effective=2026-12-24 16:00:06+00:00 | How China Runs an Alleged Intelligence Asset Like Alice Huan
    - 9rR1K_RAeKA | ongoing=False | publishedAt=2026-12-24T15:56:09Z | actualEndTime=None | effective=2026-12-24 15:56:09+00:00 | Chelsea Clock Company Bets on Market For Heritage Pieces
    - qfQ3DMBS-Sg | ongoing=False | publishedAt=2026-12-24T14:00:02Z | actualEndTime=None | effective=2026-12-24 14:00:02+00:00 | What’s Really the Best Way To Get A Stain Out of a Shirt?
-   - k7iA127Rk0M | ongoing=False | publishedAt=2026-12-24T13:04:47Z | actualEndTime=None | effective=2026-12-24 13:04:47+00:00 | S&P 500 Set for Second Weekly Gain; US, China Extend Trade T
 
 - Meet Kevin
   상태: NO_VIDEO
   비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
+   - 5VeiijF_HJI | ongoing=False | publishedAt=2026-12-25T16:05:47Z | actualEndTime=None | effective=2026-12-25 16:05:47+00:00 | i JUST sold $4.1 million...
    - mUh-9XAFX00 | ongoing=False | publishedAt=2026-12-24T18:03:21Z | actualEndTime=2026-12-24T15:03:24Z | effective=2026-12-24 15:03:24+00:00 | **Special Course Member Livestream* [Christmas Surprise]
-   - V8DDowv_UqI | ongoing=False | publishedAt=2026-12-24T00:57:03Z | actualEndTime=None | effective=2026-12-24 00:57:03+00:00 | Tom Lee JUST Rugged $118 MILLION
-   - V90J7wOXENo | ongoing=False | publishedAt=2026-12-23T21:58:15Z | actualEndTime=None | effective=2026-12-23 21:58:15+00:00 | TRUMP JUST DOUBLE TACO'd!!!
-   - nEtmJm-J9Lc | ongoing=False | publishedAt=2026-12-23T21:18:58Z | actualEndTime=2026-12-23T21:16:07Z | effective=2026-12-23 21:16:07+00:00 | SANTA CLAUSE IS COMING
-   - W_RZaMOYTxg | ongoing=False | publishedAt=2026-12-23T16:17:56Z | actualEndTime=None | effective=2026-12-23 16:17:56+00:00 | the bill sucks
 
 - 오선의 미국 증시
-  상태: NO_TRANSCRIPT
-  제목: 【미국 증시 오늘의 요약】  산타 랠리 첫날, 미 증시 상승…트럼프, 반도체 수출 규제안 서명 예고  -  2026/12/24
-  URL: https://www.youtube.com/watch?v=COPtdXP1Z9o
-  publishedAt: 2026-12-24T23:00:03Z
-  비고: 자막 없음/비활성화(Transcript 불가)
+  상태: NO_VIDEO
+  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
    - COPtdXP1Z9o | ongoing=False | publishedAt=2026-12-24T23:00:03Z | actualEndTime=None | effective=2026-12-24 23:00:03+00:00 | 【미국 증시 오늘의 요약】  산타 랠리 첫날, 미 증시 상승…트럼프, 반도체 수출 규제안 서명 예고  -  
    - OjMM6vwhr9Q | ongoing=False | publishedAt=2026-12-24T19:31:31Z | actualEndTime=2026-12-24T19:19:57Z | effective=2026-12-24 19:19:57+00:00 | [26년 12월 24일 목]  미·중, 무역 휴전 6개월 연장 ｜러시아·우크라이나 연휴 휴전 ｜미국 경유 가
-   - pkS_BvoeW8Y | ongoing=False | publishedAt=2026-12-23T23:01:05Z | actualEndTime=None | effective=2026-12-23 23:01:05+00:00 | 【미국 증시 오늘의 요약】 미·중 무역 휴전 6개월 연장! 엔비디아 4.4% 반등…산타 랠리 올까?  -  
-   - cHTfqGom994 | ongoing=False | publishedAt=2026-12-23T22:34:57Z | actualEndTime=2026-12-23T22:18:00Z | effective=2026-12-23 22:18:00+00:00 | [26년 12월 23일 수]  트럼프, 'AI법안, 서명 여부 아직 결정하지 않았다' ｜PCE 상승률｜중국,
 
 - 설명왕 테이버
-  상태: NO_TRANSCRIPT
-  제목: [미국마감&아침시황] SANTA의 조건, 모두 갖춰졌다ㅣ근데 반도체는 왜 하락했어요...??ㅣ#261225
-  URL: https://www.youtube.com/watch?v=rCjh5QZQXrk
-  publishedAt: 2026-12-25T00:06:57Z
-  actualEndTime: 2026-12-25T00:03:46Z
-  비고: 자막 없음/비활성화(Transcript 불가)
+  상태: NO_VIDEO
+  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
    - rCjh5QZQXrk | ongoing=False | publishedAt=2026-12-25T00:06:57Z | actualEndTime=2026-12-25T00:03:46Z | effective=2026-12-25 00:03:46+00:00 | [미국마감&아침시황] SANTA의 조건, 모두 갖춰졌다ㅣ근데 반도체는 왜 하락했어요...??ㅣ#261225
-   - PuFmjQMPPMk | ongoing=False | publishedAt=2026-12-24T00:05:45Z | actualEndTime=2026-12-24T00:03:04Z | effective=2026-12-24 00:03:04+00:00 | [미국마감&아침시황] SANTA is Comming!!ㅣ대중국 관세, 6개월 추가 유예 발표ㅣ마이클버리, 브
 
 - 내일은 투자왕 - 김단테
   상태: NO_VIDEO
