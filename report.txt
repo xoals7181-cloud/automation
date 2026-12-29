@@ -1,6 +1,6 @@
 [미국 주식 시황 리포트 - 안정형]
-생성 시각: 2026-12-28 16:35 (KST)
-Run: 375 (id=52249107005)
+생성 시각: 2026-12-29 16:49 (KST)
+Run: 376 (id=52475946520)
 검색: 최근 48시간 / 최종 선택: 최근 12시간
 필터 시간 기준: 종료된 라이브는 actualEndTime, 그 외는 publishedAt
 진행중 라이브는 제외
@@ -8,45 +8,60 @@ Run: 375 (id=52249107005)
 ■ 채널별 결과
 - Bloomberg
   상태: NO_TRANSCRIPT
-  제목: Why Lab-Grown Diamonds Are Disrupting the Diamond Industry
-  URL: https://www.youtube.com/watch?v=GaCpeq6y9kg
-  publishedAt: 2026-12-28T05:00:13Z
+  제목: Trump Says US Launched ‘Precision Strike’ Against Cuba
+  URL: https://www.youtube.com/watch?v=xF8hawgzERY
+  publishedAt: 2026-12-29T05:13:43Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
-   - GaCpeq6y9kg | ongoing=False | publishedAt=2026-12-28T05:00:13Z | actualEndTime=None | effective=2026-12-28 05:00:13+00:00 | Why Lab-Grown Diamonds Are Disrupting the Diamond Industry
-   - 6i-ArmG9L7g | ongoing=False | publishedAt=2026-12-27T17:00:24Z | actualEndTime=None | effective=2026-12-27 17:00:24+00:00 | Why Botswana Wants More of De Beers as Diamond Demand Slumps
-   - s_t9kQyUKfM | ongoing=False | publishedAt=2026-12-27T16:40:52Z | actualEndTime=None | effective=2026-12-27 16:40:52+00:00 | Christmas Sunday Special
-   - ApaUNkKQNVs | ongoing=False | publishedAt=2026-12-27T14:51:40Z | actualEndTime=None | effective=2026-12-27 14:51:40+00:00 | Privacy Concerns Over ChatGPT’s Memory Feature
-   - XXws13iuJzc | ongoing=False | publishedAt=2026-12-27T13:57:38Z | actualEndTime=None | effective=2026-12-27 13:57:38+00:00 | Dining and Food Trends to Watch in 2027
-   - vHgzDfs3jd4 | ongoing=False | publishedAt=2026-12-27T13:34:22Z | actualEndTime=None | effective=2026-12-27 13:34:22+00:00 | Inflation, AI and Politics Shape Wall Street’s Outlook
-   - lSjVBA8tn2U | ongoing=False | publishedAt=2026-12-26T17:52:51Z | actualEndTime=None | effective=2026-12-26 17:52:51+00:00 | Christmas Saturday Special
-   - siaje1891dg | ongoing=False | publishedAt=2026-12-26T14:47:42Z | actualEndTime=None | effective=2026-12-26 14:47:42+00:00 | MLB Lockout Threatens 2027 Baseball Season
-   - tLP_CX0-82c | ongoing=False | publishedAt=2026-12-26T14:00:36Z | actualEndTime=None | effective=2026-12-26 14:00:36+00:00 | Power On: Will the Smart Glass Market Overcome Privacy Conce
+   - xF8hawgzERY | ongoing=False | publishedAt=2026-12-29T05:13:43Z | actualEndTime=None | effective=2026-12-29 05:13:43+00:00 | Trump Says US Launched ‘Precision Strike’ Against Cuba
+   - JCXGiVJ41yw | ongoing=False | publishedAt=2026-12-29T05:14:12Z | actualEndTime=None | effective=2026-12-29 05:14:12+00:00 | Megaspeed Charged in Singapore Probe of Nvidia Diversion
+   - nEIU53lVb9Q | ongoing=False | publishedAt=2026-12-28T23:06:43Z | actualEndTime=None | effective=2026-12-28 23:06:43+00:00 | Cuba Calls US Attack an Unjustified Act of Aggression
+   - 69LBvwnrSOQ | ongoing=False | publishedAt=2026-12-28T23:07:15Z | actualEndTime=None | effective=2026-12-28 23:07:15+00:00 | Trump Strikes Cuba, Targeting Naval Shipyard
+   - LSZ6N3aYXP8 | ongoing=False | publishedAt=2026-12-28T23:06:25Z | actualEndTime=None | effective=2026-12-28 23:06:25+00:00 | Trump to Let China Chip Curbs Become Law, Risking Trade Truc
+   - 7alAJb_LRBo | ongoing=False | publishedAt=2026-12-28T23:04:39Z | actualEndTime=None | effective=2026-12-28 23:04:39+00:00 | Signs Cubans 'Willing to Talk', Says Brig. Gen. Mark Kimmitt
+   - 5r8VPh3BlVg | ongoing=False | publishedAt=2026-12-28T22:21:28Z | actualEndTime=None | effective=2026-12-28 22:21:28+00:00 | Bloomingdale’s CEO on Holiday Shopping Outlook
+   - ywuMH1WPtjg | ongoing=False | publishedAt=2026-12-28T21:42:58Z | actualEndTime=None | effective=2026-12-28 21:42:58+00:00 | Nordstrom Forges Path Forward as a Private Company
+   - lK9dKNGasgE | ongoing=False | publishedAt=2026-12-28T19:59:19Z | actualEndTime=None | effective=2026-12-28 19:59:19+00:00 | US Targets Cuban Drone and Missile Sites
+   - 8pxgMf_eksU | ongoing=False | publishedAt=2026-12-28T19:24:11Z | actualEndTime=None | effective=2026-12-28 19:24:11+00:00 | Trump 'Not Afraid to Lead' on Cuba, Says Haley Stevens
 
 - Meet Kevin
   상태: NO_VIDEO
-  비고: 최근 48시간 검색 결과 없음
+  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
+  후보(최신 10개) 디버그:
+   - h0M2hC2mYQE | ongoing=False | publishedAt=2026-12-28T17:01:34Z | actualEndTime=None | effective=2026-12-28 17:01:34+00:00 | Why Trump JUST Bombed Cuba [Full Details]
+   - A4MGUpmAajM | ongoing=False | publishedAt=2026-12-28T16:12:34Z | actualEndTime=2026-12-28T16:07:35Z | effective=2026-12-28 16:07:35+00:00 | US ATTACKS CUBA
 
 - 오선의 미국 증시
-  상태: NO_VIDEO
-  비고: 최근 48시간 검색 결과 없음
+  상태: NO_TRANSCRIPT
+  제목: 【미국 증시 오늘의 요약】  쿠바 공습에도 낙폭 줄인 미국 증시…반도체는 반등  -  2026/12/28
+  URL: https://www.youtube.com/watch?v=elBU1I3kssE
+  publishedAt: 2026-12-28T22:55:20Z
+  비고: 자막 없음/비활성화(Transcript 불가)
+  후보(최신 10개) 디버그:
+   - elBU1I3kssE | ongoing=False | publishedAt=2026-12-28T22:55:20Z | actualEndTime=None | effective=2026-12-28 22:55:20+00:00 | 【미국 증시 오늘의 요약】  쿠바 공습에도 낙폭 줄인 미국 증시…반도체는 반등  -  2026/12/28
+   - 66JP1GzAXYA | ongoing=False | publishedAt=2026-12-28T22:36:46Z | actualEndTime=2026-12-28T22:19:44Z | effective=2026-12-28 22:19:44+00:00 | [26년 12월 28일 월]  트럼프, '쿠바 정밀 타격' ｜트럼프, 반도체 수출 규제안 서명 없이 법제화 
 
 - 설명왕 테이버
   상태: NO_TRANSCRIPT
-  제목: [미국마감&아침시황] 반도체 규제 1월 1일 통과, 이제는 지겹네요...ㅣSANTA vs SATAN... 제발!!ㅣ#261228
-  URL: https://www.youtube.com/watch?v=TY_AeqBYk5U
-  publishedAt: 2026-12-28T00:09:36Z
-  actualEndTime: 2026-12-28T00:06:34Z
+  제목: [미국마감&아침시황] 트럼프: 공격 징후 없었지만, 공격했다ㅣ푸틴: 유럽에 사과한다ㅣCXMT, 미국 규제 목록에서 제외...?ㅣ#261229
+  URL: https://www.youtube.com/watch?v=DvQXkhUFG9c
+  publishedAt: 2026-12-29T00:12:15Z
+  actualEndTime: 2026-12-29T00:08:39Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
+   - DvQXkhUFG9c | ongoing=False | publishedAt=2026-12-29T00:12:15Z | actualEndTime=2026-12-29T00:08:39Z | effective=2026-12-29 00:08:39+00:00 | [미국마감&아침시황] 트럼프: 공격 징후 없었지만, 공격했다ㅣ푸틴: 유럽에 사과한다ㅣCXMT, 미국 규제 목
+   - HmWnZBzbFyo | ongoing=False | publishedAt=2026-12-28T16:03:51Z | actualEndTime=2026-12-28T15:58:15Z | effective=2026-12-28 15:58:15+00:00 | [미국주식 LIVE] 쿠바 공습, 트럼프는 왜 또 전쟁을 원할까?ㅣ중국, AI 규제법 초안 발표 ㅣ#2612
    - TY_AeqBYk5U | ongoing=False | publishedAt=2026-12-28T00:09:36Z | actualEndTime=2026-12-28T00:06:34Z | effective=2026-12-28 00:06:34+00:00 | [미국마감&아침시황] 반도체 규제 1월 1일 통과, 이제는 지겹네요...ㅣSANTA vs SATAN... 제
-   - 0oNpj3V-4g0 | ongoing=False | publishedAt=2026-12-27T06:00:28Z | actualEndTime=None | effective=2026-12-27 06:00:28+00:00 | [이번주 차트] 앤스로픽에 몰린 돈, 다음은 어디로?｜주간 테이버
-   - pZRMTukuxGE | ongoing=False | publishedAt=2026-12-27T00:00:07Z | actualEndTime=None | effective=2026-12-27 00:00:07+00:00 | [주간 테이버] S&P500 200일선 돌파, 최악은 지나갔을까?
 
 - 내일은 투자왕 - 김단테
   상태: NO_VIDEO
-  비고: 최근 48시간 검색 결과 없음
+  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
+  후보(최신 10개) 디버그:
+   - gibvEArXmK8 | ongoing=False | publishedAt=2026-12-28T18:27:53Z | actualEndTime=None | effective=2026-12-28 18:27:53+00:00 | 트럼프 '1단계는 끝 아니다'…나스닥 흔든 두 가지 악재 #트럼프 #공습 #쿠바
+   - 0miVPr9cwQs | ongoing=False | publishedAt=2026-12-28T08:21:42Z | actualEndTime=None | effective=2026-12-28 08:21:42+00:00 | 트럼프 쿠바 전격 공습! 전쟁으로 확대되나? #트럼프 #쿠바 #공습
 
 - 소수몽키
   상태: NO_VIDEO
-  비고: 최근 48시간 검색 결과 없음
+  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
+  후보(최신 10개) 디버그:
+   - IeMPzoozkAw | ongoing=False | publishedAt=2026-12-28T13:12:35Z | actualEndTime=None | effective=2026-12-28 13:12:35+00:00 | AI 대혼란 예언한 족집게가 내놓은 2027 새롭게 떠오를 주식들
