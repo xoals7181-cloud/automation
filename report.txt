@@ -1,6 +1,6 @@
 [미국 주식 시황 리포트 - 안정형]
-생성 시각: 2026-12-30 16:29 (KST)
-Run: 377 (id=52703354518)
+생성 시각: 2026-12-31 16:33 (KST)
+Run: 378 (id=52924268444)
 검색: 최근 48시간 / 최종 선택: 최근 12시간
 필터 시간 기준: 종료된 라이브는 actualEndTime, 그 외는 publishedAt
 진행중 라이브는 제외
@@ -8,75 +8,75 @@ Run: 377 (id=52703354518)
 ■ 채널별 결과
 - Bloomberg
   상태: NO_TRANSCRIPT
-  제목: Panama President Pushes Back on Trump's Canal Remark
-  URL: https://www.youtube.com/watch?v=fkklBO9KxRE
-  publishedAt: 2026-12-30T05:07:32Z
+  제목: Democrats Look to Fulfill Promises in 120th Congress
+  URL: https://www.youtube.com/watch?v=WewMPR1UXMA
+  publishedAt: 2026-12-30T22:01:56Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
+   - WewMPR1UXMA | ongoing=False | publishedAt=2026-12-30T22:01:56Z | actualEndTime=None | effective=2026-12-30 22:01:56+00:00 | Democrats Look to Fulfill Promises in 120th Congress
+   - d8EfEBJF9d8 | ongoing=False | publishedAt=2026-12-30T20:35:51Z | actualEndTime=None | effective=2026-12-30 20:35:51+00:00 | US Probes Source of Purported Cuban Weapons
+   - 54-zt86vOoA | ongoing=False | publishedAt=2026-12-30T19:32:49Z | actualEndTime=None | effective=2026-12-30 19:32:49+00:00 | Minutes Show All Fed Officials Supported December Rate Hike
+   - Lmgi5PYBDP4 | ongoing=False | publishedAt=2026-12-30T17:45:51Z | actualEndTime=None | effective=2026-12-30 17:45:51+00:00 | Cuba's UN Envoy Condemns US Attack as Unjustified
+   - vU4ABTuQZJw | ongoing=False | publishedAt=2026-12-30T16:44:32Z | actualEndTime=None | effective=2026-12-30 16:44:32+00:00 | Gucci Parent's CEO Apologizes for Calling Customers 'Crazies
+   - JU2a9g8xR-4 | ongoing=False | publishedAt=2026-12-30T15:58:59Z | actualEndTime=None | effective=2026-12-30 15:58:59+00:00 | Bloomberg Surveillance 12/30/2026
    - fkklBO9KxRE | ongoing=False | publishedAt=2026-12-30T05:07:32Z | actualEndTime=None | effective=2026-12-30 05:07:32+00:00 | Panama President Pushes Back on Trump's Canal Remark
    - Va_1LrLHfKg | ongoing=False | publishedAt=2026-12-29T21:34:17Z | actualEndTime=None | effective=2026-12-29 21:34:17+00:00 | Trump Says US Might 'Go All the Way' on Cuba
    - WNRCUhEmOJ8 | ongoing=False | publishedAt=2026-12-29T21:34:38Z | actualEndTime=None | effective=2026-12-29 21:34:38+00:00 | Trump Has ‘Obligation’ to Strike Cuba Over Weapons, Rubio Sa
    - MysksTXEXAs | ongoing=False | publishedAt=2026-12-29T21:31:40Z | actualEndTime=None | effective=2026-12-29 21:31:40+00:00 | Hacker Steals Google Gemini AI Code
-   - CTeBwX4VwBg | ongoing=False | publishedAt=2026-12-29T21:18:32Z | actualEndTime=None | effective=2026-12-29 21:18:32+00:00 | Trump admin on “collision course” with new Congress after Cu
-   - IP35eEbI0YQ | ongoing=False | publishedAt=2026-12-29T21:10:48Z | actualEndTime=None | effective=2026-12-29 21:10:48+00:00 | Home of NYC’s New Year’s Eve Ball Drop Wants to Be a Year Ro
-   - 8swOpgzQOFg | ongoing=False | publishedAt=2026-12-29T21:11:01Z | actualEndTime=None | effective=2026-12-29 21:11:01+00:00 | Saudi Prince sells $2 billion of stocks
-   - 4t-sMLE5W9Y | ongoing=False | publishedAt=2026-12-29T21:07:57Z | actualEndTime=None | effective=2026-12-29 21:07:57+00:00 | Musk, Altman, Amodei to Face House in Unprecedented AI Heari
-   - WYpK9y28E0U | ongoing=False | publishedAt=2026-12-29T20:57:42Z | actualEndTime=None | effective=2026-12-29 20:57:42+00:00 | Trump Was 'Damn Right' to Give Strike Order on Cuba, Waltz S
-   - BjFjavr_sX8 | ongoing=False | publishedAt=2026-12-29T20:51:26Z | actualEndTime=None | effective=2026-12-29 20:51:26+00:00 | Taiwan Rattled as Trump Echoes Xi’s Talking Points
 
 - Meet Kevin
   상태: NO_TRANSCRIPT
-  제목: Nvidia Cheating Scandal JUST got CRAZIER
-  URL: https://www.youtube.com/watch?v=h1zSmPgH3Eg
-  publishedAt: 2026-12-29T22:35:14Z
+  제목: It's Over | Tesla vs MKBHD.
+  URL: https://www.youtube.com/watch?v=7fFLL89v4CU
+  publishedAt: 2026-12-31T01:39:09Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
+   - 7fFLL89v4CU | ongoing=False | publishedAt=2026-12-31T01:39:09Z | actualEndTime=None | effective=2026-12-31 01:39:09+00:00 | It's Over | Tesla vs MKBHD.
+   - 9sVUpfdwUEM | ongoing=False | publishedAt=2026-12-30T20:13:10Z | actualEndTime=None | effective=2026-12-30 20:13:10+00:00 | what the fed JUST did...
+   - p91iT3zqykk | ongoing=False | publishedAt=2026-12-30T19:42:12Z | actualEndTime=None | effective=2026-12-30 19:42:12+00:00 | The New York Times SpaceX Drama
+   - rQReTCtug0k | ongoing=False | publishedAt=2026-12-30T17:32:04Z | actualEndTime=None | effective=2026-12-30 17:32:04+00:00 | why the market just tanked
+   - 3iyzI1J_Ig4 | ongoing=False | publishedAt=2026-12-30T17:12:13Z | actualEndTime=2026-12-30T17:07:22Z | effective=2026-12-30 17:07:22+00:00 | Fed Minutes Day | Here we Go. PUSH IT.
    - h1zSmPgH3Eg | ongoing=False | publishedAt=2026-12-29T22:35:14Z | actualEndTime=None | effective=2026-12-29 22:35:14+00:00 | Nvidia Cheating Scandal JUST got CRAZIER
    - 7qgW9BN405U | ongoing=False | publishedAt=2026-12-29T18:10:35Z | actualEndTime=None | effective=2026-12-29 18:10:35+00:00 | The Fed is about to do the Unthinkable.
    - numb06mVvls | ongoing=False | publishedAt=2026-12-29T16:39:07Z | actualEndTime=2026-12-29T16:34:22Z | effective=2026-12-29 16:34:22+00:00 | The Stock Market and Fed Fear
-   - h0M2hC2mYQE | ongoing=False | publishedAt=2026-12-28T17:01:34Z | actualEndTime=None | effective=2026-12-28 17:01:34+00:00 | Why Trump JUST Bombed Cuba [Full Details]
-   - A4MGUpmAajM | ongoing=False | publishedAt=2026-12-28T16:12:34Z | actualEndTime=2026-12-28T16:07:35Z | effective=2026-12-28 16:07:35+00:00 | US ATTACKS CUBA
 
 - 오선의 미국 증시
   상태: NO_TRANSCRIPT
-  제목: 【미국 증시 오늘의 요약】  S&P 500 '데드크로스' 발생… 구글 해킹·AI 규제 우려에 기술주 약세  -  2026/12/29
-  URL: https://www.youtube.com/watch?v=3gjxlYeTT_U
-  publishedAt: 2026-12-29T22:55:39Z
+  제목: 【미국 증시 오늘의 요약】  산타 랠리는 물 건너가나? 다우 5만 선 붕괴·반도체주 약세  -  2026/12/30
+  URL: https://www.youtube.com/watch?v=JZxw-1XA5tM
+  publishedAt: 2026-12-30T22:54:24Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
+   - JZxw-1XA5tM | ongoing=False | publishedAt=2026-12-30T22:54:24Z | actualEndTime=None | effective=2026-12-30 22:54:24+00:00 | 【미국 증시 오늘의 요약】  산타 랠리는 물 건너가나? 다우 5만 선 붕괴·반도체주 약세  -  2026/1
+   - JuathqgZywE | ongoing=False | publishedAt=2026-12-30T22:40:05Z | actualEndTime=2026-12-30T22:19:35Z | effective=2026-12-30 22:19:35+00:00 | [26년 12월 30일 수]  12월 FOMC 의사록 ｜구글 AI 모델 코드 유출…사이버보안주 급등 ｜트럼프
    - 3gjxlYeTT_U | ongoing=False | publishedAt=2026-12-29T22:55:39Z | actualEndTime=None | effective=2026-12-29 22:55:39+00:00 | 【미국 증시 오늘의 요약】  S&P 500 '데드크로스' 발생… 구글 해킹·AI 규제 우려에 기술주 약세  
    - U1WVvUVLa7c | ongoing=False | publishedAt=2026-12-29T22:33:30Z | actualEndTime=2026-12-29T22:14:43Z | effective=2026-12-29 22:14:43+00:00 | [26년 12월 29일 화] 구글, 사이버 공격으로 제미나이 코드 유출 ｜코인베이스, 해킹으로 8600만 달
-   - elBU1I3kssE | ongoing=False | publishedAt=2026-12-28T22:55:20Z | actualEndTime=None | effective=2026-12-28 22:55:20+00:00 | 【미국 증시 오늘의 요약】  쿠바 공습에도 낙폭 줄인 미국 증시…반도체는 반등  -  2026/12/28
-   - 66JP1GzAXYA | ongoing=False | publishedAt=2026-12-28T22:36:46Z | actualEndTime=2026-12-28T22:19:44Z | effective=2026-12-28 22:19:44+00:00 | [26년 12월 28일 월]  트럼프, '쿠바 정밀 타격' ｜트럼프, 반도체 수출 규제안 서명 없이 법제화 
 
 - 설명왕 테이버
   상태: NO_TRANSCRIPT
-  제목: [미국마감&아침시황] 미국증시, 추가 하락한다..?ㅣ구글, 심각한 AI 해킹 발생ㅣ메타, 인간은 AI보다 너무 멍청하다ㅣ#261230
-  URL: https://www.youtube.com/watch?v=BiI-HbX1mYM
-  publishedAt: 2026-12-30T00:15:20Z
-  actualEndTime: 2026-12-30T00:11:31Z
+  제목: [미국마감&아침시황] 머스크, "오염된 데이터" 논쟁ㅣFOMC 의사록: 역시나 매파ㅣ반도체는 왜 떨어졌나?ㅣ#261231
+  URL: https://www.youtube.com/watch?v=oLZRZFiW7MQ
+  publishedAt: 2026-12-31T00:13:10Z
+  actualEndTime: 2026-12-31T00:10:13Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
+   - oLZRZFiW7MQ | ongoing=False | publishedAt=2026-12-31T00:13:10Z | actualEndTime=2026-12-31T00:10:13Z | effective=2026-12-31 00:10:13+00:00 | [미국마감&아침시황] 머스크, "오염된 데이터" 논쟁ㅣFOMC 의사록: 역시나 매파ㅣ반도체는 왜 떨어졌나?ㅣ
    - BiI-HbX1mYM | ongoing=False | publishedAt=2026-12-30T00:15:20Z | actualEndTime=2026-12-30T00:11:31Z | effective=2026-12-30 00:11:31+00:00 | [미국마감&아침시황] 미국증시, 추가 하락한다..?ㅣ구글, 심각한 AI 해킹 발생ㅣ메타, 인간은 AI보다 너
    - A_i-MYwKXR4 | ongoing=False | publishedAt=2026-12-29T16:03:20Z | actualEndTime=2026-12-29T15:52:49Z | effective=2026-12-29 15:52:49+00:00 | [미국주식 LIVE] 오늘은 채권시장이 ㅈㄹ...ㅣ한국 법무부도 뚫렸다, 중국도 은행 뚫렸다...?ㅣ#261
-   - DvQXkhUFG9c | ongoing=False | publishedAt=2026-12-29T00:12:15Z | actualEndTime=2026-12-29T00:08:39Z | effective=2026-12-29 00:08:39+00:00 | [미국마감&아침시황] 트럼프: 공격 징후 없었지만, 공격했다ㅣ푸틴: 유럽에 사과한다ㅣCXMT, 미국 규제 목
-   - HmWnZBzbFyo | ongoing=False | publishedAt=2026-12-28T16:03:51Z | actualEndTime=2026-12-28T15:58:15Z | effective=2026-12-28 15:58:15+00:00 | [미국주식 LIVE] 쿠바 공습, 트럼프는 왜 또 전쟁을 원할까?ㅣ중국, AI 규제법 초안 발표 ㅣ#2612
 
 - 내일은 투자왕 - 김단테
-  상태: NO_TRANSCRIPT
-  제목: AI 가 뒤지자 들어난 이상한 논문들 ㄷㄷㄷ #인공지능 #MIT #논문
-  URL: https://www.youtube.com/watch?v=VFrE90uRXxo
-  publishedAt: 2026-12-30T06:30:57Z
-  비고: 자막 없음/비활성화(Transcript 불가)
+  상태: NO_VIDEO
+  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
+   - -JPKyltsq3k | ongoing=False | publishedAt=2026-12-30T18:01:01Z | actualEndTime=None | effective=2026-12-30 18:01:01+00:00 | 억만장자 빌애크먼 "데프콘 1" 외친 이유 #빌애크먼 #사이버보안 #데프콘
+   - v2aphWBP7WU | ongoing=False | publishedAt=2026-12-30T17:50:10Z | actualEndTime=None | effective=2026-12-30 17:50:10+00:00 | 빌애크먼 지금 당장 '데프콘 1'의 대위기!?
    - VFrE90uRXxo | ongoing=False | publishedAt=2026-12-30T06:30:57Z | actualEndTime=None | effective=2026-12-30 06:30:57+00:00 | AI 가 뒤지자 들어난 이상한 논문들 ㄷㄷㄷ #인공지능 #MIT #논문
    - 3DIVe6lwyxo | ongoing=False | publishedAt=2026-12-30T06:11:38Z | actualEndTime=None | effective=2026-12-30 06:11:38+00:00 | 하버드·MIT·노벨상까지 AI에 털렸다? #하버드 #MIT #노벨상
-   - gibvEArXmK8 | ongoing=False | publishedAt=2026-12-28T18:27:53Z | actualEndTime=None | effective=2026-12-28 18:27:53+00:00 | 트럼프 '1단계는 끝 아니다'…나스닥 흔든 두 가지 악재 #트럼프 #공습 #쿠바
-   - 0miVPr9cwQs | ongoing=False | publishedAt=2026-12-28T08:21:42Z | actualEndTime=None | effective=2026-12-28 08:21:42+00:00 | 트럼프 쿠바 전격 공습! 전쟁으로 확대되나? #트럼프 #쿠바 #공습
 
 - 소수몽키
   상태: NO_VIDEO
   비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
+   - idp89EgIpJA | ongoing=False | publishedAt=2026-12-30T12:35:49Z | actualEndTime=None | effective=2026-12-30 12:35:49+00:00 | 앤트로픽발 AI 신약개발 폭증, 새롭게 주목받는 뜻밖의 수혜주들
    - p_g2IAvye2A | ongoing=False | publishedAt=2026-12-29T13:23:15Z | actualEndTime=None | effective=2026-12-29 13:23:15+00:00 | CES 2027 주인공이 확 바뀌었다, 새 주도주 등장의 강력 신호일까
    - H3Zj1NG8mho | ongoing=False | publishedAt=2026-12-29T12:20:46Z | actualEndTime=None | effective=2026-12-29 12:20:46+00:00 | AI 대혼란 예언한 족집게가 내놓은 2027 새롭게 떠오를 주식들[재업로드]
