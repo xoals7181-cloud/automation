@@ -1,6 +1,6 @@
 [미국 주식 시황 리포트 - 안정형]
-생성 시각: 2027-01-01 16:46 (KST)
-Run: 379 (id=53108807484)
+생성 시각: 2027-01-02 16:22 (KST)
+Run: 380 (id=53265666982)
 검색: 최근 48시간 / 최종 선택: 최근 12시간
 필터 시간 기준: 종료된 라이브는 actualEndTime, 그 외는 publishedAt
 진행중 라이브는 제외
@@ -8,11 +8,14 @@ Run: 379 (id=53108807484)
 ■ 채널별 결과
 - Bloomberg
   상태: NO_TRANSCRIPT
-  제목: Joe Gatto and Syntilay Launch 3D-Printed Shoe
-  URL: https://www.youtube.com/watch?v=2xefzS1b6yE
-  publishedAt: 2026-12-31T21:54:18Z
+  제목: US and Israel Reignite Iran Conflict
+  URL: https://www.youtube.com/watch?v=k3JyZ2P4KM0
+  publishedAt: 2027-01-02T03:43:50Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
+   - k3JyZ2P4KM0 | ongoing=False | publishedAt=2027-01-02T03:43:50Z | actualEndTime=None | effective=2027-01-02 03:43:50+00:00 | US and Israel Reignite Iran Conflict
+   - zlebNXQXXyk | ongoing=False | publishedAt=2027-01-02T02:04:32Z | actualEndTime=None | effective=2027-01-02 02:04:32+00:00 | US Reignites War with Iran, First Day of 120th Congress |  B
+   - PoJqCjDVz9s | ongoing=False | publishedAt=2027-01-02T01:59:27Z | actualEndTime=None | effective=2027-01-02 01:59:27+00:00 | New Attacks in Iran Reignite Conflict | Live Coverage from B
    - 2xefzS1b6yE | ongoing=False | publishedAt=2026-12-31T21:54:18Z | actualEndTime=None | effective=2026-12-31 21:54:18+00:00 | Joe Gatto and Syntilay Launch 3D-Printed Shoe
    - K8WxtYc5fwg | ongoing=False | publishedAt=2026-12-31T21:23:57Z | actualEndTime=None | effective=2026-12-31 21:23:57+00:00 | Trump Weighs Additional Iran Strikes
    - sHh9t2X_7rU | ongoing=False | publishedAt=2026-12-31T21:23:41Z | actualEndTime=None | effective=2026-12-31 21:23:41+00:00 | Trump Announces 15% Tariff on Refined Copper
@@ -20,57 +23,48 @@ Run: 379 (id=53108807484)
    - ly0Wa9wtWzU | ongoing=False | publishedAt=2026-12-31T20:21:33Z | actualEndTime=None | effective=2026-12-31 20:21:33+00:00 | Iran Warns It's Prepared for Renewed War
    - dBTvCv2YrqE | ongoing=False | publishedAt=2026-12-31T19:31:01Z | actualEndTime=None | effective=2026-12-31 19:31:01+00:00 | Brownstein: 2028 Presidential Announcements are Coming
    - 0Kie_HsBPE0 | ongoing=False | publishedAt=2026-12-31T16:06:58Z | actualEndTime=None | effective=2026-12-31 16:06:58+00:00 | Bloomberg Surveillance 12/31/2026
-   - ABKWuhmA9M8 | ongoing=False | publishedAt=2026-12-31T14:56:13Z | actualEndTime=None | effective=2026-12-31 14:56:13+00:00 | Dan Ives Sees Markets Mispricing Tech Opportunities in 2027
-   - WewMPR1UXMA | ongoing=False | publishedAt=2026-12-30T22:01:56Z | actualEndTime=None | effective=2026-12-30 22:01:56+00:00 | Democrats Look to Fulfill Promises in 120th Congress
-   - d8EfEBJF9d8 | ongoing=False | publishedAt=2026-12-30T20:35:51Z | actualEndTime=None | effective=2026-12-30 20:35:51+00:00 | US Probes Source of Purported Cuban Weapons
 
 - Meet Kevin
   상태: NO_TRANSCRIPT
-  제목: why i just SOLD stock
-  URL: https://www.youtube.com/watch?v=wecUrVz6_E0
-  publishedAt: 2027-01-01T00:08:52Z
+  제목: **US and Israel JUST dropped MOAB on Iran!! 2027 War Begins!**
+  URL: https://www.youtube.com/watch?v=TTd0VcozydY
+  publishedAt: 2027-01-02T02:31:06Z
   비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
+   - TTd0VcozydY | ongoing=False | publishedAt=2027-01-02T02:31:06Z | actualEndTime=None | effective=2027-01-02 02:31:06+00:00 | **US and Israel JUST dropped MOAB on Iran!! 2027 War Begins!
+   - -zQ07P-uFEc | ongoing=False | publishedAt=2027-01-02T01:48:31Z | actualEndTime=2027-01-02T01:44:51Z | effective=2027-01-02 01:44:51+00:00 | US & Israel MAJOR Bombing Campaign against Iran NOW
    - wecUrVz6_E0 | ongoing=False | publishedAt=2027-01-01T00:08:52Z | actualEndTime=None | effective=2027-01-01 00:08:52+00:00 | why i just SOLD stock
-   - 2hUmdNCeyt4 | ongoing=False | publishedAt=2026-12-31T17:28:36Z | actualEndTime=None | effective=2026-12-31 17:28:36+00:00 | ah crap
+   - 2hUmdNCeyt4 | ongoing=False | publishedAt=2026-12-31T17:28:36Z | actualEndTime=None | effective=2026-12-31 17:28:36+00:00 | Trump Copper Tariffs & War.
    - 0SdPYm0wzps | ongoing=False | publishedAt=2026-12-31T17:23:01Z | actualEndTime=2026-12-31T17:18:55Z | effective=2026-12-31 17:18:55+00:00 | The Trump Rug Pull is Back.
-   - 7fFLL89v4CU | ongoing=False | publishedAt=2026-12-31T01:39:09Z | actualEndTime=None | effective=2026-12-31 01:39:09+00:00 | It's Over | Tesla vs MKBHD.
-   - 9sVUpfdwUEM | ongoing=False | publishedAt=2026-12-30T20:13:10Z | actualEndTime=None | effective=2026-12-30 20:13:10+00:00 | what the fed JUST did...
-   - p91iT3zqykk | ongoing=False | publishedAt=2026-12-30T19:42:12Z | actualEndTime=None | effective=2026-12-30 19:42:12+00:00 | The New York Times SpaceX Drama
-   - rQReTCtug0k | ongoing=False | publishedAt=2026-12-30T17:32:04Z | actualEndTime=None | effective=2026-12-30 17:32:04+00:00 | why the market just tanked
-   - 3iyzI1J_Ig4 | ongoing=False | publishedAt=2026-12-30T17:12:13Z | actualEndTime=2026-12-30T17:07:22Z | effective=2026-12-30 17:07:22+00:00 | Fed Minutes Day | Here we Go. PUSH IT.
 
 - 오선의 미국 증시
-  상태: NO_TRANSCRIPT
-  제목: 【미국 증시 오늘의 요약】 2026년 마지막 날, 올해의 악재가 다 모였다  -  2026/12/31
-  URL: https://www.youtube.com/watch?v=D4Em-FOL2ns
-  publishedAt: 2026-12-31T23:32:10Z
-  비고: 자막 없음/비활성화(Transcript 불가)
+  상태: NO_VIDEO
+  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
    - D4Em-FOL2ns | ongoing=False | publishedAt=2026-12-31T23:32:10Z | actualEndTime=None | effective=2026-12-31 23:32:10+00:00 | 【미국 증시 오늘의 요약】 2026년 마지막 날, 올해의 악재가 다 모였다  -  2026/12/31
    - t58h1y8j5XI | ongoing=False | publishedAt=2026-12-31T22:35:05Z | actualEndTime=2026-12-31T22:19:03Z | effective=2026-12-31 22:19:03+00:00 | [26년 12월 31일 목]  아듀 2026, 웰컴 2027 ｜ 트럼프, 이란 추가 군사 공격 검토 ｜ 미국
-   - JZxw-1XA5tM | ongoing=False | publishedAt=2026-12-30T22:54:24Z | actualEndTime=None | effective=2026-12-30 22:54:24+00:00 | 【미국 증시 오늘의 요약】  산타 랠리는 물 건너가나? 다우 5만 선 붕괴·반도체주 약세  -  2026/1
-   - JuathqgZywE | ongoing=False | publishedAt=2026-12-30T22:40:05Z | actualEndTime=2026-12-30T22:19:35Z | effective=2026-12-30 22:19:35+00:00 | [26년 12월 30일 수]  12월 FOMC 의사록 ｜구글 AI 모델 코드 유출…사이버보안주 급등 ｜트럼프
 
 - 설명왕 테이버
   상태: NO_VIDEO
   비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
    - r2wvxVl1W6o | ongoing=False | publishedAt=2026-12-31T15:34:37Z | actualEndTime=2026-12-31T15:27:00Z | effective=2026-12-31 15:27:00+00:00 | [미국주식 LIVE] 아듀 2026! 웰컴 2027?ㅣ마지막까지 채권이 사람잡네요 ㄷㄷㄷㅣ#261231
-   - oLZRZFiW7MQ | ongoing=False | publishedAt=2026-12-31T00:13:10Z | actualEndTime=2026-12-31T00:10:13Z | effective=2026-12-31 00:10:13+00:00 | [미국마감&아침시황] 머스크, "오염된 데이터" 논쟁ㅣFOMC 의사록: 역시나 매파ㅣ반도체는 왜 떨어졌나?ㅣ
 
 - 내일은 투자왕 - 김단테
-  상태: NO_VIDEO
-  비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
+  상태: NO_TRANSCRIPT
+  제목: 트럼프 이란 전격 공습. 코스피 영향은? #트럼프 #이란 #코스피
+  URL: https://www.youtube.com/watch?v=uWu8xJ1cQi0
+  publishedAt: 2027-01-02T06:46:47Z
+  비고: 자막 없음/비활성화(Transcript 불가)
   후보(최신 10개) 디버그:
+   - uWu8xJ1cQi0 | ongoing=False | publishedAt=2027-01-02T06:46:47Z | actualEndTime=None | effective=2027-01-02 06:46:47+00:00 | 트럼프 이란 전격 공습. 코스피 영향은? #트럼프 #이란 #코스피
+   - CZZ-yv7u2Fg | ongoing=False | publishedAt=2027-01-02T05:19:37Z | actualEndTime=None | effective=2027-01-02 05:19:37+00:00 | 이란 전쟁 쉽게 안 끝나는 진짜 이유
+   - QAAtQE4AQfY | ongoing=False | publishedAt=2027-01-02T01:00:16Z | actualEndTime=None | effective=2027-01-02 01:00:16+00:00 | 투자 초보에서 중수로 가려면 조지 소로스를 이해해야 합니다.
    - M8t_0QRqcUI | ongoing=False | publishedAt=2026-12-31T18:44:56Z | actualEndTime=None | effective=2026-12-31 18:44:56+00:00 | 새해부터 트럼프에 발칵 뒤집힌 증시
    - gK-MC4sc5M4 | ongoing=False | publishedAt=2026-12-31T18:16:07Z | actualEndTime=None | effective=2026-12-31 18:16:07+00:00 | 2027년 새해부터 트럼프에 발칵 뒤집힌 증시
-   - -JPKyltsq3k | ongoing=False | publishedAt=2026-12-30T18:01:01Z | actualEndTime=None | effective=2026-12-30 18:01:01+00:00 | 억만장자 빌애크먼 "데프콘 1" 외친 이유 #빌애크먼 #사이버보안 #데프콘
-   - v2aphWBP7WU | ongoing=False | publishedAt=2026-12-30T17:50:10Z | actualEndTime=None | effective=2026-12-30 17:50:10+00:00 | 빌애크먼 지금 당장 '데프콘 1'의 대위기!?
 
 - 소수몽키
   상태: NO_VIDEO
   비고: 최근 12시간 내 종료된 콘텐츠 없음(진행중 라이브 제외, 종료시간/게시시간 기준)
   후보(최신 10개) 디버그:
    - g5cqGRALSe4 | ongoing=False | publishedAt=2026-12-31T13:29:15Z | actualEndTime=None | effective=2026-12-31 13:29:15+00:00 | 1년에 딱 한번 투자하고 놔두면 시장 이긴다? 역발상 고배당 투자법 또 먹힐까
-   - idp89EgIpJA | ongoing=False | publishedAt=2026-12-30T12:35:49Z | actualEndTime=None | effective=2026-12-30 12:35:49+00:00 | 앤트로픽발 AI 신약개발 폭증, 새롭게 주목받는 뜻밖의 수혜주들
